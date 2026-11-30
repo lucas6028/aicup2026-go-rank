@@ -1,0 +1,9 @@
+=== 20:39:02 embeddings: opponent side of every training game, both sides of the test games
+=== 20:47:39 encoder scores, all-players gallery
+=== 20:47:51 encoder + NB re-ranking (beta fixed at the validated value)
+=== 20:47:59 test evidence and candidates
+=== 20:48:06 calibrated identity model (s15, fitted with the validation gallery) applied to the all-players candidates
+=== 20:48:17 joint-balance decoding of the all-players candidates (s22)
+=== 20:48:28 the same with the averaged stack as base (s23)
+=== 20:48:30 unconstrained decoding of the all-players candidate (s24)
+=== 20:48:32 done

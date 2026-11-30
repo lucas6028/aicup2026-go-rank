@@ -1,0 +1,66 @@
+## 1. Most likely level (argmax), units per level
+
+| version | units | D | C | B | A | 1D | 2D | 3D | 4D | 5D | 6D |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| A stack | all (2000) | 187 | 170 | 184 | 239 | 189 | 198 | 231 | 258 | 158 | 186 |
+| A stack | candidates (1200) | 111 | 96 | 111 | 143 | 110 | 131 | 141 | 151 | 96 | 110 |
+| A stack | questions (800) | 76 | 74 | 73 | 96 | 79 | 67 | 90 | 107 | 62 | 76 |
+| B full | all (2000) | 203 | 164 | 196 | 226 | 179 | 216 | 227 | 250 | 154 | 185 |
+| B full | candidates (1200) | 125 | 92 | 119 | 134 | 106 | 136 | 136 | 148 | 95 | 109 |
+| B full | questions (800) | 78 | 72 | 77 | 92 | 73 | 80 | 91 | 102 | 59 | 76 |
+
+Argmax agreement A vs B: all 0.724 | candidates (10 games) 0.665 | questions, 1 game(s) 0.935 | questions, 2 game(s) 0.825 | questions, 3 game(s) 0.785 | questions, 5 game(s) 0.700
+Argmax differs by more than one level: 0.016
+
+| unit type | n | mean max p, A | mean max p, B | mean expected level A | B | mean abs(E_B - E_A) |
+|---|---|---|---|---|---|---|
+| candidates (10 games) | 1200 | 0.553 | 0.725 | 4.58 | 4.52 | 0.35 |
+| questions, 1 game(s) | 200 | 0.577 | 0.592 | 4.48 | 4.47 | 0.08 |
+| questions, 2 game(s) | 200 | 0.563 | 0.603 | 4.42 | 4.40 | 0.16 |
+| questions, 3 game(s) | 200 | 0.542 | 0.603 | 4.55 | 4.51 | 0.22 |
+| questions, 5 game(s) | 200 | 0.549 | 0.642 | 4.69 | 4.68 | 0.30 |
+
+## 2. Version B: opponent recognition per game
+
+| games of | games | top p > 0.5 | top p > 0.9 | mean 1 - P(nobody) |
+|---|---|---|---|---|
+| candidates | 12000 | 0.143 | 0.038 | 0.280 |
+| questions | 2200 | 0.157 | 0.044 | 0.287 |
+(Task 2 test, S018 run: top p > 0.5 on 0.146 of the opponent sides; dev 0.157, holdout 0.161.)
+Units with at least one recognised opponent: candidates (10 games) 0.718 | questions, 1 game(s) 0.130 | questions, 2 game(s) 0.315 | questions, 3 game(s) 0.405 | questions, 5 game(s) 0.555
+
+## 3. Distance from the fitted range
+
+Reference = the 800 Task 2 test questions (5 / 10 / 15 / 20 games, one colour each; the stack was fitted on
+dev + calib draws of the same shape). z = (mean feature of the unit group - Task 2 test mean) / Task 2 test SD.
+
+| unit type | ln_n (z) | cnn:sd (z) | permove:sd (z) | features with abs(z) > 1 (of 99) | largest abs(z) |
+|---|---|---|---|---|---|
+| candidates (10 games) | -0.19 | +0.07 | -0.03 | 0 | n:ln_n -0.2, permove:lp_A -0.2, permove:lp_6D +0.2 |
+| questions, 1 game(s) | -4.62 | -3.11 | -3.66 | 7 | n:ln_n -4.6, permove:sd -3.7, permove_opp:sd -3.5 |
+| questions, 2 game(s) | -3.29 | -1.29 | -1.63 | 4 | n:ln_n -3.3, permove:sd -1.6, permove_opp:sd -1.4 |
+| questions, 3 game(s) | -2.51 | -0.39 | -0.49 | 1 | n:ln_n -2.5, permove_opp:sd -0.6, spread8:cnn_e_min +0.5 |
+| questions, 5 game(s) | -1.53 | -0.29 | -0.42 | 1 | n:ln_n -1.5, spread8:cnn_e_min +0.4, permove:sd -0.4 |
+
+Reference, Task 2 test (stack alone), mean max p by question size: n=5 0.574 | n=10 0.557 | n=15 0.572 | n=20 0.560
+
+Board orientation (rank-010 / rank-023: HD[1] games are often recorded in an unusual orientation; the encoders,
+the NB opening tokens and permove see orientation). Quadrant of black's first move (0 = upper right, the usual):
+| games | HD | n | quad 0 | quad 1 | quad 2 | quad 3 | on a centre line |
+|---|---|---|---|---|---|---|---|
+| training (30,000 sampled) | 0 | 23815 | 0.852 | 0.017 | 0.037 | 0.085 | 0.008 |
+| training (30,000 sampled) | 1 | 5122 | 0.796 | 0.019 | 0.055 | 0.118 | 0.012 |
+| Task 2 test | 0 | 7720 | 0.819 | 0.031 | 0.057 | 0.085 | 0.008 |
+| Task 2 test | 1 | 2280 | 0.699 | 0.047 | 0.110 | 0.133 | 0.011 |
+| Task 1 test2 (this set) | 0 | 10838 | 0.814 | 0.021 | 0.054 | 0.102 | 0.008 |
+| Task 1 test2 (this set) | 1 | 3362 | 0.740 | 0.021 | 0.087 | 0.137 | 0.015 |
+
+## 4. Self-consistency inside candidates (label-free)
+
+| games used (first n of 10) | A: argmax = own 10-game argmax | within one level | B: argmax = own 10-game argmax | within one level |
+|---|---|---|---|---|
+| 1 | 0.303 | 0.695 | 0.334 | 0.681 |
+| 2 | 0.419 | 0.848 | 0.444 | 0.833 |
+| 3 | 0.481 | 0.912 | 0.534 | 0.898 |
+| 5 | 0.623 | 0.978 | 0.692 | 0.969 |
+(Agreement with the same pipeline on more games of the same player; it measures stability, not accuracy.)

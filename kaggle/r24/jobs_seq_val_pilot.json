@@ -1,0 +1,8 @@
+{
+ "jobs": {
+  "0": [["logs/trials/rank-030-prior-shift/seq_pilot.py", "--out", "{W}/seq_val_a", "--epochs", "14", "--batch", "256", "--lmax", "320", "--budget-h", "2.25"]],
+  "1": [["logs/trials/rank-030-prior-shift/seq_pilot.py", "--out", "{W}/seq_val_b", "--epochs", "14", "--batch", "256", "--lmax", "320", "--d", "384", "--layers", "8", "--ff", "1536", "--budget-h", "2.25"]]
+ },
+ "files": ["logs/trials/rank-030-prior-shift/seq_pilot.py", "data/sid/sid_val_d20/classes.txt", "data/sid/sid_val_d20/val_gids.npy"],
+ "delete": ["last.pth"]
+}

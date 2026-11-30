@@ -1,0 +1,11 @@
+GALLERY = ALL labelled players; pool B = 1000000 games. Parameters are those fitted with the validation gallery.
+TRANSFER CHECK (label-free, same gallery and parameters):
+  A calib  opponent sides  11490: mean P(nobody) 0.748  mean top p 0.203  share top p > 0.5: 0.165  > 0.9: 0.078  median top score 9.50
+  A dev    opponent sides  14085: mean P(nobody) 0.760  mean top p 0.191  share top p > 0.5: 0.153  > 0.9: 0.070  median top score 9.46
+  A test   opponent sides  10000: mean P(nobody) 0.720  mean top p 0.222  share top p > 0.5: 0.185  > 0.9: 0.089  median top score 9.72
+  B test   questions  800: matched sides per question, expected 0.62 (n=5: 0.69, n=20: 0.62)  confident (w > 0.5) 0.01  share of questions with none: 0.995
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-020-opponent-identity\candidates\candidate_20261111_ens_nbq_allgal_a10_stack_x_A.csv
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-020-opponent-identity\candidates\candidate_20261111_ens_nbq_allgal_a10_stack_x_AB.csv
+  stack_x_A: answers changed vs the stack on 0.345 of questions (by 1 level 0.294, by >= 2 0.051); public only 0.375
+  stack_x_AB: answers changed vs the stack on 0.346 of questions (by 1 level 0.292, by >= 2 0.054); public only 0.372
+[    2s] done

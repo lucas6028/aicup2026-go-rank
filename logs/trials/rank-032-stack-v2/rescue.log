@@ -1,0 +1,10 @@
+11-22 07:57:31 chain gave up waiting; waiting again (wait2)
+11-22 08:44:33 chain done (second wait); post_calib
+11-22 08:45:07 refit v2e
+SET dev | stack frozen x A e2dp        | weights (stack, A) from calib = (0.588, 0.845) | C6 score 0.7803 +- 0.0094 | CE 0.8125 | n=5/10/15/20: 0.714 / 0.776 / 0.816 / 0.820 | stack alone 0.6774 | lam [0.0]
+SET dev | stack v2e    x A e2dp        | weights (stack, A) from calib = (0.591, 0.836) | C6 score 0.7809 +- 0.0095 | CE 0.8110 | n=5/10/15/20: 0.718 / 0.776 / 0.813 / 0.821 | stack alone 0.6810 | lam [0.0]
+paired (v2e x e2dp) - (frozen x e2dp): +0.0006 +- 0.0019 (better on 0.015 of questions, worse on 0.014)
+SET calib | stack frozen x A e2dp        | weights (stack, A) from dev = (0.515, 0.746) | C6 score 0.7754 +- 0.0102 | CE 0.7843 | n=5/10/15/20: 0.693 / 0.776 / 0.795 / 0.837 | stack alone 0.6749 | lam [0.0]
+SET calib | stack v2e    x A e2dp        | weights (stack, A) from dev = (0.524, 0.744) | C6 score 0.7785 +- 0.0100 | CE 0.7802 | n=5/10/15/20: 0.689 / 0.787 / 0.798 / 0.839 | stack alone 0.6814 | lam [0.0]
+paired (v2e x e2dp) - (frozen x e2dp): +0.0032 +- 0.0018 (better on 0.017 of questions, worse on 0.012)
+11-22 08:52:33 after_chain done

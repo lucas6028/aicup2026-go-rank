@@ -1,0 +1,8 @@
+08:23:20 lock taken (test)
+test/test: 10000 games, 6 profiles, <=20 moves -> 1200000 evals
+chunk 1/40: 30000 evals in 130 s = 230 evals/s; total 130 s, 1500/60000 queries
+chunk 2/40: 30000 evals in 439 s = 68 evals/s; total 570 s, 3000/60000 queries
+chunk 3/40: 30000 evals in 458 s = 65 evals/s; total 1028 s, 4500/60000 queries
+chunk 4/40: 30000 evals in 524 s = 57 evals/s; total 1552 s, 6000/60000 queries
+time budget reached; rerun to resume
+08:49:14 lock released rc=0

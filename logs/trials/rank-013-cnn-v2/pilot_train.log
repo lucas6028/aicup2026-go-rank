@@ -1,0 +1,24 @@
+[09:10:29] args {"out": "data/preds/cnn_v2/pilot", "data_dir": "C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task2_Project\\data", "meta_dir": "C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task2_Project\\data", "hd_csv": null, "player_frac": 0.05, "ival_frac": 0.05, "ival_max_games": 10000, "seed": 2026, "batch": 128, "lr": 0.001, "wd": 0.05, "smooth": 0.1, "ch": 256, "blocks": 10, "warmup": 150, "measure_at": 200, "max_epochs": 6.0, "budget_h": 0.33, "hard_stop_h": null}
+[09:10:31] device NVIDIA GeForce GTX 1660 Ti | torch 2.6.0+cu124
+[09:10:45] LEAK GUARD: train games 38498, players 333 | dev+holdout players 1015 | player overlap 0 | move-sequence (h64) overlap 0
+[09:10:50] LEAK GUARD: evalkit.assert_no_leak(train gids, dev) and (.., holdout) passed; train gids are a subset of evalkit.train_gids(): True
+[09:10:51] train: 38498 games, 333 players | ival: 10000 games of 347 players (350 in the full slice) | HD plane: False
+[09:10:51] train games per level: {'D': 5472, 'C': 3084, 'B': 4169, 'A': 4997, '1D': 3281, '2D': 2949, '3D': 3613, '4D': 3510, '5D': 2718, '6D': 4705}
+[09:10:54] model {'cin': 260, 'ch': 256, 'blocks': 10, 'head': 64, 'hidden': 256, 'drop': 0.3, 'ncls': 10} | params 12.46M | fp16 autocast False | channels_last False
+[09:13:50] SPEED 1.12 steps/s = 144 games/s | epoch 300 steps = 4.4 min (+ival 0.4 min) | max_mem 2.80 GB | budget left 0.27 h -> total steps 1220 = 4.07 epochs
+[09:13:50] ep 1 step 200/1220 loss 2.2967 acc 0.141 lr 9.95e-04 scale 1 | 3.4 min
+[09:15:52] EPOCH 1 (step 300 = 1.00 epochs): ival nll 2.2863 acc 0.1355 player_score 0.1894 (649 groups) | epoch 4.3 min, ival 0.5 min
+[09:15:56]   new best ival nll -> best.pth
+[09:17:17] ep 2 step 400/1220 loss 2.2585 acc 0.174 lr 8.71e-04 scale 1 | 6.8 min
+[09:20:09] ep 2 step 600/1220 loss 2.2168 acc 0.197 lr 6.23e-04 scale 1 | 9.7 min
+[09:20:33] EPOCH 2 (step 600 = 2.00 epochs): ival nll 2.2392 acc 0.1625 player_score 0.2500 (649 groups) | epoch 4.2 min, ival 0.4 min
+[09:20:37]   new best ival nll -> best.pth
+[09:23:35] ep 3 step 800/1220 loss 2.1792 acc 0.215 lr 3.34e-04 scale 1 | 13.1 min
+[09:25:36] EPOCH 3 (step 900 = 3.00 epochs): ival nll 2.2195 acc 0.1651 player_score 0.3000 (649 groups) | epoch 4.5 min, ival 0.5 min
+[09:25:40]   new best ival nll -> best.pth
+[09:27:06] ep 4 step 1000/1220 loss 2.1601 acc 0.223 lr 1.01e-04 scale 1 | 16.6 min
+[09:30:13] ep 4 step 1200/1220 loss 2.1430 acc 0.230 lr 8.62e-07 scale 1 | 19.7 min
+[09:30:43] EPOCH 4 (step 1200 = 4.00 epochs): ival nll 2.2016 acc 0.1750 player_score 0.3415 (649 groups) | epoch 4.5 min, ival 0.5 min
+[09:30:48]   new best ival nll -> best.pth
+[09:31:35] EPOCH 5 (step 1220 = 4.07 epochs): ival nll 2.2018 acc 0.1743 player_score 0.3415 (649 groups) | epoch 0.3 min, ival 0.5 min
+[09:31:37] DONE: 1220 steps, 4.07 epochs, best ival nll 2.2016 at epoch 4, train wall 0.34 h, total 0.35 h

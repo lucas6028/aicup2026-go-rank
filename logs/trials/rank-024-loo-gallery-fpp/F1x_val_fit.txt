@@ -1,0 +1,10 @@
+[    19s] fit on top of LLb2_e2_calib.npz
+GUARD ok: val b2: ens_lab_poolB rows are pool B
+[    24s]   grid alpha 1.5 c 0.00: calib CE 0.8226
+[    24s]   grid alpha 1.5 c 0.50: calib CE 0.8228
+[    24s]   grid alpha 3.0 c 0.75: calib CE 0.8237
+[    24s]   grid alpha 1.5 c 0.75: calib CE 0.8237
+[    24s]   grid alpha 3.0 c 0.50: calib CE 0.8238
+[    35s] fitted alpha 1.2193 beta -13.7677 c 0.0002: calib CE 0.8204 (stack x A alone 0.8204) | kept sides with weight: expected 0.01 per question, > 0.5: 0.00
+[    35s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-024-loo-gallery-fpp\b2a_F1x_params.json
+[    35s] done

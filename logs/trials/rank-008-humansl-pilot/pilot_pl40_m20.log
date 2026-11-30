@@ -1,0 +1,99 @@
+resumed from logs/trials/rank-008-humansl-pilot/pilot_pl40_m20.partial.npz: 3000 of 59760 queries done
+400 questions, 4980 games, 12 profiles, up to 20 moves/game -> 1195200 evaluations
+  80000/1195200 evals  205 s  97 evals/s
+  chunk 1/38 saved: 90000/1195200 evals, 345 s, 87 evals/s this run
+  100000/1195200 evals  473 s  85 evals/s
+  120000/1195200 evals  722 s  83 evals/s
+  chunk 2/38 saved: 120000/1195200 evals, 736 s, 82 evals/s this run
+  140000/1195200 evals  1015 s  79 evals/s
+  chunk 3/38 saved: 150000/1195200 evals, 1141 s, 79 evals/s this run
+  160000/1195200 evals  1267 s  79 evals/s
+  180000/1195200 evals  1458 s  82 evals/s
+  chunk 4/38 saved: 180000/1195200 evals, 1459 s, 82 evals/s this run
+  200000/1195200 evals  1544 s  91 evals/s
+  chunk 5/38 saved: 210000/1195200 evals, 1585 s, 95 evals/s this run
+  220000/1195200 evals  1630 s  98 evals/s
+  240000/1195200 evals  1714 s  105 evals/s
+  chunk 6/38 saved: 240000/1195200 evals, 1715 s, 105 evals/s this run
+  260000/1195200 evals  1799 s  111 evals/s
+  chunk 7/38 saved: 270000/1195200 evals, 1840 s, 114 evals/s this run
+  280000/1195200 evals  1883 s  117 evals/s
+  300000/1195200 evals  1963 s  122 evals/s
+  chunk 8/38 saved: 300000/1195200 evals, 1963 s, 122 evals/s this run
+  320000/1195200 evals  2079 s  125 evals/s
+  chunk 9/38 saved: 330000/1195200 evals, 2124 s, 127 evals/s this run
+  340000/1195200 evals  2168 s  129 evals/s
+  360000/1195200 evals  2249 s  133 evals/s
+  chunk 10/38 saved: 360000/1195200 evals, 2250 s, 133 evals/s this run
+  380000/1195200 evals  2334 s  137 evals/s
+  chunk 11/38 saved: 390000/1195200 evals, 2375 s, 139 evals/s this run
+  400000/1195200 evals  2418 s  141 evals/s
+  420000/1195200 evals  2500 s  144 evals/s
+  chunk 12/38 saved: 420000/1195200 evals, 2500 s, 144 evals/s this run
+  440000/1195200 evals  2583 s  147 evals/s
+  chunk 13/38 saved: 450000/1195200 evals, 2624 s, 149 evals/s this run
+  460000/1195200 evals  2667 s  150 evals/s
+  480000/1195200 evals  2748 s  153 evals/s
+  chunk 14/38 saved: 480000/1195200 evals, 2749 s, 153 evals/s this run
+  500000/1195200 evals  2833 s  155 evals/s
+  chunk 15/38 saved: 510000/1195200 evals, 2874 s, 157 evals/s this run
+  520000/1195200 evals  2918 s  158 evals/s
+  540000/1195200 evals  3000 s  160 evals/s
+  chunk 16/38 saved: 540000/1195200 evals, 3000 s, 160 evals/s this run
+  560000/1195200 evals  3086 s  162 evals/s
+  chunk 17/38 saved: 570000/1195200 evals, 3128 s, 163 evals/s this run
+  580000/1195200 evals  3172 s  164 evals/s
+  600000/1195200 evals  3254 s  166 evals/s
+  chunk 18/38 saved: 600000/1195200 evals, 3255 s, 166 evals/s this run
+  620000/1195200 evals  3340 s  168 evals/s
+  chunk 19/38 saved: 630000/1195200 evals, 3380 s, 169 evals/s this run
+  640000/1195200 evals  3426 s  169 evals/s
+  660000/1195200 evals  3510 s  171 evals/s
+  chunk 20/38 saved: 660000/1195200 evals, 3510 s, 171 evals/s this run
+  680000/1195200 evals  3596 s  172 evals/s
+  chunk 21/38 saved: 690000/1195200 evals, 3637 s, 173 evals/s this run
+  700000/1195200 evals  3680 s  174 evals/s
+  720000/1195200 evals  3761 s  175 evals/s
+  chunk 22/38 saved: 720000/1195200 evals, 3761 s, 175 evals/s this run
+  740000/1195200 evals  3848 s  177 evals/s
+  chunk 23/38 saved: 750000/1195200 evals, 3889 s, 177 evals/s this run
+  760000/1195200 evals  3934 s  178 evals/s
+  780000/1195200 evals  4015 s  179 evals/s
+  chunk 24/38 saved: 780000/1195200 evals, 4016 s, 179 evals/s this run
+  800000/1195200 evals  4101 s  180 evals/s
+  chunk 25/38 saved: 810000/1195200 evals, 4143 s, 181 evals/s this run
+  820000/1195200 evals  4187 s  181 evals/s
+  840000/1195200 evals  4270 s  183 evals/s
+  chunk 26/38 saved: 840000/1195200 evals, 4270 s, 183 evals/s this run
+  860000/1195200 evals  4356 s  184 evals/s
+  chunk 27/38 saved: 870000/1195200 evals, 4398 s, 184 evals/s this run
+  880000/1195200 evals  4442 s  185 evals/s
+  900000/1195200 evals  4524 s  186 evals/s
+  chunk 28/38 saved: 900000/1195200 evals, 4525 s, 186 evals/s this run
+  920000/1195200 evals  4610 s  187 evals/s
+  chunk 29/38 saved: 930000/1195200 evals, 4651 s, 187 evals/s this run
+  940000/1195200 evals  4695 s  187 evals/s
+  960000/1195200 evals  4778 s  188 evals/s
+  chunk 30/38 saved: 960000/1195200 evals, 4778 s, 188 evals/s this run
+  980000/1195200 evals  4863 s  189 evals/s
+  chunk 31/38 saved: 990000/1195200 evals, 4905 s, 190 evals/s this run
+  1000000/1195200 evals  4949 s  190 evals/s
+  1020000/1195200 evals  5031 s  191 evals/s
+  chunk 32/38 saved: 1020000/1195200 evals, 5032 s, 191 evals/s this run
+  1040000/1195200 evals  5118 s  191 evals/s
+  chunk 33/38 saved: 1050000/1195200 evals, 5159 s, 192 evals/s this run
+  1060000/1195200 evals  5205 s  192 evals/s
+  1080000/1195200 evals  5287 s  193 evals/s
+  chunk 34/38 saved: 1080000/1195200 evals, 5287 s, 193 evals/s this run
+  1100000/1195200 evals  5374 s  194 evals/s
+  chunk 35/38 saved: 1110000/1195200 evals, 5416 s, 194 evals/s this run
+  1120000/1195200 evals  5458 s  194 evals/s
+  1140000/1195200 evals  5539 s  195 evals/s
+  chunk 36/38 saved: 1140000/1195200 evals, 5539 s, 195 evals/s this run
+  1160000/1195200 evals  5621 s  196 evals/s
+  chunk 37/38 saved: 1170000/1195200 evals, 5662 s, 196 evals/s this run
+  1180000/1195200 evals  5765 s  194 evals/s
+  chunk 38/38 saved: 1195200/1195200 evals, 5959 s, 191 evals/s this run
+done: 1195200/1195200 evals, this run 5959 s (191 evals/s); 0 errors, 0 warnings, 0 non-finite
+wrote logs/trials/rank-008-humansl-pilot/pilot_pl40_m20.npz
+exit=0

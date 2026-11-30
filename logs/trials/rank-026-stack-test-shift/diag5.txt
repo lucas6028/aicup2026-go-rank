@@ -1,0 +1,30 @@
+S018 reproduced from stack + A: 800 / 800 answers
+
+(1) A - stack (A spread >= 4) on (last share - 0.5) with controls: stack mean level, size factors, colour, HD[1] share
+  dev  (2527 questions, player bootstrap): last-0.5 +0.007+-0.117 | stack level -0.033+-0.007 | n=10 -0.044+-0.052 | n=15 -0.034+-0.050 | n=20 -0.048+-0.045 | black -0.112+-0.047 | hd1 +0.125+-0.093
+  test    (622 questions, question bootstrap): last-0.5 -0.656+-0.187 | stack level -0.043+-0.009 | n=10 +0.113+-0.123 | n=15 +0.273+-0.116 | n=20 +0.257+-0.116 | black -0.126+-0.060 | hd1 +0.167+-0.123
+  public  (314 questions, question bootstrap): last-0.5 -0.801+-0.241 | stack level -0.032+-0.012 | n=10 +0.069+-0.154 | n=15 +0.167+-0.148 | n=20 +0.142+-0.152 | black -0.053+-0.079 | hd1 -0.028+-0.133
+  private (308 questions, question bootstrap): last-0.5 -0.503+-0.307 | stack level -0.051+-0.015 | n=10 +0.140+-0.185 | n=15 +0.366+-0.167 | n=20 +0.361+-0.170 | black -0.204+-0.092 | hd1 +0.396+-0.198
+  size-specific slope of A - stack on (last - 0.5), same controls (dev | test | public | private):
+    n= 5: dev +0.01+-0.21 (q 371) | test -0.57+-0.47 (q 79) | pub -0.21+-0.56 (q 34) | priv -0.73+-0.70 (q 45)
+    n=10: dev +0.02+-0.14 (q 704) | test -1.29+-0.39 (q 150) | pub -1.20+-0.45 (q 81) | priv -1.42+-0.68 (q 69)
+    n=15: dev +0.05+-0.14 (q 697) | test -0.45+-0.34 (q 194) | pub -1.01+-0.44 (q 99) | priv +0.26+-0.46 (q 95)
+    n=20: dev +0.00+-0.14 (q 696) | test -0.18+-0.40 (q 199) | pub -0.81+-0.59 (q 100) | priv +0.75+-0.41 (q 99)
+
+(2) Aggressive corrections, counted against S018 (no file written)
+  cell excess = mean test (A - stack) - mean dev (A - stack), A spread >= 4:
+    n= 5 last (0, 0.45): -0.305 (test q 28 with A informative, 78 in the cell)
+    n= 5 last (0.55, 1.01): -0.274 (test q 51 with A informative, 122 in the cell)
+    n=10 last (0, 0.45): +0.337 (test q 55 with A informative, 71 in the cell)
+    n=10 last (0.45, 0.55): -0.139 (test q 26 with A informative, 35 in the cell)
+    n=10 last (0.55, 1.01): -0.321 (test q 69 with A informative, 94 in the cell)
+    n=15 last (0, 0.45): +0.154 (test q 59 with A informative, 60 in the cell)
+    n=15 last (0.45, 0.55): +0.117 (test q 52 with A informative, 55 in the cell)
+    n=15 last (0.55, 1.01): +0.011 (test q 83 with A informative, 85 in the cell)
+    n=20 last (0, 0.45): +0.080 (test q 51 with A informative, 51 in the cell)
+    n=20 last (0.45, 0.55): +0.085 (test q 56 with A informative, 56 in the cell)
+    n=20 last (0.55, 1.01): +0.042 (test q 92 with A informative, 93 in the cell)
+  H2: stack shifted to A       changes  65 answers: public  32, private  33 | by one level 63, by more 2 | mean answer shift -0.031
+  H1: A shifted to the stack   changes  38 answers: public  22, private  16 | by one level 38, by more 0 | mean answer shift +0.000
+  H2 at half size              changes  33 answers: public  18, private  15 | by one level 33, by more 0 | mean answer shift -0.019
+  scale: one changed public answer moves the public score by at most 1/400 = 0.0025 (exact <-> one level off: 0.0016)

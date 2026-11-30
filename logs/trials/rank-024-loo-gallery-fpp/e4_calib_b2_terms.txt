@@ -1,0 +1,6 @@
+terms [          ]: th [  5.362 -11.594   0.767] | CE 0.8367 (cross-fitted halves 0.8371) score 0.7694 | sum w 1.08
+terms [lab       ]: th [ 5.3440e+00 -1.1568e+01  7.6700e-01  1.0000e-03] | CE 0.8367 (cross-fitted halves 0.8370) score 0.7694 | sum w 1.09
+terms [rank      ]: th [ 5.3320e+00 -1.1562e+01  7.6600e-01 -1.0000e-03] | CE 0.8367 (cross-fitted halves 0.8370) score 0.7694 | sum w 1.09
+terms [n         ]: th [  5.607 -12.041   0.766   0.448] | CE 0.8361 (cross-fitted halves 0.8362) score 0.7698 | sum w 1.14
+terms [lab+rank  ]: th [  6.543 -12.927   0.818   0.512  -0.565] | CE 0.8353 (cross-fitted halves 0.8399) score 0.7676 | sum w 1.22
+terms [lab+rank+n]: th [  6.587 -13.033   0.816   0.168  -0.481   0.282] | CE 0.8354 (cross-fitted halves 0.8457) score 0.7687 | sum w 1.21

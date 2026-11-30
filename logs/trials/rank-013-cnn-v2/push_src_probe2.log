@@ -1,0 +1,23 @@
+{
+ "budget_h": 0.1,
+ "max_epochs": 6.0,
+ "hard_stop_h": 0.11,
+ "use_hd": true,
+ "probe": true,
+ "train_extra": [
+  "--batch",
+  "256"
+ ],
+ "sha256_meta": {
+  "players_v2.csv": "d700699b7605ed8e0a910223f3b4008ced0108c5d4a7986c5d5c36e11a2eb867",
+  "pools_v2.csv": "ad83752b9318bb95c76b4026f756b3da6ef014244e48341c26ca2bb7d8dd594d",
+  "train_drop.csv": "3b57c63e4d8ac1ae70064ef40bf86adc20990454b4e5496a7f20d78397300cdb",
+  "train_hd.csv": "4e58dcd3eb6312f9f4d8b1def4f89fcc309d368ab514e992f620a9ff191807d2"
+ },
+ "staged": "2026-11-09 10:10:35"
+}
+staged C:\Users\ttsh1\AppData\Local\Temp\kaggle_dxl784hd\aicup2026-go-cnnv2-src: 14 files, 10.2 MB
+$ uvx --with six kaggle datasets version -p aicup2026-go-cnnv2-src -m probe v2: DataParallel, empty-pool fix, model.train() fix
+0.00B [00:00, ?B/s]0.00B [00:01, ?B/s]0.00B [00:02, ?B/s]
+Dataset version is being created. Please check progress at https://www.kaggle.com/datasets/haoping6028/aicup2026-go-cnnv2-src
+took 1.7 min

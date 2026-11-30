@@ -1,0 +1,11 @@
+[     1s] config(s) ['val'] stage fit_pp | pool B [726607] | tag '_e2p' fit 'e2p' runs [['run1', 'sid_val_s7_crop']]
+[     2s] personal profiles: 61287 confident pool-B sides (top p >= 0.8); known labelled opponents per gallery player: median 3.8, none 0.116
+[     4s]   kappa 1e+09 : calib CE stack x A 0.8805
+[     4s]   kappa 100   : calib CE stack x A 0.8537
+[     4s]   kappa 50    : calib CE stack x A 0.8499
+[     4s]   kappa 30    : calib CE stack x A 0.8488
+[     4s]   kappa 20    : calib CE stack x A 0.8491
+[     4s]   kappa 10    : calib CE stack x A 0.8520
+[     4s] kappa chosen 30 | calib CE stack x A 0.8488 (without profiles 0.8805)
+[     4s] updated logs\trials\rank-024-loo-gallery-fpp\fit_e2p.json ['ce_calib_stack_A_pp', 'pp', 'pp_grid']
+[     4s] done

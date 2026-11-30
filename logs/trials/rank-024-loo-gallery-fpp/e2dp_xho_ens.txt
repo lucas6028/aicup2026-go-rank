@@ -1,0 +1,10 @@
+[     6s] config(s) ['xho'] stage ens | pool B [909840] | tag '_e2dp' fit 'e2dp' runs [['sid_xho_d20', 'sid_xho_w192']]
+GUARD ok: xho: all 7361 classes are gallery players
+GUARD ok: xho: part holdout has zero classes
+GUARD ok: xho ens_lab_holdout: every candidate is a gallery player
+[    18s] wrote data\oppid\xho\ens_lab_holdout_e2dp.npz {'rows': (13458,), 'idx': (13458, 50), 'val': (13458, 50)}
+GUARD ok: xho ens_lab_poolB: every candidate is a gallery player
+GUARD ok: xho ens_lab_poolB: rows are exactly pool B (909840 games of gallery players)
+GUARD ok: xho ens_lab_poolB: no side has its own owner as a candidate
+[    64s] wrote data\oppid\xho\ens_lab_poolB_e2dp.npz {'rows': (909840,), 'idx': (909840, 12), 'val': (909840, 12)}
+[    64s] done

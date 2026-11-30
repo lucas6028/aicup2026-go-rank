@@ -1,0 +1,37 @@
+=== 20:39:02 embeddings: opponent side of every training game, both sides of the test games
+[20:39:07] checkpoint epoch 12 step 43332
+[20:39:09] train_opp: 1000000 sides
+[20:39:09]   512 / 1000000  (793 sides/s)
+[20:40:00]   102912 / 1000000  (2017 sides/s)
+[20:40:50]   205312 / 1000000  (2025 sides/s)
+[20:41:41]   307712 / 1000000  (2027 sides/s)
+[20:42:31]   410112 / 1000000  (2027 sides/s)
+[20:43:22]   512512 / 1000000  (2023 sides/s)
+[20:44:14]   614912 / 1000000  (2018 sides/s)
+[20:45:04]   717312 / 1000000  (2018 sides/s)
+[20:45:56]   819712 / 1000000  (2012 sides/s)
+[20:46:48]   922112 / 1000000  (2007 sides/s)
+[20:47:29] test_own: 10000 sides
+[20:47:29]   512 / 10000  (2023 sides/s)
+[20:47:34] test_opp: 10000 sides
+[20:47:34]   512 / 10000  (2017 sides/s)
+[20:47:39] done
+=== 20:47:39 encoder scores, all-players gallery
+checkpoint best.pth epoch 12 tag nnwc
+[     1s] labelled candidates 7858 variant w
+[     2s] labelled pass test 10000
+[     6s] labelled pass poolB 1000000
+[     8s] question pass test 800 profiles
+[     8s] saved
+=== 20:47:51 encoder + NB re-ranking (beta fixed at the validated value)
+beta used 0.04320382969730307
+wrote ens_final_lab_test.npz: 10000 query sides, top candidate changed for 0.289 of them
+wrote ens_final_lab_poolB.npz: 1000000 sides; top candidate changed for 0.084
+=== 20:47:59 test evidence and candidates
+=== 20:48:06 calibrated identity model (s15, fitted with the validation gallery) applied to the all-players candidates
+applying s15_model_idc_sim.json (fitted with the validation gallery); no fitting here
+wrote idc_final_lab_test.npz: 10000 sides | mean P(nobody) 0.319 | share top p > 0.5: 0.255, > 0.9: 0.102
+=== 20:48:17 joint-balance decoding of the all-players candidates (s22)
+=== 20:48:28 the same with the averaged stack as base (s23)
+=== 20:48:30 unconstrained decoding of the all-players candidate (s24)
+=== 20:48:32 done

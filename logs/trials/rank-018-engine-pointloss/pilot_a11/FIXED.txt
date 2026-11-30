@@ -1,0 +1,1 @@
+A11 pilot fixed 2026-11-09 23:37 before any 8-visit correlation: n_games=300 (30/level), rate on first 20 games: 94 s for 1640 turn-evals at 8 visits incl. startup = 4.7 s/game -> 300 games ~24 min <= 30 min. Net 9d7a6afe..., PC OpenCL KataGo 1.18.1.

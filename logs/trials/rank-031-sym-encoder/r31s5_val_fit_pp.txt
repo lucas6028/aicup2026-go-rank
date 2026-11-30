@@ -1,0 +1,17 @@
+[     6s] config(s) ['val'] stage fit_pp | pool B [726607] | tag '_r31s5' fit 'r31s5' runs [['sid_val_d20_sym', 'sid_val_w192_sym2']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val idc_lab_calib (as read by fit_pp): every candidate is a gallery player
+GUARD ok: val ens_lab_poolB (as read by the personal profiles): every candidate is a gallery player
+GUARD ok: val ens_lab_poolB (as read by the personal profiles): rows are exactly pool B (726607 games of gallery players)
+GUARD ok: val ens_lab_poolB (as read by the personal profiles): no side has its own owner as a candidate
+GUARD ok: val personal profiles: counts come from gallery files and gallery players only, never a player against himself
+[     8s] personal profiles: 67452 confident pool-B sides (top p >= 0.8); known labelled opponents per gallery player: median 4.6, none 0.106
+[    19s]   kappa 1e+09 : calib CE stack x A 0.8498
+[    19s]   kappa 100   : calib CE stack x A 0.8198
+[    20s]   kappa 50    : calib CE stack x A 0.8154
+[    20s]   kappa 30    : calib CE stack x A 0.8141
+[    20s]   kappa 20    : calib CE stack x A 0.8144
+[    20s]   kappa 10    : calib CE stack x A 0.8178
+[    20s] kappa chosen 30 | calib CE stack x A 0.8141 (without profiles 0.8498)
+[    20s] updated logs\trials\rank-024-loo-gallery-fpp\fit_r31s5.json ['ce_calib_stack_A_pp', 'pp', 'pp_grid']
+[    20s] done

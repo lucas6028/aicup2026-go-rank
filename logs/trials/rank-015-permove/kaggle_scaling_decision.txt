@@ -1,0 +1,1 @@
+DDP scaling check: 1 GPU 2093 pos/s, 2 GPUs 4377 pos/s, ratio 2.09 -> train on 2 GPU(s)

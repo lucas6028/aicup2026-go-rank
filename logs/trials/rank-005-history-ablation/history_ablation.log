@@ -1,0 +1,15 @@
+device cuda | ckpt C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\tutorial\rank-trained-models\best_model.pth
+val split 100000 {'2D': 10091, 'A': 10068, '1D': 10032, 'D': 10029, '4D': 10007, '3D': 10005, 'C': 9985, '6D': 9981, '5D': 9916, 'B': 9886}
+val: 2000 questions, 19867 games
+  2000/19867 games  31 s
+  4000/19867 games  61 s
+  6000/19867 games  90 s
+  8000/19867 games  121 s
+  10000/19867 games  151 s
+  12000/19867 games  179 s
+  14000/19867 games  209 s
+  16000/19867 games  240 s
+  18000/19867 games  267 s
+done: 19867 games, 0 parse failures, 295 s
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-005-history-ablation\ablation_logits_val.npz
+exit 0

@@ -1,0 +1,5 @@
+probe: 28045 held-out games of 4788 gallery players, 512 dims | calib games 11367
+cnn (v2 + v2b): per-game top-1 0.271 | question score 0.5954 +- 0.0145
+frozen stack (fitted on dev): 0.6749 +- 0.0111
+probe wd 0.001: train top-1 0.377 | calib per-game top-1 0.252 | question score 0.5278 +- 0.0152 | cnn + probe 0.5942 (paired to cnn -0.0012 +- 0.0020)
+   stack (rescaled, 2-fold) 0.6744 | stack + probe 0.6749 | paired +0.0005 +- 0.0022

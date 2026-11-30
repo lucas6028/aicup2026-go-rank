@@ -1,0 +1,8 @@
+[     6s] config(s) ['xdev'] stage ex | pool B [894359] | tag '_e2dp' fit 'e2dp' runs [['sid_xdev_d20', 'sid_xdev_w192']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+GUARD ok: xdev ex: the exemplars are games of gallery players only (826221 games)
+GUARD ok: xdev ex dev: no query game is among the exemplars
+[   542s] wrote data\oppid\xdev\ex_lab_dev_e2dp.npz {'rows': (14085,), 'idx': (14085, 50), 'ex': (14085, 50, 2), 'names': (2,)}
+[   542s] xdev ex dev: 14085 sides, mean max-cosine of the first candidate 0.636, of the others 0.499
+[   542s] done

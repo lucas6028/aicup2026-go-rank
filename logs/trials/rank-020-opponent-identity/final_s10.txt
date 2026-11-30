@@ -1,0 +1,17 @@
+held-out identity queries 28045; true player among the encoder top-50: 0.8014; score sd encoder 1.182 NB 20.513
+  beta  0.0000 (= 0.00 x sd ratio): top-1 0.3881  mean log p(true player | candidates) -2.1415
+  beta  0.0058 (= 0.10 x sd ratio): top-1 0.3981  mean log p(true player | candidates) -2.0774
+  beta  0.0115 (= 0.20 x sd ratio): top-1 0.4063  mean log p(true player | candidates) -2.0247
+  beta  0.0202 (= 0.35 x sd ratio): top-1 0.4160  mean log p(true player | candidates) -1.9642
+  beta  0.0288 (= 0.50 x sd ratio): top-1 0.4215  mean log p(true player | candidates) -1.9232
+  beta  0.0432 (= 0.75 x sd ratio): top-1 0.4274  mean log p(true player | candidates) -1.8908
+  beta  0.0576 (= 1.00 x sd ratio): top-1 0.4276  mean log p(true player | candidates) -1.8950
+  beta  0.0864 (= 1.50 x sd ratio): top-1 0.4229  mean log p(true player | candidates) -1.9383
+  beta  0.1440 (= 2.50 x sd ratio): top-1 0.3994  mean log p(true player | candidates) -2.0770
+  NB alone inside the candidate list: top-1 0.2741
+beta used 0.04320382969730307
+wrote ens_sim_lab_calib.npz: 11490 query sides, top candidate changed for 0.289 of them
+wrote ens_sim_lab_dev.npz: 14085 query sides, top candidate changed for 0.296 of them
+wrote ens_simtest_lab_test.npz: 10000 query sides, top candidate changed for 0.312 of them
+skip (missing) nnwc_simho_lab_holdout.npz
+wrote ens_sim_lab_poolB.npz: 726607 sides; top candidate changed for 0.084

@@ -1,0 +1,2 @@
+[    10s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\t1test2\stack\hand_test.npz (14200, 7) means {np.str_('line1'): np.float32(0.089), np.str_('line2'): np.float32(0.164), np.str_('dist'): np.float32(3.128), np.str_('far'): np.float32(0.199), np.str_('n_moves'): np.float32(218.838), np.str_('last'): np.float32(0.544), np.str_('hd1'): np.float32(0.237)}
+[    10s] done hand

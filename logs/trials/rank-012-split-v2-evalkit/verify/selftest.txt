@@ -1,0 +1,26 @@
+  ok   draws are 200 x 400
+  ok   every draw: 400 distinct players, exactly 40 per level
+  ok   n_games in 5..20 (5..20)
+  ok   games subset of the pool, one player, one colour, right level (5 draws)
+  ok   mean games per question 12.50 ~ test 12.5
+  ok   draw 0 players == rank-008 400 questions (same order)
+  ok   draw 0 game counts == rank-008 (4980 games)
+  ok   draw 0 games == rank-008 games, same order
+  ok   core contains the rank-007 question games
+  ok   oracle one-hot logp -> 1.000 (all decoders)
+  ok   random logp balanced 0.165 near chance (~0.19)
+  ok   uniform logp balanced 0.166 near chance
+  ok   always-A argmax = 0.1736 (= 0.1*(1+2/e))
+  ok   decode_balanced gives exactly 40 per level on 400 questions
+  ok   decode_balanced raises when n % 10 != 0
+  ok   missing gids raise KeyError (not skipped)
+  ok   train_players() = 6992
+  ok   assert_no_leak passes on train_v2 players
+  ok   assert_no_leak passes on train_gids()
+  ok   assert_no_leak fires on planted dev player id
+  ok   assert_no_leak fires on planted dev gid
+  ok   assert_no_leak fires on a holdout player even with allow_dev
+  ok   holdout scoring refuses without final=True
+  ok   player_folds: 515 players, 5 folds, no repeats
+  ok   draws are deterministic (regenerated == cached)
+SELFTEST PASSED (25 checks)

@@ -1,0 +1,1 @@
+chain2: train on 2 GPU(s) as session 1

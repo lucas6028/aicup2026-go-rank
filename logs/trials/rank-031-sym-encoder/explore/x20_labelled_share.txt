@@ -1,0 +1,8 @@
+sid_val_d20_sym: classes 6452 | scale 24.0
+(i)   own sides, class players, held-out games  n 28045 | top-1 correct 0.424 | top prob quantiles [0.059 0.093 0.176 0.413 0.767 0.885] | mean 0.291 | > 0.5: 0.206 | entropy mean 4.433
+(iii) own sides, players who are no class       n 30000 |                     | top prob quantiles [0.05  0.071 0.111 0.184 0.3   0.402] | mean 0.150 | > 0.5: 0.026 | entropy mean 5.289
+(ii)  opponent sides of the held-out games      n 28045 |                     | top prob quantiles [0.055 0.082 0.143 0.297 0.624 0.82 ] | mean 0.239 | > 0.5: 0.139 | entropy mean 4.744
+(ii') opponent sides in the no-class players' games n 30000 |                   | top prob quantiles [0.055 0.081 0.143 0.297 0.622 0.812] | mean 0.238 | > 0.5: 0.139 | entropy mean 4.758
+mixture fit on the top probability histogram: labelled share f = 0.645 (L1 misfit 0.018; misfit at f = 0.3: 0.164, at f = 1: 0.177)
+mixture fit on the entropy histogram: labelled share f = 0.651 (L1 misfit 0.013; misfit at f = 0.3: 0.165, at f = 1: 0.173)
+moment fit: f from the mean top probability 0.631 | from the share above 0.5: 0.627 | from the share above 0.9: 0.614

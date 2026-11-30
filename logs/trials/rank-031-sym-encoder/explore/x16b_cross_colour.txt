@@ -1,0 +1,32 @@
+dev-side players with both colours: 501
+test: B 396 W 404
+TEST                               B 396 W 404 | mutual-nearest share 0.235 | best cosine mean 0.407 | gap best-second 0.0344 | assignment mean 0.3717
+dev pool, paired share 0.00 (rep 0) B 250 W 250 | mutual-nearest share 0.248 | best cosine mean 0.403 | gap best-second 0.0303 | assignment mean 0.3647 | true partner: nearest nan, mutual nan, assigned nan
+dev pool, paired share 0.00 (rep 1) B 250 W 250 | mutual-nearest share 0.252 | best cosine mean 0.400 | gap best-second 0.0310 | assignment mean 0.3629 | true partner: nearest nan, mutual nan, assigned nan
+dev pool, paired share 0.00 (rep 2) B 250 W 250 | mutual-nearest share 0.236 | best cosine mean 0.401 | gap best-second 0.0326 | assignment mean 0.3670 | true partner: nearest nan, mutual nan, assigned nan
+dev pool, paired share 0.00 (rep 3) B 250 W 250 | mutual-nearest share 0.228 | best cosine mean 0.402 | gap best-second 0.0310 | assignment mean 0.3657 | true partner: nearest nan, mutual nan, assigned nan
+dev pool, paired share 0.00 (rep 4) B 250 W 250 | mutual-nearest share 0.232 | best cosine mean 0.396 | gap best-second 0.0342 | assignment mean 0.3624 | true partner: nearest nan, mutual nan, assigned nan
+   mean over reps: mutual 0.239 gap 0.0318 assignment 0.3645
+dev pool, paired share 0.25 (rep 0) B 250 W 250 | mutual-nearest share 0.292 | best cosine mean 0.430 | gap best-second 0.0477 | assignment mean 0.3912 | true partner: nearest 0.677, mutual 0.516, assigned 0.758
+dev pool, paired share 0.25 (rep 1) B 250 W 250 | mutual-nearest share 0.280 | best cosine mean 0.408 | gap best-second 0.0465 | assignment mean 0.3707 | true partner: nearest 0.597, mutual 0.468, assigned 0.581
+dev pool, paired share 0.25 (rep 2) B 250 W 250 | mutual-nearest share 0.292 | best cosine mean 0.416 | gap best-second 0.0493 | assignment mean 0.3763 | true partner: nearest 0.645, mutual 0.516, assigned 0.581
+dev pool, paired share 0.25 (rep 3) B 250 W 250 | mutual-nearest share 0.296 | best cosine mean 0.415 | gap best-second 0.0428 | assignment mean 0.3779 | true partner: nearest 0.629, mutual 0.484, assigned 0.645
+dev pool, paired share 0.25 (rep 4) B 250 W 250 | mutual-nearest share 0.272 | best cosine mean 0.418 | gap best-second 0.0444 | assignment mean 0.3800 | true partner: nearest 0.581, mutual 0.435, assigned 0.548
+   mean over reps: mutual 0.286 gap 0.0461 assignment 0.3792
+dev pool, paired share 0.50 (rep 0) B 250 W 250 | mutual-nearest share 0.352 | best cosine mean 0.441 | gap best-second 0.0591 | assignment mean 0.3993 | true partner: nearest 0.672, mutual 0.536, assigned 0.736
+dev pool, paired share 0.50 (rep 1) B 250 W 250 | mutual-nearest share 0.368 | best cosine mean 0.446 | gap best-second 0.0570 | assignment mean 0.4084 | true partner: nearest 0.672, mutual 0.536, assigned 0.720
+dev pool, paired share 0.50 (rep 2) B 250 W 250 | mutual-nearest share 0.408 | best cosine mean 0.446 | gap best-second 0.0645 | assignment mean 0.4078 | true partner: nearest 0.720, mutual 0.552, assigned 0.712
+dev pool, paired share 0.50 (rep 3) B 250 W 250 | mutual-nearest share 0.404 | best cosine mean 0.441 | gap best-second 0.0603 | assignment mean 0.4017 | true partner: nearest 0.632, mutual 0.520, assigned 0.688
+dev pool, paired share 0.50 (rep 4) B 250 W 250 | mutual-nearest share 0.364 | best cosine mean 0.436 | gap best-second 0.0608 | assignment mean 0.4026 | true partner: nearest 0.632, mutual 0.520, assigned 0.728
+   mean over reps: mutual 0.379 gap 0.0603 assignment 0.4040
+dev pool, paired share 1.00 (rep 0) B 250 W 250 | mutual-nearest share 0.552 | best cosine mean 0.481 | gap best-second 0.0827 | assignment mean 0.4555 | true partner: nearest 0.628, mutual 0.500, assigned 0.768
+dev pool, paired share 1.00 (rep 1) B 250 W 250 | mutual-nearest share 0.552 | best cosine mean 0.470 | gap best-second 0.0842 | assignment mean 0.4482 | true partner: nearest 0.640, mutual 0.516, assigned 0.744
+dev pool, paired share 1.00 (rep 2) B 250 W 250 | mutual-nearest share 0.568 | best cosine mean 0.480 | gap best-second 0.0843 | assignment mean 0.4571 | true partner: nearest 0.652, mutual 0.536, assigned 0.796
+dev pool, paired share 1.00 (rep 3) B 250 W 250 | mutual-nearest share 0.544 | best cosine mean 0.476 | gap best-second 0.0871 | assignment mean 0.4471 | true partner: nearest 0.644, mutual 0.516, assigned 0.836
+dev pool, paired share 1.00 (rep 4) B 250 W 250 | mutual-nearest share 0.568 | best cosine mean 0.476 | gap best-second 0.0835 | assignment mean 0.4476 | true partner: nearest 0.624, mutual 0.508, assigned 0.732
+   mean over reps: mutual 0.557 gap 0.0844 assignment 0.4511
+TEST subsample 250 per colour (rep 0) B 250 W 250 | mutual-nearest share 0.260 | best cosine mean 0.395 | gap best-second 0.0401 | assignment mean 0.3598
+TEST subsample 250 per colour (rep 1) B 250 W 250 | mutual-nearest share 0.212 | best cosine mean 0.389 | gap best-second 0.0370 | assignment mean 0.3545
+TEST subsample 250 per colour (rep 2) B 250 W 250 | mutual-nearest share 0.252 | best cosine mean 0.396 | gap best-second 0.0379 | assignment mean 0.3579
+TEST subsample 250 per colour (rep 3) B 250 W 250 | mutual-nearest share 0.260 | best cosine mean 0.383 | gap best-second 0.0351 | assignment mean 0.3506
+TEST subsample 250 per colour (rep 4) B 250 W 250 | mutual-nearest share 0.248 | best cosine mean 0.383 | gap best-second 0.0353 | assignment mean 0.3456

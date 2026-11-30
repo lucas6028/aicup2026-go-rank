@@ -1,0 +1,70 @@
+400 questions ([40, 40, 40, 40, 40, 40, 40, 40, 40, 40] per level), 12 profiles, 249 scored moves per question, 5959 s of KataGo
+non-finite log-probs: 0 of 1195200 scored entries
+top-1 match rate by profile: 15k 0.521  11k 0.529  8k 0.538  5k 0.556  2k 0.566  1d 0.556  2d 0.546  3d 0.534  4d 0.521  5d 0.509  6d 0.502  8d 0.484
+
+mean log-likelihood curve by true level (rows) and profile (columns):
+           15k    11k     8k     5k     2k     1d     2d     3d     4d     5d     6d     8d
+  D     -1.672 -1.614 -1.576 -1.568 -1.684 -1.864 -1.976 -2.109 -2.255 -2.362 -2.444 -2.640
+  C     -1.724 -1.670 -1.619 -1.576 -1.637 -1.766 -1.863 -1.983 -2.111 -2.220 -2.288 -2.480
+  B     -1.698 -1.644 -1.586 -1.521 -1.541 -1.648 -1.735 -1.838 -1.961 -2.055 -2.126 -2.300
+  A     -1.670 -1.626 -1.576 -1.499 -1.479 -1.559 -1.631 -1.723 -1.836 -1.924 -1.994 -2.163
+  1D    -1.712 -1.677 -1.627 -1.533 -1.484 -1.534 -1.586 -1.666 -1.761 -1.841 -1.911 -2.066
+  2D    -1.671 -1.632 -1.575 -1.474 -1.416 -1.460 -1.515 -1.594 -1.690 -1.770 -1.838 -1.991
+  3D    -1.674 -1.640 -1.589 -1.479 -1.398 -1.422 -1.466 -1.536 -1.617 -1.697 -1.764 -1.913
+  4D    -1.764 -1.734 -1.690 -1.578 -1.480 -1.481 -1.508 -1.568 -1.641 -1.706 -1.763 -1.894
+  5D    -1.741 -1.724 -1.681 -1.556 -1.432 -1.409 -1.430 -1.473 -1.537 -1.596 -1.654 -1.776
+  6D    -1.777 -1.764 -1.726 -1.594 -1.441 -1.384 -1.384 -1.405 -1.448 -1.493 -1.535 -1.639
+
+best profile per question (rows = true level):
+          15k   11k    8k    5k    2k    1d    2d    3d    4d    5d    6d    8d
+  D         0     0    17    23     0     0     0     0     0     0     0     0
+  C         1     0     3    32     4     0     0     0     0     0     0     0
+  B         0     0     1    25    14     0     0     0     0     0     0     0
+  A         0     1     0    11    27     1     0     0     0     0     0     0
+  1D        0     0     0     3    33     4     0     0     0     0     0     0
+  2D        0     0     1     1    36     2     0     0     0     0     0     0
+  3D        0     0     0     1    32     7     0     0     0     0     0     0
+  4D        0     0     0     1    19    15     5     0     0     0     0     0
+  5D        0     0     0     0     6    31     3     0     0     0     0     0
+  6D        1     0     0     0     4    14    13     7     1     0     0     0
+
+question score, 5-fold CV over questions (= over players):
+  humanSL curve (LR)           argmax   score 0.5077 +- 0.0203  exact 0.372
+  humanSL curve (LR)           expscore score 0.5157 +- 0.0201  exact 0.375
+  humanSL curve (LR)           balanced score 0.5076 +- 0.0200  exact 0.365
+  humanSL curve shape only     argmax   score 0.5149 +- 0.0204  exact 0.383  vs ref +0.0072 +- 0.0109
+  humanSL curve shape only     expscore score 0.5355 +- 0.0201  exact 0.398  vs ref +0.0197 +- 0.0091
+  humanSL curve shape only     balanced score 0.5395 +- 0.0201  exact 0.403  vs ref +0.0320 +- 0.0095
+  ordinal ridge (secondary)    argmax   score 0.5041 +- 0.0194  exact 0.345  vs ref -0.0036 +- 0.0213
+  ordinal ridge (secondary)    expscore score 0.4987 +- 0.0192  exact 0.335  vs ref -0.0170 +- 0.0198
+  ordinal ridge (secondary)    balanced score 0.5183 +- 0.0197  exact 0.367  vs ref +0.0108 +- 0.0163
+  ordinal ridge, shape only    argmax   score 0.4984 +- 0.0193  exact 0.338  vs ref -0.0092 +- 0.0212
+  ordinal ridge, shape only    expscore score 0.4930 +- 0.0191  exact 0.328  vs ref -0.0227 +- 0.0197
+  ordinal ridge, shape only    balanced score 0.5218 +- 0.0196  exact 0.370  vs ref +0.0142 +- 0.0162
+
+fewer scored moves per game (random subset), same LR:
+  humanSL, 5 moves/game (62/q) argmax   score 0.3992 +- 0.0201  exact 0.275  vs ref -0.1085 +- 0.0224
+  humanSL, 5 moves/game (62/q) expscore score 0.4147 +- 0.0201  exact 0.285  vs ref -0.1010 +- 0.0222
+  humanSL, 5 moves/game (62/q) balanced score 0.4192 +- 0.0203  exact 0.295  vs ref -0.0884 +- 0.0218
+  humanSL, 10 moves/game (124/q) argmax   score 0.5027 +- 0.0203  exact 0.367  vs ref -0.0050 +- 0.0203
+  humanSL, 10 moves/game (124/q) expscore score 0.4924 +- 0.0197  exact 0.343  vs ref -0.0233 +- 0.0195
+  humanSL, 10 moves/game (124/q) balanced score 0.4877 +- 0.0196  exact 0.335  vs ref -0.0199 +- 0.0194
+
+fewer profiles (cost knob), all scored moves:
+  every other profile (6)      argmax   score 0.5136 +- 0.0203  exact 0.378  vs ref +0.0059 +- 0.0119
+  every other profile (6)      expscore score 0.5203 +- 0.0199  exact 0.375  vs ref +0.0046 +- 0.0104
+  every other profile (6)      balanced score 0.5144 +- 0.0199  exact 0.370  vs ref +0.0068 +- 0.0109
+  4 profiles 15k/5k/1d/5d      argmax   score 0.5098 +- 0.0201  exact 0.370  vs ref +0.0021 +- 0.0134
+  4 profiles 15k/5k/1d/5d      expscore score 0.5240 +- 0.0197  exact 0.375  vs ref +0.0083 +- 0.0117
+  4 profiles 15k/5k/1d/5d      balanced score 0.5355 +- 0.0201  exact 0.398  vs ref +0.0279 +- 0.0119
+
+CNN reference -- NOT a fair comparison: ~90% of these exact games were in the CNN training split (cnn_seen_share.txt), so CNN and humanSL+CNN numbers are inflated; never fit submission weights here:
+  CNN logprob (no CV)          argmax   score 0.5734 +- 0.0200  exact 0.440  vs ref +0.0657 +- 0.0262
+  CNN logprob (no CV)          expscore score 0.5459 +- 0.0184  exact 0.367  vs ref +0.0302 +- 0.0263
+  CNN logprob (no CV)          balanced score 0.6156 +- 0.0197  exact 0.485  vs ref +0.1080 +- 0.0255
+  CNN logprob via LR (CV)      argmax   score 0.5710 +- 0.0197  exact 0.427  vs ref +0.0633 +- 0.0246
+  CNN logprob via LR (CV)      expscore score 0.5699 +- 0.0194  exact 0.420  vs ref +0.0542 +- 0.0249
+  CNN logprob via LR (CV)      balanced score 0.5885 +- 0.0195  exact 0.445  vs ref +0.0809 +- 0.0256
+  humanSL + CNN (LR, CV)       argmax   score 0.5781 +- 0.0194  exact 0.430  vs ref +0.0704 +- 0.0196
+  humanSL + CNN (LR, CV)       expscore score 0.6130 +- 0.0194  exact 0.475  vs ref +0.0972 +- 0.0204
+  humanSL + CNN (LR, CV)       balanced score 0.6139 +- 0.0193  exact 0.475  vs ref +0.1063 +- 0.0199

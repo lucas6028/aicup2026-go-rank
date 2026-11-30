@@ -1,0 +1,2 @@
+held_out_games,encoder_top1_pct,encoder_nb_top1_pct,in_top50_pct,nearest_game_alone_top1_pct,median_share_most_frequent_opponent_pct,median_share_top3_opponents_pct,top_decile_repeat_pct,top_decile_repeat_chance_pct,harvest_sides,harvest_pct_of_games
+28045,38.8,42.7,80.1,3.7,2.6,6.5,52.4,27.4,96358,9.6

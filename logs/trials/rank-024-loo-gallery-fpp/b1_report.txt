@@ -1,0 +1,28 @@
+recall of a player's other sides at false-match rates 1e-3 / 1e-4 per question (30,000 distractor sides)
+encoder prototype (run1)           same colour: 0.380 / 0.144 | other colour: 0.028 / 0.003
+NB opening profile                 same colour: 0.221 / 0.080 | other colour: 0.000 / 0.000
+  enc_z + 0.00 nb_z (same colour only), fit half same colour: 0.356 / 0.131 | other colour: 0.000 / 0.000
+  enc_z + 0.00 nb_z (same colour only), other half same colour: 0.410 / 0.156 | other colour: 0.000 / 0.000
+  enc_z + 0.25 nb_z (same colour only), fit half same colour: 0.372 / 0.148 | other colour: 0.000 / 0.000
+  enc_z + 0.25 nb_z (same colour only), other half same colour: 0.426 / 0.175 | other colour: 0.000 / 0.000
+  enc_z + 0.50 nb_z (same colour only), fit half same colour: 0.366 / 0.143 | other colour: 0.000 / 0.000
+  enc_z + 0.50 nb_z (same colour only), other half same colour: 0.413 / 0.165 | other colour: 0.000 / 0.000
+  enc_z + 0.75 nb_z (same colour only), fit half same colour: 0.348 / 0.132 | other colour: 0.000 / 0.000
+  enc_z + 0.75 nb_z (same colour only), other half same colour: 0.392 / 0.153 | other colour: 0.000 / 0.000
+  enc_z + 1.00 nb_z (same colour only), fit half same colour: 0.333 / 0.123 | other colour: 0.000 / 0.000
+  enc_z + 1.00 nb_z (same colour only), other half same colour: 0.372 / 0.145 | other colour: 0.000 / 0.000
+  enc_z + 1.50 nb_z (same colour only), fit half same colour: 0.309 / 0.112 | other colour: 0.000 / 0.000
+  enc_z + 1.50 nb_z (same colour only), other half same colour: 0.338 / 0.132 | other colour: 0.000 / 0.000
+  enc_z + 2.00 nb_z (same colour only), fit half same colour: 0.287 / 0.103 | other colour: 0.000 / 0.000
+  enc_z + 2.00 nb_z (same colour only), other half same colour: 0.319 / 0.122 | other colour: 0.000 / 0.000
+  enc_z + 3.00 nb_z (same colour only), fit half same colour: 0.267 / 0.093 | other colour: 0.000 / 0.000
+  enc_z + 3.00 nb_z (same colour only), other half same colour: 0.298 / 0.114 | other colour: 0.000 / 0.000
+gamma chosen on the fit half: 0.25 -> other half recall at 1e-4: 0.175, at 1e-3: 0.426
+  combined, question size 5        same colour: 0.443 / 0.180 | other colour: 0.000 / 0.000
+  encoder only, question size 5    same colour: 0.424 / 0.171 | other colour: 0.032 / 0.002
+  combined, question size 10       same colour: 0.374 / 0.150 | other colour: 0.000 / 0.000
+  encoder only, question size 10   same colour: 0.357 / 0.132 | other colour: 0.017 / 0.001
+  combined, question size 15       same colour: 0.368 / 0.151 | other colour: 0.000 / 0.000
+  encoder only, question size 15   same colour: 0.351 / 0.137 | other colour: 0.035 / 0.011
+  combined, question size 20       same colour: 0.409 / 0.166 | other colour: 0.000 / 0.000
+  encoder only, question size 20   same colour: 0.383 / 0.138 | other colour: 0.029 / 0.001

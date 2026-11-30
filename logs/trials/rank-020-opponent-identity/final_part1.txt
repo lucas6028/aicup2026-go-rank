@@ -1,0 +1,41 @@
+=== 09:16:30 embeddings (best.pth)
+[09:16:49] checkpoint epoch 13 step 34021
+[09:16:56] train_own: 64706 sides
+[09:16:58]   512 / 64706  (276 sides/s)
+[09:18:10] train_opp: 752182 sides
+[09:18:11]   512 / 752182  (1008 sides/s)
+[09:19:20]   102912 / 752182  (1481 sides/s)
+[09:20:30]   205312 / 752182  (1475 sides/s)
+[09:21:39]   307712 / 752182  (1473 sides/s)
+[09:22:51]   410112 / 752182  (1460 sides/s)
+[09:24:05]   512512 / 752182  (1446 sides/s)
+[09:25:18]   614912 / 752182  (1438 sides/s)
+[09:26:31]   717312 / 752182  (1433 sides/s)
+[09:27:02] test_own: 10000 sides
+[09:27:03]   512 / 10000  (777 sides/s)
+[09:27:10] test_opp: 10000 sides
+[09:27:10]   512 / 10000  (1298 sides/s)
+[09:27:17] done
+=== 09:27:31 encoder scores, sim
+checkpoint best.pth epoch 13 tag nnwc
+[     9s] labelled candidates 6452 variant w
+[    26s] labelled pass calib 11490
+[    26s] labelled pass dev 14085
+[    32s] labelled pass poolB 726607
+[    33s] labelled pass val 28045
+[    64s] question pass gsim 8000 profiles
+[   141s] question pass calib 8000 profiles
+[   213s] question pass dev 7600 profiles
+[   213s] saved
+=== 09:31:38 encoder scores, simtest
+checkpoint best.pth epoch 13 tag nnwc
+[    46s] labelled candidates 6452 variant w
+[    59s] labelled pass test 10000
+[   110s] question pass test 800 profiles
+[   110s] saved
+=== 09:35:31 J1: joint fit, B = encoder prototypes
+=== 10:05:44 J2: joint fit, B = NB profiles
+=== 10:48:03 waiting for the NB pool-B scores (s13) if still running
+=== 10:48:46 ensemble candidates (beta on held-out identity), incl. pool B
+=== 11:09:56 J3: joint fit, encoder + NB everywhere, B = NB profiles
+=== 11:52:38 part 1 done

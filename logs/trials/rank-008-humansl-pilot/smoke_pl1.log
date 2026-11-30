@@ -1,0 +1,6 @@
+10 questions, 115 games, 12 profiles, up to 30 moves/game -> 41400 evaluations
+  20000/41400 evals  276 s  72 evals/s
+  40000/41400 evals  358 s  112 evals/s
+done: 41400/41400 evals in 364 s (114 evals/s); 0 errors, 0 warnings, 0 non-finite
+wrote logs/trials/rank-008-humansl-pilot/smoke_pl1.npz
+exit=0

@@ -1,0 +1,16 @@
+pilot_dev_core.npz split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.4026 +/- 0.0105 (player-bootstrap SE)   draw0 0.4059   exact 0.2633
+  secondary expscore 0.3330 +/- 0.0090 (player-bootstrap SE)   draw0 0.3346   exact 0.2232
+  secondary argmax   0.3538 +/- 0.0054 (player-bootstrap SE)   draw0 0.3629   exact 0.2516
+  per-level (balanced): D 0.650  C 0.512  B 0.393  A 0.350  1D 0.287  2D 0.270  3D 0.314  4D 0.325  5D 0.422  6D 0.503
+games-per-question curve (balanced +/- SE / expscore):
+  n= 5  0.3536 +/- 0.0079  /  0.3169   draw0 0.3401
+  n=10  0.3992 +/- 0.0101  /  0.3322   draw0 0.3850
+  n=15  0.4212 +/- 0.0116  /  0.3391   draw0 0.4071
+  n=20  0.4347 +/- 0.0129  /  0.3413   draw0 0.4463
+--- identity only (logp_sym0)
+pilot_sym0_dev_core.npz split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.3929 +/- 0.0104 (player-bootstrap SE)   draw0 0.3933   exact 0.2611
+  secondary expscore 0.3308 +/- 0.0088 (player-bootstrap SE)   draw0 0.3450   exact 0.2214
+  secondary argmax   0.3482 +/- 0.0057 (player-bootstrap SE)   draw0 0.3525   exact 0.2479
+  per-level (balanced): D 0.646  C 0.510  B 0.401  A 0.324  1D 0.271  2D 0.267  3D 0.300  4D 0.318  5D 0.419  6D 0.473

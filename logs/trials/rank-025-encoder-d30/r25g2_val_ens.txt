@@ -1,0 +1,11 @@
+[     6s] config(s) ['val'] stage ens | pool B [726607] | tag '_r25g2' fit 'r25g2' runs [['sid_val_d20', 'sid_val_w192', 'sid_val_d30']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val ens_lab_dev: every candidate is a gallery player
+[    18s] wrote data\oppid\val\ens_lab_dev_r25g2.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+GUARD ok: val ens_lab_calib: every candidate is a gallery player
+[    19s] wrote data\oppid\val\ens_lab_calib_r25g2.npz {'rows': (11490,), 'idx': (11490, 50), 'val': (11490, 50)}
+GUARD ok: val ens_lab_poolB: every candidate is a gallery player
+GUARD ok: val ens_lab_poolB: rows are exactly pool B (726607 games of gallery players)
+GUARD ok: val ens_lab_poolB: no side has its own owner as a candidate
+[    72s] wrote data\oppid\val\ens_lab_poolB_r25g2.npz {'rows': (726607,), 'idx': (726607, 12), 'val': (726607, 12)}
+[    73s] done

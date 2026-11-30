@@ -1,0 +1,24 @@
+stack                                          expscore 0.6749 balanced 0.6722 CE 1.0853 
+stack x A                                      expscore 0.7480 balanced 0.7530 CE 0.8889 
+stack x A x B(NB profiles, legacy)             expscore 0.7520 balanced 0.7570 CE 0.8827 
+encoder-prototype top question score per pool side: median 10.46 sd 2.17, 99.9 pct 18.06
+  grid a 2.0 thr 4.0 sd: CE 0.8889 expected matched 0.00
+  grid a 2.0 thr 6.0 sd: CE 0.8889 expected matched 0.00
+  grid a 2.0 thr 8.0 sd: CE 0.8889 expected matched 0.00
+  grid a 4.0 thr 4.0 sd: CE 0.8889 expected matched 0.00
+  grid a 4.0 thr 6.0 sd: CE 0.8889 expected matched 0.00
+  grid a 4.0 thr 8.0 sd: CE 0.8889 expected matched 0.00
+  grid a 8.0 thr 4.0 sd: CE 0.8889 expected matched 0.00
+  grid a 8.0 thr 6.0 sd: CE 0.8889 expected matched 0.00
+  grid a 8.0 thr 8.0 sd: CE 0.8889 expected matched 0.00
+fitted (slope per sd, threshold in sd above the median): [4.54  0.745] | expected matched sides per question 0.50, confident 0.24
+stack x A x B(encoder prototypes)              expscore 0.7580 balanced 0.7610 CE 0.8696 
+stack x A x B(NB) x B(encoder prototypes)      expscore 0.7575 balanced 0.7619 CE 0.8717 
+stack x B(encoder prototypes)                  expscore 0.6898 balanced 0.6876 CE 1.0517 
+B(encoder prototypes) alone                    expscore 0.4425 balanced 0.4930 CE 2.1051 
+B(NB) alone                                    expscore 0.4058 balanced 0.4521 CE 2.0628 
+A alone                                        expscore 0.6941 balanced 0.6969 CE 1.0696 
+  n=5: stack x A x B(NB) 0.6724 | stack x A x B(enc) 0.6765 | both 0.6815
+  n=10: stack x A x B(NB) 0.7612 | stack x A x B(enc) 0.7694 | both 0.7671
+  n=15: stack x A x B(NB) 0.7632 | stack x A x B(enc) 0.7742 | both 0.7716
+  n=20: stack x A x B(NB) 0.8104 | stack x A x B(enc) 0.8107 | both 0.8088

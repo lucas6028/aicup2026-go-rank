@@ -1,0 +1,16 @@
+[    6s] exemplars: 670044 games of 6452 players, 2 members
+[  292s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\oppid\val\k1_ex_val_e2d.npy (28045, 50, 5)
+[  292s]   max    alone: top-1 0.3596 (encoder rows: 0.4224) | true player 0.624, others 0.487 (mean score)
+[  292s]   kde8   alone: top-1 0.2684 (encoder rows: 0.4224) | true player -5.343, others -6.118 (mean score)
+[  292s]   kde16  alone: top-1 0.3002 (encoder rows: 0.4224) | true player -9.652, others -11.459 (mean score)
+[  292s]   kde32  alone: top-1 0.3335 (encoder rows: 0.4224) | true player -16.676, others -20.720 (mean score)
+[  292s]   kde64  alone: top-1 0.3496 (encoder rows: 0.4224) | true player -29.220, others -37.668 (mean score)
+[  297s] s15 + (nothing)                    log p(truth) -1.9993 | top-1 0.4398 | top p > 0.5: 0.327 (right 0.848), > 0.9: 0.129 (right 0.984) | truth removed: log p(nobody) -0.7644, top p > 0.5: 0.061
+[  301s] s15 + max                          log p(truth) -1.9772 | top-1 0.4470 | top p > 0.5: 0.335 (right 0.850), > 0.9: 0.133 (right 0.985) | truth removed: log p(nobody) -0.7556, top p > 0.5: 0.061
+[  305s] s15 + kde16                        log p(truth) -1.9989 | top-1 0.4398 | top p > 0.5: 0.331 (right 0.845), > 0.9: 0.133 (right 0.981) | truth removed: log p(nobody) -0.7607, top p > 0.5: 0.062
+[  310s] s15 + kde32                        log p(truth) -1.9877 | top-1 0.4444 | top p > 0.5: 0.335 (right 0.846), > 0.9: 0.134 (right 0.985) | truth removed: log p(nobody) -0.7563, top p > 0.5: 0.061
+[  314s] s15 + kde64                        log p(truth) -1.9783 | top-1 0.4463 | top p > 0.5: 0.336 (right 0.850), > 0.9: 0.134 (right 0.985) | truth removed: log p(nobody) -0.7547, top p > 0.5: 0.061
+[  319s] s15 + max+kde16                    log p(truth) -1.9474 | top-1 0.4515 | top p > 0.5: 0.341 (right 0.851), > 0.9: 0.138 (right 0.982) | truth removed: log p(nobody) -0.7529, top p > 0.5: 0.063
+[  325s] s15 + max+kde32                    log p(truth) -1.9633 | top-1 0.4492 | top p > 0.5: 0.339 (right 0.847), > 0.9: 0.136 (right 0.983) | truth removed: log p(nobody) -0.7539, top p > 0.5: 0.063
+[  330s] s15 + kde8+kde32                   log p(truth) -1.9427 | top-1 0.4497 | top p > 0.5: 0.344 (right 0.851), > 0.9: 0.138 (right 0.986) | truth removed: log p(nobody) -0.7497, top p > 0.5: 0.062
+[  347s] s15 + max+kde8+kde16+kde32+kde64   log p(truth) -1.9398 | top-1 0.4509 | top p > 0.5: 0.345 (right 0.852), > 0.9: 0.139 (right 0.983) | truth removed: log p(nobody) -0.7488, top p > 0.5: 0.062

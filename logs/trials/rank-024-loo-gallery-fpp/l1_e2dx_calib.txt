@@ -1,0 +1,16 @@
+pi0 rows should sum to 1: min 0.862 max 1.076 (conditions 0-2)
+level table vs the level averages of the soft counts (even games): mean opponent level differs by [ 0.56  0.5   0.46  0.32  0.24  0.09 -0.07 -0.34 -0.54 -0.71]
+gallery players with recognised opponents: 6592; soft count per player (all conditions): median 11.2, quartiles 5.0 / 33.5
+even games, 1926 players with >= 20 recognised opponents: mean opponent level, personal minus level table: sd 0.39 levels (binomial noise alone would give about 0.25)
+  kappa 1e+09 : stack x A CE 0.8515 score 0.7647 | halves 0.8537 / 0.8491
+  kappa 300   : stack x A CE 0.8425 score 0.7685 | halves 0.8430 / 0.8420
+  kappa 100   : stack x A CE 0.8345 score 0.7679 | halves 0.8333 / 0.8359
+  kappa 30    : stack x A CE 0.8257 score 0.7699 | halves 0.8228 / 0.8289
+  kappa 10    : stack x A CE 0.8219 score 0.7720 | halves 0.8193 / 0.8248
+  kappa 3     : stack x A CE 0.8238 score 0.7723 | halves 0.8241 / 0.8235
+offset model: 2328 players with >= 20 soft counts: sd of the raw offset 0.396, noise 0.255 -> tau 0.303 levels; shrunk offsets of all gallery players: sd 0.166
+  offset, gamma 0.0: stack x A CE 0.8515 score 0.7647 | halves 0.8537 / 0.8491
+  offset, gamma 0.5: stack x A CE 0.8481 score 0.7650 | halves 0.8509 / 0.8451
+  offset, gamma 1.0: stack x A CE 0.8456 score 0.7648 | halves 0.8486 / 0.8423
+  offset, gamma 1.5: stack x A CE 0.8441 score 0.7645 | halves 0.8468 / 0.8410
+kappa chosen on half 1: 10 -> half 2 CE 0.8248 (today 0.8491) | chosen on half 2: 3 -> half 1 CE 0.8241 (today 0.8537)

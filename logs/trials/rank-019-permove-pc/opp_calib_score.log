@@ -1,0 +1,10 @@
+applying calibrator C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/permove_pc_calibration.json {'gen': (0.11907, 0.0), 'disc': (0.0, 0.004841), 'both': (0.0404, 0.004062)}
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove\permove_pc_opp_dev.npz 14091 games
+[permove_pc_opp both, agg=sumlogp] split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5902 +/- 0.0110 (player-bootstrap SE)   draw0 0.5956   exact 0.4343
+  secondary expscore 0.5871 +/- 0.0111 (player-bootstrap SE)   draw0 0.5813   exact 0.4234
+  secondary argmax   0.5880 +/- 0.0113 (player-bootstrap SE)   draw0 0.5784   exact 0.4333
+  per-level (balanced): D 0.795  C 0.666  B 0.624  A 0.539  1D 0.483  2D 0.422  3D 0.539  4D 0.532  5D 0.610  6D 0.693
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove\permove_pc_opp_holdout.npz 13471 games
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove\permove_pc_opp_test.npz 10000 games
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove\permove_pc_opp_calib.npz 11490 games

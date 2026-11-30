@@ -1,0 +1,9 @@
+[     1s] config(s) ['val'] stage fit_idc | pool B [726607] | tag '_e3x' fit 'e3x' runs [['sid_val_s7_crop', 'sid_val_d20', 'sid_val_w192']]
+GUARD ok: val: all 6452 classes are gallery players
+[     8s] identity queries 28045 (true player among the 50 candidates: 0.828); F_IN = 0.8
+[     8s] held-out half of the players, true player present: mean log p(truth) -1.9898 | top-1 0.4428 | mean top p 0.407 | share top p > 0.5: 0.329, > 0.9: 0.130
+[     8s]    reliability (top p bin: share of queries, accuracy): [0.0,0.2) 0.372/0.14  [0.2,0.4) 0.234/0.33  [0.4,0.6) 0.115/0.55  [0.6,0.8) 0.092/0.77  [0.8,0.9) 0.097/0.91  [0.9,1.0) 0.090/1.00
+[    13s] candidate weights: enc +0.665, nb +0.289, enc - best enc +0.725, nb - best nb +0.423, enc first +0.029, nb first +0.300, both first +0.276, log games -0.135
+[    13s] nobody weights:    const +1.935, best enc +0.060, best nb +0.134, enc gap 1-2 -0.435, nb gap 1-2 -0.423, agree +0.364
+[    13s] updated logs\trials\rank-024-loo-gallery-fpp\fit_e3x.json ['f_in', 'idc_heldout_half', 'norm', 'v', 'w']
+[    13s] done

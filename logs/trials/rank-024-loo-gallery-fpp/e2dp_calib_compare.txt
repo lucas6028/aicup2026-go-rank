@@ -1,0 +1,7 @@
+SET calib, draws 0-7, 400 questions per draw, 400 players
+  stack alone            expscore 0.6749 +- 0.0111 | balanced 0.6722 | CE 1.0853 | n=5/10/15/20: 0.614 / 0.669 / 0.698 / 0.718
+reference data/oppid/val/LL_calib_e2dx.npz: expscore 0.7691
+data/oppid/val/LL_calib_e2dp.npz
+  stack x A              expscore 0.7733 +- 0.0100 | balanced 0.7730 | CE 0.8191 | n=5/10/15/20: 0.690 / 0.774 / 0.792 / 0.837
+  stack x A x B          expscore 0.7757 +- 0.0100 | balanced 0.7772 | CE 0.8140 | n=5/10/15/20: 0.701 / 0.776 / 0.791 / 0.835
+  paired difference to the reference: +0.0066 +- 0.0035 (player bootstrap); better on 0.043 of questions, worse on 0.032

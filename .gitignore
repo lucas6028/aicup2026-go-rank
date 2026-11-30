@@ -1,0 +1,29 @@
+# 資料：官方訓練集、測試集一律不進版控
+# tutorial/training、tutorial/tests 是連到 Go_Dataset/ 的連結（見 README）
+tutorial/training
+tutorial/tests
+*_test_public.csv
+*_test_private.csv
+
+# 特徵、權重、推論輸出：體積大，可由程式重新產生
+tutorial/rank-features/
+tutorial/rank-trained-models/
+tutorial/*.csv
+*.pth
+*.pt
+*.npz
+*.npy
+
+# 執行產物與環境
+runs/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# 外部工具與模型（KataGo 執行檔、humanSL 權重）：自行下載，見 logs/trials/rank-008
+ext/
+# Kaggle 輸出資料夾連帶下載回來的 KataGo 網路（約 98 MB）
+*.bin.gz
+
+# 前處理輸出（src/preprocess.py 產生，約 1 GB）：自行重建，見 logs/trials/rank-010
+data/

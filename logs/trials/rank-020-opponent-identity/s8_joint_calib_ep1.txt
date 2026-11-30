@@ -1,0 +1,33 @@
+ 
+stack alone: CE 1.0840 argmax score 0.6774 
+calib top labelled score: median 8.52 sd 1.47
+a 0.7 nobody at median + 0 sd (c0 6.0): mean p_none 0.181 share top p > 0.5 0.042 | A alone CE 1.6733 score 0.4917 | stack x A CE 1.1513 score 0.6766
+a 0.7 nobody at median + 1 sd (c0 7.0): mean p_none 0.364 share top p > 0.5 0.032 | A alone CE 1.6379 score 0.4938 | stack x A CE 1.1132 score 0.6835
+a 0.7 nobody at median + 2 sd (c0 8.0): mean p_none 0.590 share top p > 0.5 0.020 | A alone CE 1.6217 score 0.4932 | stack x A CE 1.0701 score 0.6875
+a 0.7 nobody at median + 3 sd (c0 9.0): mean p_none 0.784 share top p > 0.5 0.007 | A alone CE 1.6762 score 0.4913 | stack x A CE 1.0398 score 0.6946
+a 0.7 nobody at median + 4 sd (c0 10.1): mean p_none 0.903 share top p > 0.5 0.001 | A alone CE 1.8344 score 0.4836 | stack x A CE 1.0333 score 0.6947
+a 1.0 nobody at median + 0 sd (c0 8.5): mean p_none 0.240 share top p > 0.5 0.107 | A alone CE 1.6406 score 0.5030 | stack x A CE 1.1302 score 0.6805
+a 1.0 nobody at median + 1 sd (c0 10.0): mean p_none 0.516 share top p > 0.5 0.069 | A alone CE 1.5972 score 0.5045 | stack x A CE 1.0744 score 0.6879
+a 1.0 nobody at median + 2 sd (c0 11.5): mean p_none 0.774 share top p > 0.5 0.034 | A alone CE 1.6338 score 0.4931 | stack x A CE 1.0314 score 0.6983
+a 1.0 nobody at median + 3 sd (c0 12.9): mean p_none 0.919 share top p > 0.5 0.012 | A alone CE 1.8127 score 0.4800 | stack x A CE 1.0234 score 0.6970
+a 1.0 nobody at median + 4 sd (c0 14.4): mean p_none 0.976 share top p > 0.5 0.002 | A alone CE 2.0551 score 0.4667 | stack x A CE 1.0435 score 0.6926
+a 1.5 nobody at median + 0 sd (c0 12.8): mean p_none 0.328 share top p > 0.5 0.222 | A alone CE 1.6335 score 0.5035 | stack x A CE 1.1059 score 0.6816
+a 1.5 nobody at median + 1 sd (c0 15.0): mean p_none 0.677 share top p > 0.5 0.113 | A alone CE 1.6129 score 0.4938 | stack x A CE 1.0437 score 0.6977
+a 1.5 nobody at median + 2 sd (c0 17.2): mean p_none 0.891 share top p > 0.5 0.045 | A alone CE 1.7418 score 0.4702 | stack x A CE 1.0195 score 0.6999
+a 1.5 nobody at median + 3 sd (c0 19.4): mean p_none 0.971 share top p > 0.5 0.013 | A alone CE 1.9846 score 0.4506 | stack x A CE 1.0353 score 0.6969
+a 1.5 nobody at median + 4 sd (c0 21.6): mean p_none 0.994 share top p > 0.5 0.002 | A alone CE 2.1935 score 0.4432 | stack x A CE 1.0637 score 0.6844
+a 2.0 nobody at median + 0 sd (c0 17.0): mean p_none 0.389 share top p > 0.5 0.314 | A alone CE 1.6485 score 0.4934 | stack x A CE 1.0909 score 0.6822
+a 2.0 nobody at median + 1 sd (c0 20.0): mean p_none 0.748 share top p > 0.5 0.138 | A alone CE 1.6643 score 0.4773 | stack x A CE 1.0364 score 0.6993
+a 2.0 nobody at median + 2 sd (c0 22.9): mean p_none 0.924 share top p > 0.5 0.049 | A alone CE 1.8174 score 0.4544 | stack x A CE 1.0227 score 0.6996
+a 2.0 nobody at median + 3 sd (c0 25.8): mean p_none 0.980 share top p > 0.5 0.014 | A alone CE 2.0506 score 0.4422 | stack x A CE 1.0452 score 0.6935
+a 2.0 nobody at median + 4 sd (c0 28.8): mean p_none 0.996 share top p > 0.5 0.002 | A alone CE 2.2352 score 0.4314 | stack x A CE 1.0722 score 0.6803
+a 3.0 nobody at median + 0 sd (c0 25.6): mean p_none 0.449 share top p > 0.5 0.409 | A alone CE 1.6796 score 0.4807 | stack x A CE 1.0767 score 0.6823
+a 3.0 nobody at median + 1 sd (c0 30.0): mean p_none 0.797 share top p > 0.5 0.156 | A alone CE 1.7382 score 0.4557 | stack x A CE 1.0361 score 0.6968
+a 3.0 nobody at median + 2 sd (c0 34.4): mean p_none 0.940 share top p > 0.5 0.051 | A alone CE 1.8840 score 0.4395 | stack x A CE 1.0305 score 0.6982
+a 3.0 nobody at median + 3 sd (c0 38.8): mean p_none 0.984 share top p > 0.5 0.014 | A alone CE 2.0975 score 0.4346 | stack x A CE 1.0536 score 0.6896
+a 3.0 nobody at median + 4 sd (c0 43.2): mean p_none 0.997 share top p > 0.5 0.002 | A alone CE 2.2638 score 0.4180 | stack x A CE 1.0791 score 0.6791
+a 5.0 nobody at median + 0 sd (c0 42.6): mean p_none 0.483 share top p > 0.5 0.465 | A alone CE 1.7184 score 0.4631 | stack x A CE 1.0711 score 0.6851
+a 5.0 nobody at median + 1 sd (c0 49.9): mean p_none 0.819 share top p > 0.5 0.167 | A alone CE 1.7940 score 0.4389 | stack x A CE 1.0375 score 0.6948
+a 5.0 nobody at median + 2 sd (c0 57.3): mean p_none 0.946 share top p > 0.5 0.052 | A alone CE 1.9310 score 0.4307 | stack x A CE 1.0398 score 0.6956
+a 5.0 nobody at median + 3 sd (c0 64.6): mean p_none 0.985 share top p > 0.5 0.014 | A alone CE 2.1243 score 0.4208 | stack x A CE 1.0581 score 0.6885
+a 5.0 nobody at median + 4 sd (c0 72.0): mean p_none 0.998 share top p > 0.5 0.002 | A alone CE 2.2782 score 0.3923 | stack x A CE 1.0829 score 0.6774 [exited with code 0] 

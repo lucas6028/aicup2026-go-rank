@@ -1,0 +1,6 @@
+[    5s] exemplars: 670044 games of 6452 players, 2 members
+[  132s] s15 + max+kde16                    log p(truth) -1.9474 | top-1 0.4515 | top p > 0.5: 0.341 (right 0.851), > 0.9: 0.138 (right 0.982) | truth removed: log p(nobody) -0.7529, top p > 0.5: 0.063
+[  137s] s15 + max_sc+kde16_sc              log p(truth) -1.9534 | top-1 0.4503 | top p > 0.5: 0.341 (right 0.850), > 0.9: 0.137 (right 0.984) | truth removed: log p(nobody) -0.7522, top p > 0.5: 0.064
+[  151s] s15 + max+kde16+max_sc+kde16_sc    log p(truth) -1.9475 | top-1 0.4515 | top p > 0.5: 0.342 (right 0.851), > 0.9: 0.138 (right 0.983) | truth removed: log p(nobody) -0.7522, top p > 0.5: 0.063
+[  161s] s15 + max+kde16+max_sc             log p(truth) -1.9476 | top-1 0.4515 | top p > 0.5: 0.341 (right 0.851), > 0.9: 0.138 (right 0.982) | truth removed: log p(nobody) -0.7526, top p > 0.5: 0.063
+[  167s] s15 + kde16+max_sc                 log p(truth) -1.9491 | top-1 0.4508 | top p > 0.5: 0.340 (right 0.851), > 0.9: 0.137 (right 0.982) | truth removed: log p(nobody) -0.7531, top p > 0.5: 0.062

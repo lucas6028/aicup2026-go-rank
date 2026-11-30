@@ -1,0 +1,12 @@
+calibrator gen  permove_d20dry: a 0.11015 c 0 ce 1.482432 | permove: a 0.11015 c 0 ce 1.482432 | max |b diff| 0
+calibrator disc permove_d20dry: a 0 c 0.00431676 ce 1.298987 | permove: a 0 c 0.00431676 ce 1.298987 | max |b diff| 0
+calibrator both permove_d20dry: a 0.0318153 c 0.0036971 ce 1.286712 | permove: a 0.0318153 c 0.0036971 ce 1.286712 | max |b diff| 0
+permove_d20dry_dev     vs permove_dev          gids identical True (52748) | max |logp diff| 0
+permove_d20dry_calib   vs permove_calib        gids identical True (43337) | max |logp diff| 0
+permove_d20dry_test    vs permove_test         gids identical True (10000) | max |logp diff| 0
+permove_d20dry_holdout vs permove_holdout      gids identical True (44062) | max |logp diff| 0
+permove_d20dry_opp_dev vs permove_opp_dev      gids identical True (14091) | max |logp diff| 0
+permove_d20dry_opp_calib vs permove_opp_calib    gids identical True (11490) | max |logp diff| 0
+permove_d20dry_opp_test vs permove_opp_test     gids identical True (10000) | max |logp diff| 0
+permove_d20dry_opp_holdout vs permove_opp_holdout  gids identical True (13471) | max |logp diff| 0
+fake member reproduces the frozen 10x128 files: worst max |logp diff| 0 -> OK

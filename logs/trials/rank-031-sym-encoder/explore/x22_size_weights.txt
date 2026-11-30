@@ -1,0 +1,12 @@
+  half 0 n= 5 weights (stack, A) = (0.490, 0.936)
+  half 0 n=10 weights (stack, A) = (0.674, 0.862)
+  half 0 n=15 weights (stack, A) = (0.696, 0.731)
+  half 0 n=20 weights (stack, A) = (0.640, 0.781)
+  half 1 n= 5 weights (stack, A) = (0.561, 1.117)
+  half 1 n=10 weights (stack, A) = (0.592, 1.082)
+  half 1 n=15 weights (stack, A) = (0.673, 0.750)
+  half 1 n=20 weights (stack, A) = (0.525, 0.746)
+global weights 0.7742 | per-size weights 0.7763 | paired +0.0021 +- 0.0018
+  half 0: stack 0.589, A 0.836 x (n/10)^-0.143
+  half 1: stack 0.588, A 0.937 x (n/10)^-0.340
+global + size exponent on A 0.7754 | paired +0.0012 +- 0.0013

@@ -1,0 +1,4 @@
+[16:17:04] checkpoint epoch 5 step 13085 | symmetries averaged: 1
+[16:17:05] train_own: 28045 sides
+[16:17:06]   512 / 28045  (664 sides/s)
+[16:17:32] done

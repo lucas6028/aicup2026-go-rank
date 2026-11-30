@@ -1,0 +1,32 @@
+[    15s] REGRESS stack logp vs test_qlogp_l1_ord_tau_full_20261110: max |diff| 0.00e+00
+[    16s] REGRESS hand features vs data/stack/hand_test.npz: max |diff| 0.00e+00
+[    16s] REGRESS permove logp from data/preds/permove/full/feats/feat_test.npz + stored calibration: max |diff| 0.00e+00
+[    17s] REGRESS permove_pc logp from data/preds/permove/pc/feat_test.npz + stored calibration: max |diff| 0.00e+00
+[    17s] REGRESS permove_opp logp from data/preds/permove/full_opp/feat_test.npz + stored calibration: max |diff| 0.00e+00
+[    17s] REGRESS permove_pc_opp logp from data/preds/permove/pc_opp/feat_test.npz + stored calibration: max |diff| 0.00e+00
+GUARD ok: all: all 7858 classes are gallery players
+[    42s] all enc: ensemble of 2 encoders (mean of the scores): ['sid_all_d20', 'sid_all_w192']
+GUARD ok: all enc_lab_test: every candidate is a gallery player
+[    73s] wrote data\t1test2\bench\ida_task2\enc_lab_test_e2dp.npz {'rows': (10000,), 'idx': (10000, 50), 'val': (10000, 50)}
+GUARD ok: all ex: the exemplars are games of gallery players only (924631 games)
+GUARD ok: all ex test: the query sides are test games
+[  2295s] wrote data\t1test2\bench\ida_task2\ex_lab_test_e2dp.npz {'rows': (10000,), 'idx': (10000, 50), 'ex': (10000, 50, 2), 'names': (2,)}
+[  2295s] all ex test: 10000 sides, mean max-cosine of the first candidate 0.632, of the others 0.499
+GUARD ok: all: the encoder trained on gallery players only (924631 games)
+GUARD ok: all idc_lab_test: every candidate is a gallery player
+[  2299s] wrote data\t1test2\bench\ida_task2\idc_lab_test_e2dp.npz {'rows': (10000,), 'idx': (10000, 50), 'val': (10000, 50)}
+[  2299s] all idc test: 10000 sides | mean P(nobody) 0.309 | share top p > 0.5: 0.288, > 0.9: 0.113 (label-free)
+GUARD ok: all idc_lab_test (as read by evid): every candidate is a gallery player
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): every candidate is a gallery player
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): rows are exactly pool B (1000000 games of gallery players)
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): no side has its own owner as a candidate
+GUARD ok: all personal profiles: counts come from gallery files and gallery players only, never a player against himself
+[  2319s] evid: personal profiles kappa 30 from 127260 confident pool-B sides; 10000 sides; mean P(nobody) 0.720; top p > 0.5: 0.146
+[  2319s] REGRESS enc_lab_test_e2dp.npz identical to data/oppid/all/enc_lab_test_e2dp.npz: False
+[  2319s] REGRESS ex_lab_test_e2dp.npz identical to data/oppid/all/ex_lab_test_e2dp.npz: True
+[  2319s] REGRESS idc_lab_test_e2dp.npz identical to data/oppid/all/idc_lab_test_e2dp.npz: False
+[  2319s] REGRESS LLa vs data/oppid/all/LL_test_e2dp.npz: max |diff| 6.71e-07
+[  2319s] REGRESS decode_expscore(stack + LLa) == S018 upload (candidate_20261115_e2dp_A.csv): True
+[  2319s] REGRESSION FAIL
+REGRESS-DETAIL enc_lab_test_e2dp.npz: rows equal True | idx equal 1.000000 of entries, 1.00000 of rows | max |val diff| where idx equal 4.77e-06 (val range 3.4..16.1)
+REGRESS-DETAIL idc_lab_test_e2dp.npz: rows equal True | idx equal 1.000000 of entries, 1.00000 of rows | max |val diff| where idx equal 5.72e-06 (val range -14.9..8.1)

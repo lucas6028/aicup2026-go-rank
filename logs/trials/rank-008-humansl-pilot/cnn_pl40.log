@@ -1,0 +1,5 @@
+400 questions, 4980 games
+  heldout 2000/4980 games  15 s
+  heldout 4000/4980 games  29 s
+  heldout done: 4980 games, 0 parse failures, 36 s
+wrote logs/trials/rank-008-humansl-pilot/cnn_pl40.npz

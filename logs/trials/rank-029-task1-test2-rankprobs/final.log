@@ -1,0 +1,14 @@
+[     0s] source cnn          data\t1test2\preds\cnn_v2_test.npz, data\t1test2\preds\cnn_v2b_test.npz
+[     0s] source humansl      data\t1test2\humansl\humansl_test.npz
+[     0s] source engine8      data\t1test2\engine8\engine8_test.npz
+[     0s] source permove      data\t1test2\preds\permove_test.npz, data\t1test2\preds\permove_pc_test.npz
+[     0s] source permove_opp  data\t1test2\preds\permove_pc_opp_test.npz, data\t1test2\preds\permove_opp_test.npz
+[     0s] source hand         data\t1test2\stack\hand_test.npz
+[     0s] source spread8      data\t1test2\humansl\humansl_test.npz, data\t1test2\engine8\engine8_test_moves.npz, data\t1test2\preds\cnn_v2_test.npz
+C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-029-task1-test2-rankprobs\rankprobs.py:350: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  rs = back[PCOLS].sum(1)
+[     8s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task1_Project\results\task1_test2_rank_probs_stack.csv: 2000 rows, row sums 1.000000..1.000000, fallback rows 0, sha256 70cb6d46c07621ef
+C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-029-task1-test2-rankprobs\rankprobs.py:350: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  rs = back[PCOLS].sum(1)
+[     9s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task1_Project\results\task1_test2_rank_probs_full.csv: 2000 rows, row sums 1.000000..1.000000, fallback rows 0, sha256 069a65c797ab416f
+[     9s] done final

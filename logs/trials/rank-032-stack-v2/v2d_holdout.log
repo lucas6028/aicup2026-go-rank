@@ -1,0 +1,4 @@
+=== refit2.sh holdout VARIANT=v2d [2026-11-21 10:09:38]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-032-stack-v2/stack_holdout.py v2d
+wrote data\oppid\stack_holdout_v2d.npz (200, 460, 10) (label-free)
+--- holdout: exit 0, 43 s [2026-11-21 10:10:21]

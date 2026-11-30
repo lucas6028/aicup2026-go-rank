@@ -1,0 +1,9 @@
+[     1s] config(s) ['val'] stage fit_idc | pool B [726607] | tag '_r31s1t' fit 'r31s1t' runs [['sid_val_d20_sym', 'sid_val_w192']]
+GUARD ok: val: all 6452 classes are gallery players
+[    11s] identity queries 28045 (true player among the 50 candidates: 0.833); F_IN = 0.8
+[    11s] held-out half of the players, true player present: mean log p(truth) -1.9283 | top-1 0.4595 | mean top p 0.428 | share top p > 0.5: 0.357, > 0.9: 0.146
+[    11s]    reliability (top p bin: share of queries, accuracy): [0.0,0.2) 0.345/0.14  [0.2,0.4) 0.234/0.32  [0.4,0.6) 0.115/0.53  [0.6,0.8) 0.099/0.75  [0.8,0.9) 0.105/0.93  [0.9,1.0) 0.102/0.99
+[    20s] candidate weights: enc +0.748, nb +0.279, enc - best enc +0.682, nb - best nb +0.349, enc first +0.026, nb first +0.312, both first +0.249, log games -0.656, max +0.661, max - best +0.494, max first +0.276, max and enc first +0.013, kde16 -0.733, kde16 - best -0.386, kde16 first +0.086, kde16 and enc first +0.182
+[    20s] nobody weights:    const +1.457, best enc -0.066, best nb +0.070, enc gap 1-2 -0.301, nb gap 1-2 -0.320, agree +0.355, best max -0.167, max gap 1-2 -0.212, max agrees with enc +0.060, best kde16 +0.347, kde16 gap 1-2 -0.011, kde16 agrees with enc +0.003
+[    20s] updated logs\trials\rank-024-loo-gallery-fpp\fit_r31s1t.json ['ex', 'f_in', 'idc_heldout_half', 'norm', 'v', 'w']
+[    20s] done

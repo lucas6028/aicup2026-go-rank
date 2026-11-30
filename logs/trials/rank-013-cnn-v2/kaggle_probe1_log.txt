@@ -1,0 +1,54 @@
+[   0.0 min] packed: /kaggle/input/datasets/haoping6028/aicup2026-go-packed | src: /kaggle/input/datasets/haoping6028/aicup2026-go-cnnv2-src | config: {'budget_h': 0.1, 'max_epochs': 6.0, 'hard_stop_h': 0.11, 'use_hd': True, 'probe': True, 'train_extra': ['--batch', '256'], 'sha256_meta': {'players_v2.csv': 'd700699b7605ed8e0a910223f3b4008ced0108c5d4a7986c5d5c36e11a2eb867', 'pools_v2.csv': 'ad83752b9318bb95c76b4026f756b3da6ef014244e48341c26ca2bb7d8dd594d', 'train_drop.csv': '3b57c63e4d8ac1ae70064ef40bf86adc20990454b4e5496a7f20d78397300cdb', 'train_hd.csv': '4e58dcd3eb6312f9f4d8b1def4f89fcc309d368ab514e992f620a9ff191807d2'}, 'staged': '2026-11-09 09:46:47'}
+[   0.0 min] src: ['src/cnn_v2/__init__.py', 'src/cnn_v2/bench.py', 'src/cnn_v2/common.py', 'src/cnn_v2/infer.py', 'src/cnn_v2/selftest.py', 'src/cnn_v2/train.py', 'src/evalkit.py', 'src/go_data.py']
+[   0.0 min] data: ['players_v2.csv', 'pools_v2.csv', 'test_cap.npy', 'test_games.csv', 'test_moves.npy', 'train_cap.npy', 'train_drop.csv', 'train_games.csv', 'train_hd.csv', 'train_moves.npy']
+[   0.0 min] sha256 players_v2.csv     d700699b7605ed8e OK
+[   0.0 min] sha256 pools_v2.csv       ad83752b9318bb95 OK
+[   0.0 min] sha256 test_cap.npy       8e6c1727d8e6f8e1 OK
+[   0.0 min] sha256 test_games.csv     534b125cedb3003c OK
+[   0.0 min] sha256 test_moves.npy     abe36572a09a2bcf OK
+[   0.1 min] sha256 train_cap.npy      6bf638bb7164295c OK
+[   0.1 min] sha256 train_drop.csv     3b57c63e4d8ac1ae OK
+[   0.1 min] sha256 train_games.csv    9245787959b165fe OK
+[   0.1 min] sha256 train_hd.csv       4e58dcd3eb6312f9 OK
+[   0.1 min] sha256 train_moves.npy    8f5796da1d29dbed OK
+[   0.1 min] RUN src/cnn_v2/selftest.py --cuda --games 24
+symmetries: 8 distinct bijections, identity, closed: OK
+train: 24 games (n 100..445, all syms/colours mixed) rendered == reference
+test: 24 games (n 100..367, all syms/colours mixed) rendered == reference
+model forward OK; ALL 48 renders match. SELFTEST PASS
+[   0.5 min] RUN src/cnn_v2/bench.py --batch 256 --steps 30
+Tesla T4 | channels_last fp16-amp | batch 256 | ch 256 blocks 10 | per step: gather 1.1 ms, render 5.6 ms, train step 307.6 ms -> 814 games/s, max mem 2.21 GB
+[   0.9 min] RUN src/cnn_v2/bench.py --batch 256 --steps 30 --no-cl
+Tesla T4 | NCHW fp16-amp | batch 256 | ch 256 blocks 10 | per step: gather 1.1 ms, render 6.6 ms, train step 389.1 ms -> 645 games/s, max mem 2.49 GB
+[   1.2 min] RUN src/cnn_v2/bench.py --batch 256 --steps 30 --batch 512
+Tesla T4 | channels_last fp16-amp | batch 512 | ch 256 blocks 10 | per step: gather 2.1 ms, render 11.0 ms, train step 625.5 ms -> 802 games/s, max mem 4.16 GB
+[   1.7 min] RUN src/cnn_v2/train.py --out /kaggle/working/probe --player-frac 0.03 --budget-h 0.1 --max-epochs 3 --warmup 100 --measure-at 150 --ival-max-games 5000 --hd-csv data/train_hd.csv
+[01:51:27] args {"out": "/kaggle/working/probe", "data_dir": "/tmp/t2/data", "meta_dir": "/tmp/t2/data", "hd_csv": "data/train_hd.csv", "player_frac": 0.03, "ival_frac": 0.05, "ival_max_games": 5000, "seed": 2026, "batch": 256, "lr": 0.001, "wd": 0.05, "smooth": 0.1, "ch": 256, "blocks": 10, "warmup": 100, "measure_at": 150, "max_epochs": 3.0, "budget_h": 0.1, "hard_stop_h": null}
+[01:51:27] device Tesla T4 | torch 2.11.0+cu130
+[01:51:31] HD: train_v2 games by hd (0, 1, >=2): {0: 633705, 1: 140750, 2: 29744}; HD>=2 games are left out of training and ival
+[01:51:31] LEAK GUARD: train games 20904, players 199 | dev+holdout players 1015 | player overlap 0 | move-sequence (h64) overlap 0
+[01:51:33] LEAK GUARD: evalkit.assert_no_leak(train gids, dev) and (.., holdout) passed; train gids are a subset of evalkit.train_gids(): True
+[01:51:33] train: 20904 games, 199 players | ival: 5000 games of 328 players (350 in the full slice) | HD plane: True
+[01:51:33] train games per level: {'D': 3348, 'C': 1284, 'B': 2347, 'A': 2495, '1D': 1919, '2D': 1589, '3D': 3157, '4D': 1371, '5D': 1462, '6D': 1932}
+[01:51:33] model {'cin': 260, 'ch': 256, 'blocks': 10, 'head': 64, 'hidden': 256, 'drop': 0.3, 'ncls': 10} | params 12.46M | fp16 autocast True | channels_last True
+[01:52:06] EPOCH 1 (step 81 = 1.00 epochs): ival nll 2.3308 acc 0.1420 player_score 0.2040 (582 groups) | epoch 0.5 min, ival 0.0 min
+[01:52:06]   new best ival nll -> best.pth
+[01:52:33] SPEED 2.50 steps/s = 640 games/s | epoch 81 steps = 0.5 min (+ival 0.0 min) | max_mem 2.21 GB | budget left 0.08 h -> total steps 243 = 3.00 epochs
+[01:52:40] EPOCH 2 (step 162 = 2.00 epochs): ival nll 2.3246 acc 0.1184 player_score 0.1682 (582 groups) | epoch 0.5 min, ival 0.0 min
+[01:52:40]   new best ival nll -> best.pth
+[01:52:54] ep 3 step 200/243 loss 2.2271 acc 0.194 lr 2.07e-04 scale 65536 | 1.4 min
+[01:53:12] EPOCH 3 (step 243 = 3.00 epochs): ival nll 2.2901 acc 0.1594 player_score 0.2172 (582 groups) | epoch 0.5 min, ival 0.0 min
+[01:53:13]   new best ival nll -> best.pth
+[01:53:13] DONE: 243 steps, 3.00 epochs, best ival nll 2.2901 at epoch 3, train wall 0.03 h, total 0.03 h
+[   3.5 min] RUN src/cnn_v2/infer.py --ckpt /kaggle/working/probe/best.pth --out /kaggle/working/probe --name probe --splits dev test --pool core --syms 8 --hd-csv data/train_hd.csv
+ckpt /kaggle/working/probe/best.pth | epoch 3 step 243 | ival {'acc': 0.1594, 'nll': 2.2901, 'player_score': 0.2172, 'frac_epoch': 3.0, 'minutes': 1.7527, 'epoch_minutes': 0.5024, 'eval_minutes': 0.0396, 'lr': 0.0} | use_hd True | syms 8
+Traceback (most recent call last):
+  File "/tmp/t2/src/cnn_v2/infer.py", line 96, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/t2/src/cnn_v2/infer.py", line 72, in main
+    gids = pool_gids(a.meta_dir, split, a.pool)
+  File "/tmp/t2/src/cnn_v2/infer.py", line 30, in pool_gids
+    gids = np.concatenate([np.array(s.split(';'), np.int64) for s in p[pool]])
+                                    ^^^^^^^
+AttributeError: 'float' object has no attribute 'split'

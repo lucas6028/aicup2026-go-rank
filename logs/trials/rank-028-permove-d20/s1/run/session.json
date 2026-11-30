@@ -1,0 +1,18 @@
+{
+ "complete": false,
+ "step": 73948,
+ "seen": 75722752,
+ "train_min": 620.0005701382955,
+ "budget_min": 620.0,
+ "schedule_min": 1160.0,
+ "lr_last": 0.0004737969088294799,
+ "lr_next": 0.0004737854920784337,
+ "lr_peak": 0.001,
+ "sessions": 1,
+ "world": 2,
+ "amp": 1,
+ "channels_last": 1,
+ "best_rce": 1.9826586041599512,
+ "best_step": 73948,
+ "time": "2026-11-21 10:44:19"
+}

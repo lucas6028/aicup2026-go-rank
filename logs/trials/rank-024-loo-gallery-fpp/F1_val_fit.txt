@@ -1,0 +1,9 @@
+GUARD ok: val b2: ens_lab_poolB rows are pool B
+[    24s]   grid alpha 5.0 c 0.75: calib CE 0.8224
+[    24s]   grid alpha 3.0 c 0.50: calib CE 0.8339
+[    24s]   grid alpha 5.0 c 1.00: calib CE 0.8405
+[    24s]   grid alpha 3.0 c 0.75: calib CE 0.8437
+[    24s]   grid alpha 1.5 c 0.00: calib CE 0.8490
+[    60s] fitted alpha 6.1926 beta -12.7070 c 0.7725: calib CE 0.8204 (stack x A alone 0.8805) | kept sides with weight: expected 1.20 per question, > 0.5: 0.68
+[    60s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-024-loo-gallery-fpp\b2a_F1_params.json
+[    60s] done

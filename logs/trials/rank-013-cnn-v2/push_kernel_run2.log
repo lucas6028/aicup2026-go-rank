@@ -1,0 +1,6 @@
+14:55:04 cutoff reached; engine: haoping6028/aicup2026-go-engine-run has status "KernelWorkerStatus.RUNNING"
+14:56:20 attempt 1: $ uvx --with six kaggle kernels push -p cnn-v2 Kernel push error: Maximum batch GPU session count of 2 reached. took 0.6 min 
+15:02:04 attempt 2: $ uvx --with six kaggle kernels push -p cnn-v2 Kernel push error: Maximum batch GPU session count of 2 reached. took 0.6 min 
+15:07:56 attempt 3: $ uvx --with six kaggle kernels push -p cnn-v2 Kernel push error: Maximum batch GPU session count of 2 reached. took 0.7 min 
+15:13:59 HALTED on the leader's order (quota uncertainty): killed pid 83112/83111; the attempt-4 child 85997 exited before kill; Kaggle kernel status verified COMPLETE / lastRunTime 10:29 local (= v3), so no push happened. Waiting for the leader's GO.
+19:55:10 GO push (leader 19:54): $ uvx --with six kaggle kernels push -p cnn-v2 Kernel version 4 successfully pushed.  Please check progress at https://www.kaggle.com/code/haoping6028/aicup2026-go-cnnv2-train took 0.1 min 

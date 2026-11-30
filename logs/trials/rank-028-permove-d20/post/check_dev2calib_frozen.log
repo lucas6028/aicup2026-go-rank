@@ -1,0 +1,12 @@
+sources ['cnn', 'humansl', 'engine8', 'permove', 'permove_opp', 'hand', 'spread8'] variant ord_tau lambda 0.0001
+members {'cnn': ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz'], 'permove': ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz'], 'permove_opp': ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz'], 'spread8': ['data/humansl/humansl_{split}.npz', 'data/engine8/engine8_{split}_moves.npz', 'data/preds/cnn_v2/cnn_v2_{split}.npz']}
+fit {'nit': 479, 'nfev': 525, 'fun': 1.0294433552525257, 'ok': True} 88 s
+stack 20261110 fitted on dev -> calib (ord_tau, lambda 0.0001) split=calib  R=200 draws x 400 questions, mean games/question 12.50
+  PRIMARY   balanced 0.6809 +/- 0.0105 (player-bootstrap SE)   draw0 0.6520   exact 0.5334
+  secondary expscore 0.6803 +/- 0.0105 (player-bootstrap SE)   draw0 0.6520   exact 0.5317
+  secondary argmax   0.6804 +/- 0.0105 (player-bootstrap SE)   draw0 0.6520   exact 0.5325
+  per-level (balanced): D 0.827  C 0.705  B 0.745  A 0.684  1D 0.564  2D 0.545  3D 0.562  4D 0.649  5D 0.691  6D 0.837
+wrote data\oppid\stack_dev2calib_20261110.npz done 100 s
+exit 0 after 106 s
+shape (200, 400, 10) (200, 400, 10) max abs diff vs frozen stack_dev2calib.npz 0.000e+00
+test output deleted

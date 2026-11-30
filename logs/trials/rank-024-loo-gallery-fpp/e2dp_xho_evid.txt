@@ -1,0 +1,16 @@
+[     6s] config(s) ['xho'] stage evid | pool B [909840] | tag '_e2dp' fit 'e2dp' runs [['sid_xho_d20', 'sid_xho_w192']]
+GUARD ok: xho: all 7361 classes are gallery players
+GUARD ok: xho: part holdout has zero classes
+GUARD ok: xho ens_lab_poolB (as read by evid): every candidate is a gallery player
+GUARD ok: xho ens_lab_poolB (as read by evid): rows are exactly pool B (909840 games of gallery players)
+GUARD ok: xho ens_lab_poolB (as read by evid): no side has its own owner as a candidate
+GUARD ok: xho idc_lab_holdout (as read by evid): every candidate is a gallery player
+GUARD ok: xho nbq_q_holdout: rows are exactly pool B
+GUARD ok: xho ens_lab_poolB (as read by the personal profiles): every candidate is a gallery player
+GUARD ok: xho ens_lab_poolB (as read by the personal profiles): rows are exactly pool B (909840 games of gallery players)
+GUARD ok: xho ens_lab_poolB (as read by the personal profiles): no side has its own owner as a candidate
+GUARD ok: xho personal profiles: counts come from gallery files and gallery players only, never a player against himself
+[     9s] xho evid holdout: personal profiles, kappa 30, from 103193 confident pool-B sides
+[    19s] wrote data\oppid\xho\LL_holdout_e2dp.npz {'LLa': (8, 460, 10), 'LLb': (8, 460, 10)}
+[    19s] xho evid holdout (label-free): mean P(nobody) 0.706 | share of opponent sides with top p > 0.5: 0.161 | B: expected matched sides per question 0.90, confident 0.03
+[    19s] done

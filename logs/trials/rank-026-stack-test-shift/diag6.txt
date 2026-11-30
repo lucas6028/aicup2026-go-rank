@@ -1,0 +1,32 @@
+top p >= 0.8: 127260 confident opponent sides (96941 in even games)
+  per game, even games: owner made the last move at opponent - owner = -2/-1/0/+1/+2: 0.531 / 0.540 / 0.490 / 0.453 / 0.434
+  even games: owners with >= 1 confident opponent 6904
+    file size    owners  edges | mean (opp - own) | slope on (win share - 0.5), owner-weighted by edges, owner bootstrap | win share mean, sd
+    [   1,     20)   1095   2092 | +0.014 +- 0.026 | -0.58 +- 0.21 levels per unit share | 0.513, 0.172
+    [  20,     40)   1488   4779 | -0.028 +- 0.017 | -0.66 +- 0.17 levels per unit share | 0.525, 0.131
+    [  40,     80)   1318   7686 | -0.043 +- 0.016 | -0.51 +- 0.16 levels per unit share | 0.513, 0.105
+    [  80,    160)   1127  12576 | -0.007 +- 0.015 | +0.11 +- 0.16 levels per unit share | 0.502, 0.096
+    [ 160,1000000)   1876  69808 | -0.044 +- 0.012 | -0.24 +- 0.16 levels per unit share | 0.494, 0.078
+  all HD<=1: owners with >= 1 confident opponent 7366
+    file size    owners  edges | mean (opp - own) | slope on (win share - 0.5), owner-weighted by edges, owner bootstrap | win share mean, sd
+    [   1,     20)   1364   3323 | -0.051 +- 0.021 | -0.42 +- 0.17 levels per unit share | 0.517, 0.176
+    [  20,     40)   1606   7375 | -0.120 +- 0.017 | -0.68 +- 0.16 levels per unit share | 0.524, 0.131
+    [  40,     80)   1362  11006 | -0.121 +- 0.016 | -0.69 +- 0.15 levels per unit share | 0.513, 0.105
+    [  80,    160)   1146  16966 | -0.041 +- 0.016 | -0.14 +- 0.15 levels per unit share | 0.502, 0.097
+    [ 160,1000000)   1888  88539 | -0.074 +- 0.014 | -0.49 +- 0.18 levels per unit share | 0.494, 0.078
+top p >= 0.9: 95287 confident opponent sides (71865 in even games)
+  per game, even games: owner made the last move at opponent - owner = -2/-1/0/+1/+2: 0.531 / 0.540 / 0.488 / 0.449 / 0.430
+  even games: owners with >= 1 confident opponent 6535
+    file size    owners  edges | mean (opp - own) | slope on (win share - 0.5), owner-weighted by edges, owner bootstrap | win share mean, sd
+    [   1,     20)    910   1536 | +0.023 +- 0.027 | -0.49 +- 0.17 levels per unit share | 0.510, 0.170
+    [  20,     40)   1361   3565 | -0.029 +- 0.019 | -0.60 +- 0.19 levels per unit share | 0.525, 0.132
+    [  40,     80)   1279   5792 | -0.047 +- 0.018 | -0.33 +- 0.18 levels per unit share | 0.512, 0.105
+    [  80,    160)   1113   9326 | -0.012 +- 0.015 | +0.11 +- 0.18 levels per unit share | 0.501, 0.096
+    [ 160,1000000)   1872  51646 | -0.046 +- 0.012 | -0.27 +- 0.15 levels per unit share | 0.494, 0.078
+  all HD<=1: owners with >= 1 confident opponent 7067
+    file size    owners  edges | mean (opp - own) | slope on (win share - 0.5), owner-weighted by edges, owner bootstrap | win share mean, sd
+    [   1,     20)   1182   2510 | -0.070 +- 0.024 | -0.40 +- 0.15 levels per unit share | 0.513, 0.174
+    [  20,     40)   1522   5628 | -0.131 +- 0.017 | -0.70 +- 0.18 levels per unit share | 0.524, 0.132
+    [  40,     80)   1336   8437 | -0.131 +- 0.017 | -0.65 +- 0.16 levels per unit share | 0.513, 0.105
+    [  80,    160)   1139  12702 | -0.049 +- 0.016 | -0.18 +- 0.18 levels per unit share | 0.501, 0.097
+    [ 160,1000000)   1888  65994 | -0.081 +- 0.013 | -0.55 +- 0.19 levels per unit share | 0.494, 0.078

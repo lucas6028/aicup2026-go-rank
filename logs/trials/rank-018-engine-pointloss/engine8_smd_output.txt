@@ -1,0 +1,34 @@
+feature                        |SMD|_1   |SMD|_8     diff
+feat:own_loss_mean              0.0206    0.0209  +0.0003
+feat:own_loss_median            0.0288    0.0269  -0.0019
+feat:own_frac_gt1               0.0151    0.0112  -0.0039
+feat:own_frac_gt3               0.0181    0.0166  -0.0015
+feat:own_frac_gt6               0.0209    0.0266  +0.0057
+feat:own_frac_gt12              0.0184    0.0284  +0.0100
+feat:own_wrloss_mean            0.0131    0.0085  -0.0045
+feat:own_logprior_mean          0.0086    0.0086  +0.0000
+feat:own_top1_rate              0.0071    0.0072  +0.0001
+feat:own_n_scored               0.0460    0.0460  +0.0000
+feat:opp_loss_mean              0.0112    0.0142  +0.0029
+feat:opp_loss_median            0.0101    0.0020  -0.0081
+feat:opp_frac_gt1               0.0025    0.0100  +0.0075
+feat:opp_frac_gt3               0.0124    0.0044  -0.0080
+feat:opp_frac_gt6               0.0176    0.0199  +0.0023
+feat:opp_frac_gt12              0.0123    0.0250  +0.0126
+feat:opp_wrloss_mean            0.0084    0.0054  -0.0030
+feat:opp_logprior_mean          0.0414    0.0414  -0.0000
+feat:opp_top1_rate              0.0463    0.0465  +0.0002
+feat:opp_n_scored               0.0459    0.0459  +0.0000
+moves:own_ploss_mean            0.0148    0.0186  +0.0039
+moves:own_wrloss_mean           0.0115    0.0078  -0.0037
+moves:own_logp_mean             0.0086    0.0086  +0.0000
+moves:own_top1_mean             0.0071    0.0072  +0.0001
+moves:opp_ploss_mean            0.0068    0.0118  +0.0049
+moves:opp_wrloss_mean           0.0073    0.0047  -0.0025
+moves:opp_logp_mean             0.0414    0.0414  -0.0000
+moves:opp_top1_mean             0.0463    0.0465  +0.0002
+visits calib    8
+visits dev      8
+visits holdout  8
+visits test     8
+A13.1 PASS

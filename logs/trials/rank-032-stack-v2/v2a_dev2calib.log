@@ -1,0 +1,12 @@
+=== refit2.sh dev2calib VARIANT=v2a [2026-11-19 23:28:20]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-028-permove-d20/post/dev2calib.py v2a
+sources ['cnn', 'cnn_opp', 'humansl', 'engine8', 'permove', 'permove_opp', 'hand', 'spread8'] variant ord_tau lambda 0.0001
+members {'cnn': ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz'], 'cnn_opp': ['data/preds/cnn_v2/cnn_v2_opp_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_opp_{split}.npz'], 'permove': ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz'], 'permove_opp': ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz'], 'spread8': ['data/humansl/humansl_{split}.npz', 'data/engine8/engine8_{split}_moves.npz', 'data/preds/cnn_v2/cnn_v2_{split}.npz']}
+fit {'nit': 551, 'nfev': 606, 'fun': 1.0271063276829242, 'ok': True} 35 s
+stack v2a fitted on dev -> calib (ord_tau, lambda 0.0001) split=calib  R=200 draws x 400 questions, mean games/question 12.50
+  PRIMARY   balanced 0.6824 +/- 0.0103 (player-bootstrap SE)   draw0 0.6552   exact 0.5350
+  secondary expscore 0.6816 +/- 0.0105 (player-bootstrap SE)   draw0 0.6593   exact 0.5332
+  secondary argmax   0.6818 +/- 0.0105 (player-bootstrap SE)   draw0 0.6640   exact 0.5341
+  per-level (balanced): D 0.833  C 0.710  B 0.748  A 0.684  1D 0.565  2D 0.545  3D 0.560  4D 0.649  5D 0.691  6D 0.839
+wrote data\oppid\stack_dev2calib_v2a.npz done 37 s
+--- dev2calib: exit 0, 39 s [2026-11-19 23:28:59]

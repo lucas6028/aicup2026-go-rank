@@ -1,0 +1,10 @@
+PRE-REGISTERED 20:48: dev read 6 = stack x A with fit e2p (two small encoders + personal profiles kappa 30), no direction B; calib says +0.010 over e2 (dev read 5 stack x A = 0.7558)
+SET dev, draws 0-7, 380 questions per draw, 507 players
+  stack alone            expscore 0.6774 +- 0.0102 | balanced 0.6797 | CE 1.0941 | n=5/10/15/20: 0.619 / 0.671 / 0.698 / 0.724
+reference data/oppid/xdev/LL_dev_e2_A.npz: expscore 0.7558
+data/oppid/xdev/LL_dev_e2_A.npz
+  stack x A x B          expscore 0.7558 +- 0.0099 | balanced 0.7597 | CE 0.9161 | n=5/10/15/20: 0.695 / 0.748 / 0.780 / 0.804
+  paired difference to the reference: +0.0000 +- 0.0000 (player bootstrap); better on 0.000 of questions, worse on 0.000
+data/oppid/xdev/LL_dev_e2p_A.npz
+  stack x A x B          expscore 0.7686 +- 0.0096 | balanced 0.7717 | CE 0.8883 | n=5/10/15/20: 0.706 / 0.762 / 0.798 / 0.812
+  paired difference to the reference: +0.0128 +- 0.0038 (player bootstrap); better on 0.053 of questions, worse on 0.031

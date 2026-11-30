@@ -1,0 +1,5 @@
+[    13s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\t1test2\preds\permove_test.npz 14200 games; calibration from data/preds/permove/permove_test.npz
+[    14s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\t1test2\preds\permove_pc_test.npz 14200 games; calibration from data/preds/permove/permove_pc_test.npz
+[    16s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\t1test2\preds\permove_opp_test.npz 14200 games; calibration from data/preds/permove/permove_opp_test.npz
+[    18s] wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\t1test2\preds\permove_pc_opp_test.npz 14200 games; calibration from data/preds/permove/permove_pc_opp_test.npz
+[    18s] done permove

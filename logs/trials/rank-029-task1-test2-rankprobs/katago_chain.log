@@ -1,0 +1,124 @@
+2026-11-17 23:46:06 humanSL start
+test/test: 14200 games, 6 profiles, <=20 moves -> 1704000 evals
+chunk 1/57: 30000 evals in 128 s = 234 evals/s; total 128 s, 1500/85200 queries
+chunk 2/57: 30000 evals in 435 s = 69 evals/s; total 564 s, 3000/85200 queries
+chunk 3/57: 30000 evals in 451 s = 66 evals/s; total 1015 s, 4500/85200 queries
+Traceback (most recent call last):
+  File "C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\src\humansl_feats.py", line 296, in <module>
+    main()
+  File "C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\src\humansl_feats.py", line 275, in main
+    run_chunk(chunk, komis, mvs, turns_l, slot, profiles, logp, top1, qdone, state, base + '_katago.log', args.stall_s)
+  File "C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\src\humansl_feats.py", line 169, in run_chunk
+    proc.stdin.write(make_query('%d|%d' % (g, k), mvs[g], turns_l[g], profiles[k], komis[g]) + '\n')
+OSError: [Errno 22] Invalid argument
+2026-11-18 00:03:03 humanSL FAILED
+2026-11-18 01:09:41 humanSL start
+resumed: 4500 of 85200 queries done
+test/test: 14200 games, 6 profiles, <=20 moves -> 1704000 evals
+chunk 1/54: 30000 evals in 378 s = 79 evals/s; total 378 s, 6000/85200 queries
+chunk 2/54: 30000 evals in 353 s = 85 evals/s; total 731 s, 7500/85200 queries
+chunk 3/54: 30000 evals in 379 s = 79 evals/s; total 1110 s, 9000/85200 queries
+Traceback (most recent call last):
+  File "C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\src\humansl_feats.py", line 296, in <module>
+    main()
+  File "C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\src\humansl_feats.py", line 275, in main
+    run_chunk(chunk, komis, mvs, turns_l, slot, profiles, logp, top1, qdone, state, base + '_katago.log', args.stall_s)
+  File "C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\src\humansl_feats.py", line 166, in run_chunk
+    raise Fail('KataGo exited early (code %s)' % proc.returncode)
+Fail: KataGo exited early (code 4294967295)
+2026-11-18 01:28:59 humanSL FAILED
+2026-11-18 01:36:01 humanSL start
+resumed: 9000 of 85200 queries done
+test/test: 14200 games, 6 profiles, <=20 moves -> 1704000 evals
+chunk 1/51: 30000 evals in 278 s = 108 evals/s; total 278 s, 10500/85200 queries
+chunk 2/51: 30000 evals in 336 s = 89 evals/s; total 614 s, 12000/85200 queries
+chunk 3/51: 30000 evals in 343 s = 88 evals/s; total 957 s, 13500/85200 queries
+chunk 4/51: 30000 evals in 321 s = 93 evals/s; total 1277 s, 15000/85200 queries
+chunk 5/51: 30000 evals in 322 s = 93 evals/s; total 1600 s, 16500/85200 queries
+chunk 6/51: 30000 evals in 320 s = 94 evals/s; total 1920 s, 18000/85200 queries
+chunk 7/51: 30000 evals in 320 s = 94 evals/s; total 2240 s, 19500/85200 queries
+chunk 8/51: 30000 evals in 327 s = 92 evals/s; total 2567 s, 21000/85200 queries
+chunk 9/51: 30000 evals in 327 s = 92 evals/s; total 2894 s, 22500/85200 queries
+chunk 10/51: 30000 evals in 321 s = 93 evals/s; total 3215 s, 24000/85200 queries
+chunk 11/51: 30000 evals in 319 s = 94 evals/s; total 3534 s, 25500/85200 queries
+chunk 12/51: 30000 evals in 323 s = 93 evals/s; total 3857 s, 27000/85200 queries
+chunk 13/51: 30000 evals in 322 s = 93 evals/s; total 4178 s, 28500/85200 queries
+chunk 14/51: 30000 evals in 324 s = 93 evals/s; total 4502 s, 30000/85200 queries
+chunk 15/51: 30000 evals in 323 s = 93 evals/s; total 4825 s, 31500/85200 queries
+chunk 16/51: 30000 evals in 325 s = 92 evals/s; total 5151 s, 33000/85200 queries
+chunk 17/51: 30000 evals in 344 s = 87 evals/s; total 5494 s, 34500/85200 queries
+chunk 18/51: 30000 evals in 324 s = 93 evals/s; total 5818 s, 36000/85200 queries
+chunk 19/51: 30000 evals in 329 s = 91 evals/s; total 6148 s, 37500/85200 queries
+chunk 20/51: 30000 evals in 325 s = 92 evals/s; total 6472 s, 39000/85200 queries
+chunk 21/51: 30000 evals in 323 s = 93 evals/s; total 6795 s, 40500/85200 queries
+chunk 22/51: 30000 evals in 322 s = 93 evals/s; total 7117 s, 42000/85200 queries
+chunk 23/51: 30000 evals in 320 s = 94 evals/s; total 7437 s, 43500/85200 queries
+chunk 24/51: 30000 evals in 317 s = 95 evals/s; total 7754 s, 45000/85200 queries
+chunk 25/51: 30000 evals in 326 s = 92 evals/s; total 8079 s, 46500/85200 queries
+chunk 26/51: 30000 evals in 324 s = 93 evals/s; total 8403 s, 48000/85200 queries
+chunk 27/51: 30000 evals in 321 s = 93 evals/s; total 8724 s, 49500/85200 queries
+chunk 28/51: 30000 evals in 324 s = 93 evals/s; total 9048 s, 51000/85200 queries
+chunk 29/51: 30000 evals in 322 s = 93 evals/s; total 9370 s, 52500/85200 queries
+chunk 30/51: 30000 evals in 319 s = 94 evals/s; total 9689 s, 54000/85200 queries
+chunk 31/51: 30000 evals in 325 s = 92 evals/s; total 10015 s, 55500/85200 queries
+chunk 32/51: 30000 evals in 325 s = 92 evals/s; total 10340 s, 57000/85200 queries
+chunk 33/51: 30000 evals in 315 s = 95 evals/s; total 10654 s, 58500/85200 queries
+chunk 34/51: 30000 evals in 323 s = 93 evals/s; total 10977 s, 60000/85200 queries
+chunk 35/51: 30000 evals in 324 s = 93 evals/s; total 11301 s, 61500/85200 queries
+chunk 36/51: 30000 evals in 320 s = 94 evals/s; total 11621 s, 63000/85200 queries
+chunk 37/51: 30000 evals in 323 s = 93 evals/s; total 11944 s, 64500/85200 queries
+chunk 38/51: 30000 evals in 325 s = 92 evals/s; total 12269 s, 66000/85200 queries
+chunk 39/51: 30000 evals in 322 s = 93 evals/s; total 12591 s, 67500/85200 queries
+chunk 40/51: 30000 evals in 335 s = 90 evals/s; total 12926 s, 69000/85200 queries
+chunk 41/51: 30000 evals in 351 s = 86 evals/s; total 13276 s, 70500/85200 queries
+chunk 42/51: 30000 evals in 323 s = 93 evals/s; total 13600 s, 72000/85200 queries
+chunk 43/51: 30000 evals in 319 s = 94 evals/s; total 13919 s, 73500/85200 queries
+chunk 44/51: 30000 evals in 318 s = 94 evals/s; total 14237 s, 75000/85200 queries
+chunk 45/51: 30000 evals in 322 s = 93 evals/s; total 14559 s, 76500/85200 queries
+chunk 46/51: 30000 evals in 322 s = 93 evals/s; total 14881 s, 78000/85200 queries
+chunk 47/51: 30000 evals in 323 s = 93 evals/s; total 15204 s, 79500/85200 queries
+chunk 48/51: 30000 evals in 319 s = 94 evals/s; total 15523 s, 81000/85200 queries
+chunk 49/51: 30000 evals in 318 s = 94 evals/s; total 15841 s, 82500/85200 queries
+chunk 50/51: 30000 evals in 319 s = 94 evals/s; total 16160 s, 84000/85200 queries
+chunk 51/51: 24000 evals in 263 s = 91 evals/s; total 16423 s, 85200/85200 queries
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/t1test2/humansl/humansl_test.npz finite share 1.0000, warnings 0, games without moves 0
+2026-11-18 06:09:55 humanSL done
+2026-11-18 06:09:55 engine8 start
+test/test: 14200 games, 1152763 evals
+ESTIMATE: 1152763 positions left, 29 chunks, at 25 evals/s = 12.81 h wall
+chunk 1/29: 40074 evals in 1922 s = 21 evals/s; total 1922 s
+GATE test {"n_games": 495, "own_loss": 2.4154326915740967, "opp_loss": 2.4741907119750977, "own_top1": 0.34808558225631714, "opp_top1": 0.33570951223373413, "own_n": 39.488887786865234, "mean_black_view_change_black_moves": -2.22285532951355, "mean_black_view_change_white_moves": 2.2117724418640137}
+chunk 2/29: 40072 evals in 1932 s = 21 evals/s; total 3855 s
+chunk 3/29: 40024 evals in 1929 s = 21 evals/s; total 5784 s
+chunk 4/29: 40039 evals in 1640 s = 24 evals/s; total 7424 s
+chunk 5/29: 40019 evals in 1933 s = 21 evals/s; total 9357 s
+chunk 6/29: 40038 evals in 1938 s = 21 evals/s; total 11296 s
+chunk 7/29: 40016 evals in 1916 s = 21 evals/s; total 13212 s
+chunk 8/29: 40018 evals in 1962 s = 20 evals/s; total 15174 s
+chunk 9/29: 40057 evals in 1926 s = 21 evals/s; total 17100 s
+chunk 10/29: 40038 evals in 1947 s = 21 evals/s; total 19047 s
+chunk 11/29: 40000 evals in 1841 s = 22 evals/s; total 20889 s
+chunk 12/29: 40079 evals in 1855 s = 22 evals/s; total 22744 s
+chunk 13/29: 40057 evals in 1940 s = 21 evals/s; total 24684 s
+chunk 14/29: 40030 evals in 1852 s = 22 evals/s; total 26536 s
+chunk 15/29: 40073 evals in 1926 s = 21 evals/s; total 28463 s
+chunk 16/29: 40074 evals in 1943 s = 21 evals/s; total 30406 s
+chunk 17/29: 40037 evals in 1934 s = 21 evals/s; total 32340 s
+chunk 18/29: 40043 evals in 1938 s = 21 evals/s; total 34278 s
+chunk 19/29: 40070 evals in 1843 s = 22 evals/s; total 36121 s
+chunk 20/29: 40039 evals in 1849 s = 22 evals/s; total 37970 s
+chunk 21/29: 40016 evals in 1927 s = 21 evals/s; total 39897 s
+chunk 22/29: 40040 evals in 1934 s = 21 evals/s; total 41831 s
+chunk 23/29: 40037 evals in 1839 s = 22 evals/s; total 43671 s
+chunk 24/29: 40060 evals in 1923 s = 21 evals/s; total 45594 s
+chunk 25/29: 40079 evals in 1874 s = 21 evals/s; total 47468 s
+chunk 26/29: 40019 evals in 1865 s = 21 evals/s; total 49333 s
+chunk 27/29: 40057 evals in 1522 s = 26 evals/s; total 50856 s
+chunk 28/29: 40063 evals in 1543 s = 26 evals/s; total 52399 s
+chunk 29/29: 31495 evals in 1138 s = 28 evals/s; total 53537 s
+GATE test-final {"n_games": 14200, "own_loss": 2.304241418838501, "opp_loss": 2.3899049758911133, "own_top1": 0.3510832190513611, "opp_top1": 0.3385263681411743, "own_n": 39.59943771362305, "mean_black_view_change_black_moves": -2.452528476715088, "mean_black_view_change_white_moves": 2.4346702098846436}
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/t1test2/engine8/run/engine8_test_run.npz warnings 0
+2026-11-18 21:02:33 engine8 done
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/t1test2/engine8/engine8_test.npz (14200, 20) nan share 0.0
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/t1test2/engine8/engine8_test_moves.npz 1124621 scored moves
+2026-11-18 21:02:39 CHAIN DONE

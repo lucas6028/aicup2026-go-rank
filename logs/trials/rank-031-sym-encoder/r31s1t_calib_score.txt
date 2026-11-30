@@ -1,0 +1,16 @@
+SET calib, draws 0-7, 400 questions per draw, 400 players | fixed weights (stack, A) = (0.515, 0.746)
+  stack alone                        0.6749 +- 0.0111 | CE 1.0853 | n=5/10/15/20: 0.614 / 0.669 / 0.698 / 0.718
+reference data/oppid/val/LL_calib_e2dp.npz
+  stack x A  (1, 1)                  0.7733 +- 0.0100 | CE 0.8191 | n=5/10/15/20: 0.690 / 0.774 / 0.792 / 0.837
+  stack x A  fixed weights           0.7754 +- 0.0102 | CE 0.7843 | n=5/10/15/20: 0.693 / 0.776 / 0.795 / 0.837
+  A alone                            0.7439 +- 0.0107 | CE 0.9334 | n=5/10/15/20: 0.636 / 0.746 / 0.762 / 0.831
+data/oppid/val/LL_calib_r31s1t.npz
+  stack x A  (1, 1)                  0.7726 +- 0.0100 | CE 0.8134 | n=5/10/15/20: 0.687 / 0.774 / 0.790 / 0.839 | paired -0.0007 +- 0.0026 (better 0.020, worse 0.022)
+  stack x A  fixed weights           0.7788 +- 0.0100 | CE 0.7776 | n=5/10/15/20: 0.694 / 0.778 / 0.801 / 0.841 | paired +0.0035 +- 0.0028 (better 0.027, worse 0.022)
+  A alone                            0.7433 +- 0.0109 | CE 0.9204 | n=5/10/15/20: 0.646 / 0.738 / 0.767 / 0.822
+  stack x (A_ref + A_new) / 2, fixed w 0.7769 +- 0.0102 | CE 0.7791 | n=5/10/15/20: 0.694 / 0.781 / 0.795 / 0.837 | paired +0.0016 +- 0.0019 (better 0.013, worse 0.011)
+data/oppid/val/LL_calib_r31s1.npz
+  stack x A  (1, 1)                  0.7718 +- 0.0100 | CE 0.8132 | n=5/10/15/20: 0.685 / 0.774 / 0.792 / 0.836 | paired -0.0015 +- 0.0023 (better 0.018, worse 0.021)
+  stack x A  fixed weights           0.7809 +- 0.0100 | CE 0.7777 | n=5/10/15/20: 0.699 / 0.784 / 0.798 / 0.842 | paired +0.0055 +- 0.0024 (better 0.025, worse 0.016)
+  A alone                            0.7439 +- 0.0108 | CE 0.9208 | n=5/10/15/20: 0.645 / 0.742 / 0.764 / 0.824
+  stack x (A_ref + A_new) / 2, fixed w 0.7775 +- 0.0102 | CE 0.7795 | n=5/10/15/20: 0.695 / 0.782 / 0.795 / 0.837 | paired +0.0022 +- 0.0016 (better 0.011, worse 0.008)

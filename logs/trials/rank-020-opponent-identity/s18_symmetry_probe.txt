@@ -1,0 +1,27 @@
+﻿
+test: 10000 sides x 8 symmetries in 125 s
+dev: 14085 sides x 8 symmetries in 158 s
+
+symmetry s: bit 4 = mirror x, low 2 bits = quarter turns (cnn_v2.common.sym_perms); s = 0 is the stored orientation
+dev: stored orientation is the best of the 8 for 0.265 of sides; another one beats it by > 2.0 score units for 0.2104, 
+by > 4.0 for 0.0124
+   upper-right  n 12140: stored best 0.262 | another better by > 2: 0.2158, > 4: 0.0138 | which symmetry (by > 2): [0, 
+360, 395, 401, 362, 244, 470, 388]
+   lower-right  n  1124: stored best 0.288 | another better by > 2: 0.1726, > 4: 0.0036 | which symmetry (by > 2): [0, 
+31, 18, 31, 24, 26, 33, 31]
+   upper-left   n   248: stored best 0.282 | another better by > 2: 0.2339, > 4: 0.0040 | which symmetry (by > 2): [0, 
+11, 9, 8, 4, 11, 9, 6]
+   lower-left   n   483: stored best 0.298 | another better by > 2: 0.1760, > 4: 0.0041 | which symmetry (by > 2): [0, 
+4, 17, 14, 13, 10, 11, 16]
+test: stored orientation is the best of the 8 for 0.246 of sides; another one beats it by > 2.0 score units for 0.2126,
+ by > 4.0 for 0.0118
+   upper-right  n  7919: stored best 0.248 | another better by > 2: 0.2176, > 4: 0.0126 | which symmetry (by > 2): [0, 
+220, 268, 244, 244, 131, 331, 285]
+   lower-right  n   963: stored best 0.258 | another better by > 2: 0.1817, > 4: 0.0073 | which symmetry (by > 2): [0, 
+19, 20, 36, 26, 18, 27, 29]
+   upper-left   n   344: stored best 0.233 | another better by > 2: 0.2326, > 4: 0.0116 | which symmetry (by > 2): [0, 
+19, 18, 4, 15, 9, 7, 8]
+   lower-left   n   691: stored best 0.226 | another better by > 2: 0.2026, > 4: 0.0101 | which symmetry (by > 2): [0, 
+16, 24, 22, 17, 10, 18, 33]
+
+

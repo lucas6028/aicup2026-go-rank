@@ -1,0 +1,31 @@
+{
+ "budget_h": 3.8,
+ "max_epochs": 12.0,
+ "hard_stop_h": 4.26,
+ "use_hd": true,
+ "probe": false,
+ "train_extra": [
+  "--batch",
+  "256",
+  "--dp",
+  "0",
+  "--exclude-csv",
+  "data/calib_players.csv"
+ ],
+ "sha256_meta": {
+  "players_v2.csv": "d700699b7605ed8e0a910223f3b4008ced0108c5d4a7986c5d5c36e11a2eb867",
+  "pools_v2.csv": "ad83752b9318bb95c76b4026f756b3da6ef014244e48341c26ca2bb7d8dd594d",
+  "train_drop.csv": "3b57c63e4d8ac1ae70064ef40bf86adc20990454b4e5496a7f20d78397300cdb",
+  "train_hd.csv": "4e58dcd3eb6312f9f4d8b1def4f89fcc309d368ab514e992f620a9ff191807d2",
+  "calib_players.csv": "53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c"
+ },
+ "staged": "2026-11-09 10:27:45"
+}
+staged C:\Users\ttsh1\AppData\Local\Temp\kaggle_eq4jfq8d\aicup2026-go-cnnv2-src: 15 files, 10.2 MB
+$ uvx --with six kaggle datasets version -p aicup2026-go-cnnv2-src -m full run: train_v2 minus ival+calib, HD plane, 12 ep max, 3.8 h
+0.00B [00:00, ?B/s]0.00B [00:00, ?B/s]0.00B [00:01, ?B/s]
+Dataset version is being created. Please check progress at https://www.kaggle.com/datasets/haoping6028/aicup2026-go-cnnv2-src
+took 0.8 min
+Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/haoping6028/aicup2026-go-cnnv2-train
+took 0.1 min
+Mon Nov  9 10:29:28     2026

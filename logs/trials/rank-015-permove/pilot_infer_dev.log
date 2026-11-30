@@ -1,0 +1,24 @@
+dev: 14091 games, 422730 positions, loaded in 8 s
+  1024 / 422730 positions, 272 pos/s
+  21504 / 422730 positions, 2594 pos/s
+  41984 / 422730 positions, 3246 pos/s
+  62464 / 422730 positions, 3546 pos/s
+  82944 / 422730 positions, 3633 pos/s
+  103424 / 422730 positions, 3459 pos/s
+  123904 / 422730 positions, 3312 pos/s
+  144384 / 422730 positions, 3209 pos/s
+  164864 / 422730 positions, 3109 pos/s
+  185344 / 422730 positions, 3047 pos/s
+  205824 / 422730 positions, 2984 pos/s
+  226304 / 422730 positions, 2920 pos/s
+  246784 / 422730 positions, 2884 pos/s
+  267264 / 422730 positions, 2861 pos/s
+  287744 / 422730 positions, 2843 pos/s
+  308224 / 422730 positions, 2825 pos/s
+  328704 / 422730 positions, 2800 pos/s
+  349184 / 422730 positions, 2784 pos/s
+  369664 / 422730 positions, 2753 pos/s
+  390144 / 422730 positions, 2728 pos/s
+  410624 / 422730 positions, 2711 pos/s
+done: 422730 positions in 161 s = 2624 pos/s
+wrote data/preds/permove/pilot/feat_dev.npz

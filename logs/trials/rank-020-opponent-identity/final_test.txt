@@ -1,0 +1,12 @@
+TRANSFER CHECK (label-free, same gallery and parameters):
+  A calib  opponent sides  11490: mean P(nobody) 0.748  mean top p 0.203  share top p > 0.5: 0.165  > 0.9: 0.078  median top score 9.50
+  A dev    opponent sides  14085: mean P(nobody) 0.760  mean top p 0.191  share top p > 0.5: 0.153  > 0.9: 0.070  median top score 9.46
+  A test   opponent sides  10000: mean P(nobody) 0.781  mean top p 0.172  share top p > 0.5: 0.133  > 0.9: 0.065  median top score 9.25
+  B calib  questions  400: matched sides per question, expected 0.81 (n=5: 0.89, n=20: 0.68)  confident (w > 0.5) 0.04  share of questions with none: 0.980
+  B dev    questions  380: matched sides per question, expected 0.82 (n=5: 0.91, n=20: 0.87)  confident (w > 0.5) 0.07  share of questions with none: 0.989
+  B test   questions  800: matched sides per question, expected 0.52 (n=5: 0.58, n=20: 0.52)  confident (w > 0.5) 0.00  share of questions with none: 0.996
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-020-opponent-identity\candidates\candidate_20261111_ens_nbq_stack_x_A.csv
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-020-opponent-identity\candidates\candidate_20261111_ens_nbq_stack_x_AB.csv
+  stack_x_A: answers changed vs the stack on 0.295 of questions (by 1 level 0.251, by >= 2 0.044); public only 0.305
+  stack_x_AB: answers changed vs the stack on 0.294 of questions (by 1 level 0.249, by >= 2 0.045); public only 0.312
+[   81s] done

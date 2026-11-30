@@ -1,0 +1,6 @@
+FAIL xdev enc
+[     1s] config(s) ['xdev'] stage enc | pool B [894359] | tag '_r31s2' fit 'r31s2' runs [['sid_xdev_d20_sym', 'sid_xdev_w192_sym']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+idpipe: encoder run folder C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\sid\sid_xdev_d20_sym does not exist yet (config xdev). Put the Kaggle output there first.
+11-20 00:00:50 xdev apply failed

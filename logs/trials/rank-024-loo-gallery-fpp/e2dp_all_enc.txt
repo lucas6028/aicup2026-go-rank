@@ -1,0 +1,10 @@
+[     6s] config(s) ['all'] stage enc | pool B [1000000] | tag '_e2dp' fit 'e2dp' runs [['sid_all_d20', 'sid_all_w192']]
+GUARD ok: all: all 7858 classes are gallery players
+[    17s] all enc: ensemble of 2 encoders (mean of the scores): ['sid_all_d20', 'sid_all_w192']
+GUARD ok: all enc_lab_test: every candidate is a gallery player
+[    19s] wrote data\oppid\all\enc_lab_test_e2dp.npz {'rows': (10000,), 'idx': (10000, 50), 'val': (10000, 50)}
+GUARD ok: all enc_lab_poolB: every candidate is a gallery player
+GUARD ok: all enc_lab_poolB: rows are exactly pool B (1000000 games of gallery players)
+GUARD ok: all enc_lab_poolB: no side has its own owner as a candidate
+[   171s] wrote data\oppid\all\enc_lab_poolB_e2dp.npz {'rows': (1000000,), 'idx': (1000000, 12), 'val': (1000000, 12)}
+[   172s] done

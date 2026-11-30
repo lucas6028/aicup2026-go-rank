@@ -1,0 +1,228 @@
+staged C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\stage\aicup2026-go-permove-src and C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\kernel1\aicup2026-go-permove-dryrun-s1.py cfg {'mode': 'chain1', 'train_min': 1.0, 'guard_h': 1.0, 'infer_min_est': 5.0, 'infer_positions': 17000000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '32', '--ch', '32', '--blocks', '2', '--pch', '16', '--eval-every-min', '0.3', '--mon-positions', '256', '--max-train-games', '3000', '--ckpt-every-min', '0.5'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3'], 'schedule_min': 2.0, 'eval_frac': 0.03, 'train_overhead_min': 5}
+cfg {'mode': 'chain1', 'train_min': 1.0, 'guard_h': 1.0, 'infer_min_est': 5.0, 'infer_positions': 17000000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '32', '--ch', '32', '--blocks', '2', '--pch', '16', '--eval-every-min', '0.3', '--mon-positions', '256', '--max-train-games', '3000', '--ckpt-every-min', '0.5'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3'], 'schedule_min': 2.0, 'eval_frac': 0.03, 'train_overhead_min': 5}
+code dataset C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input1\aicup2026-go-permove-src ['bench.py', 'board.py', 'calib.py', 'calib_players.csv', 'calib_pool_gids.txt', 'check_board.py', 'check_outputs.py', 'data.py', 'dataset-metadata.json', 'evalkit.py', 'infer.py', 'model.py', 'players_v2.csv', 'pools_v2.csv', 'profile_step.py', 'train.py', 'train_drop.csv', 'train_hd.csv'] | packed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input1\aicup2026-go-packed
+Mon Nov 16 12:17:39 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.88                 KMD Version: 610.88        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce GTX 1660 Ti   WDDM  |   00000000:01:00.0 Off |                  N/A |
+| N/A   37C    P8             11W /   94W |       0MiB /   6144MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+gpu NVIDIA GeForce GTX 1660 Ti | torch 2.6.0+cu124 | batch 32
+board rebuild only: 22.3 ms / batch of 32 = 1438 pos/s
+2x32    fp16 NCHW 0.18M params | train 75 ms/step = 429 pos/s (peak 0.11 GiB) | inference 1152 pos/s
+2x32    fp16 NHWC 0.18M params | train 73 ms/step = 438 pos/s (peak 0.12 GiB) | inference 1610 pos/s
+2x32    fp32 NCHW 0.18M params | train 63 ms/step = 507 pos/s (peak 0.13 GiB) | inference 2127 pos/s
+2x32    fp32 NHWC 0.18M params | train 63 ms/step = 505 pos/s (peak 0.14 GiB) | inference 2120 pos/s
+BEST_CONFIG 2x32 amp 0 channels_last 0 train 507 pos/s inference 2127 pos/s
+ 
+precision/layout ['--amp', '0', '--channels-last', '0'] | single-GPU inference rate 2127.0
+setup 1.0 min; inference estimate 0.0 min; session 1.0 train-min (guard allows 42.7): cumulative 0.00 -> 1.00 of the 2.0-min schedule, on 1 GPU(s)
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj1\src\permove\train.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj1 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working1\run --budget-min 1.0000 --schedule-min 2.0000 --batch 32 --ch 32 --blocks 2 --pch 16 --eval-every-min 0.3 --mon-positions 256 --max-train-games 3000 --ckpt-every-min 0.5 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj1\data\train_hd.csv --amp 0 --channels-last 0
+12:18:52 args {"root": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun-chain\\proj1", "data_dir": null, "trial_dir": null, "out": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun-chain\\working1\\run", "device": "cuda", "budget_min": 1.0, "batch": 32, "ch": 32, "blocks": 2, "pch": 16, "lr": 0.001, "wd": 0.01, "lam": 1.0, "rank_dropout": 0.0, "rank_ls": 0.0, "max_train_games": 3000, "eval_every_min": 0.3, "ckpt_every_min": 0.5, "mon_positions": 256, "seed": 0, "use_hd": 1, "hd_csv": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun-chain\\proj1\\data\\train_hd.csv", "channels_last": 0, "amp": 0, "bench": 0, "schedule_min": 2.0, "resume": ""} | world 1
+12:18:54 gpu NVIDIA GeForce GTX 1660 Ti x 1, torch 2.6.0+cu124
+12:19:03 calib_players.csv sha256 53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c
+12:19:05 leak guard: training games 698408 of 6559 players; calib games 76047 of 400 players; train&dev 0, train&holdout 0, train&calib 0, calib&(dev|holdout) 0
+12:19:12 evalkit.assert_no_leak(train gids, dev/holdout) and (calib gids, dev): OK; train gids subset of evalkit.train_gids()
+12:19:15 pilot subset: 3000 training games
+C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj1\src\permove\train.py:78: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  self.colour = torch.as_tensor(np.asarray(colour), dtype=torch.long, device=d)
+12:19:17 training positions (own moves) 333735 in 3000 games
+12:19:20 model {"cin": 26, "ch": 32, "blocks": 2, "pch": 16, "khid": 8, "rhid": 256, "gpool_every": 4, "rdrop": 0.0}, 0.15M params
+12:19:30 eval step 0: {"ce_true": 5.4762, "ce_other": 5.4776, "top1": 0.0117, "rce": 2.3016, "racc": 0.1133, "gacc": 0.0938, "adv": 0.0014}
+12:19:31 step 5 seen 0.00M lr 2.00e-05 gen 5.5644 rank 2.2923 | 45 pos/s (train time 0.0 min of 1.0)
+12:19:44 step 200 seen 0.01M lr 9.85e-04 gen 4.4519 rank 2.3096 | 484 pos/s (train time 0.2 min of 1.0)
+12:19:46 eval: {"ce_true": 3.6336, "ce_other": 3.6434, "top1": 0.1953, "rce": 2.3012, "racc": 0.1289, "gacc": 0.0938, "adv": 0.0098, "step": 224, "seen": 7168, "train_min": 0.2404}
+12:19:57 step 400 seen 0.01M lr 9.14e-04 gen 3.3236 rank 2.2908 | 489 pos/s (train time 0.4 min of 1.0)
+12:20:04 eval: {"ce_true": 3.0695, "ce_other": 3.0718, "top1": 0.3164, "rce": 2.2993, "racc": 0.1445, "gacc": 0.0859, "adv": 0.0022, "step": 498, "seen": 15936, "train_min": 0.5371}
+12:20:10 step 600 seen 0.02M lr 7.94e-04 gen 3.0332 rank 2.2844 | 486 pos/s (train time 0.6 min of 1.0)
+12:20:22 eval: {"ce_true": 2.8358, "ce_other": 2.8353, "top1": 0.2969, "rce": 2.2929, "racc": 0.1172, "gacc": 0.082, "adv": -0.0005, "step": 774, "seen": 24768, "train_min": 0.8376}
+12:20:24 step 800 seen 0.03M lr 6.35e-04 gen 2.8606 rank 2.2747 | 478 pos/s (train time 0.9 min of 1.0)
+12:20:32 session-stop eval (schedule not complete): {"ce_true": 2.8273, "ce_other": 2.8192, "top1": 0.3203, "rce": 2.2851, "racc": 0.1406, "gacc": 0.0703, "adv": -0.0081, "step": 923, "seen": 29536, "train_min": 1.0011}
+12:20:32 session stop: {"complete": false, "step": 923, "seen": 29536, "train_min": 1.0010748545328776, "budget_min": 1.0, "schedule_min": 2.0, "lr_last": 0.000529239380348485, "lr_next": 0.0005281776857814797, "lr_peak": 0.001, "sessions": 1, "world": 1, "amp": 0, "channels_last": 0, "best_rce": 2.285142660140991, "best_step": 923, "time": "2026-11-16 12:20:32"}
+12:20:32 saved model.pt; 923 steps, 0.03M samples, 1.0 train-min
+training exit 0 elapsed 3.0 min
+session state: {
+ "complete": false,
+ "step": 923,
+ "seen": 29536,
+ "train_min": 1.0010748545328776,
+ "budget_min": 1.0,
+ "schedule_min": 2.0,
+ "lr_last": 0.000529239380348485,
+ "lr_next": 0.0005281776857814797,
+ "lr_peak": 0.001,
+ "sessions": 1,
+ "world": 1,
+ "amp": 0,
+ "channels_last": 0,
+ "best_rce": 2.285142660140991,
+ "best_step": 923,
+ "time": "2026-11-16 12:20:32"
+}
+bench.log                                       0.0 MB
+run\best.pt                                     0.6 MB
+run\ckpt.pt                                     0.6 MB
+run\history.json                                0.0 MB
+run\model.pt                                    0.6 MB
+run\session.json                                0.0 MB
+run\state.pt                                    1.8 MB
+run\train.log                                   0.0 MB
+total 0.05 h
+chain dry run session 1 exit 0
+chain2 inference split (positions): GPU0 11138605, GPU1 10939374
+staged C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\stage\aicup2026-go-permove-src and C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\kernel2\aicup2026-go-permove-dryrun-s2.py cfg {'mode': 'chain2', 'train_min': 480, 'guard_h': 1.0, 'infer_min_est': 5.0, 'infer_positions': 17000000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '32', '--ch', '32', '--blocks', '2', '--pch', '16', '--eval-every-min', '0.3', '--mon-positions', '256', '--max-train-games', '3000', '--ckpt-every-min', '0.5'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3'], 'schedule_min': 2.0, 'eval_frac': 0.03, 'train_overhead_min': 5, 'infer_jobs': [{'name': 'dev', 'set': 'dev', 'pool': 'full', 'opp': 0, 'pos': 5866837, 'gpu': 1}, {'name': 'test', 'set': 'test', 'pool': 'full', 'opp': 0, 'pos': 1111124, 'gpu': 1}, {'name': 'holdout', 'set': 'holdout', 'pool': 'full', 'opp': 0, 'pos': 4859143, 'gpu': 0}, {'name': 'calib', 'set': 'calib', 'pool': 'full', 'opp': 0, 'pos': 4791529, 'gpu': 0}, {'name': 'dev', 'set': 'dev', 'pool': 'core', 'opp': 1, 'pos': 1574604, 'gpu': 1}, {'name': 'test', 'set': 'test', 'pool': 'full', 'opp': 1, 'pos': 1111027, 'gpu': 1}, {'name': 'calib', 'set': '@calib_pool_gids.txt', 'pool': 'full', 'opp': 1, 'pos': 1275782, 'gpu': 1}, {'name': 'holdout', 'set': 'holdout', 'pool': 'core', 'opp': 1, 'pos': 1487933, 'gpu': 0}]}
+cfg {'mode': 'chain2', 'train_min': 480, 'guard_h': 1.0, 'infer_min_est': 5.0, 'infer_positions': 17000000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '32', '--ch', '32', '--blocks', '2', '--pch', '16', '--eval-every-min', '0.3', '--mon-positions', '256', '--max-train-games', '3000', '--ckpt-every-min', '0.5'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3'], 'schedule_min': 2.0, 'eval_frac': 0.03, 'train_overhead_min': 5, 'infer_jobs': [{'name': 'dev', 'set': 'dev', 'pool': 'full', 'opp': 0, 'pos': 5866837, 'gpu': 1}, {'name': 'test', 'set': 'test', 'pool': 'full', 'opp': 0, 'pos': 1111124, 'gpu': 1}, {'name': 'holdout', 'set': 'holdout', 'pool': 'full', 'opp': 0, 'pos': 4859143, 'gpu': 0}, {'name': 'calib', 'set': 'calib', 'pool': 'full', 'opp': 0, 'pos': 4791529, 'gpu': 0}, {'name': 'dev', 'set': 'dev', 'pool': 'core', 'opp': 1, 'pos': 1574604, 'gpu': 1}, {'name': 'test', 'set': 'test', 'pool': 'full', 'opp': 1, 'pos': 1111027, 'gpu': 1}, {'name': 'calib', 'set': '@calib_pool_gids.txt', 'pool': 'full', 'opp': 1, 'pos': 1275782, 'gpu': 1}, {'name': 'holdout', 'set': 'holdout', 'pool': 'core', 'opp': 1, 'pos': 1487933, 'gpu': 0}]}
+code dataset C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input2\aicup2026-go-permove-src ['bench.py', 'board.py', 'calib.py', 'calib_players.csv', 'calib_pool_gids.txt', 'check_board.py', 'check_outputs.py', 'data.py', 'dataset-metadata.json', 'evalkit.py', 'infer.py', 'model.py', 'players_v2.csv', 'pools_v2.csv', 'profile_step.py', 'train.py', 'train_drop.csv', 'train_hd.csv'] | packed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input2\aicup2026-go-packed
+Mon Nov 16 12:20:38 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.88                 KMD Version: 610.88        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce GTX 1660 Ti   WDDM  |   00000000:01:00.0 Off |                  N/A |
+| N/A   42C    P8             12W /   94W |       0MiB /   6144MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+session 1: C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input2\aicup2026-go-permove-dryrun-s1\run {'complete': False, 'step': 923, 'seen': 29536, 'train_min': 1.0010748545328776, 'budget_min': 1.0, 'schedule_min': 2.0, 'lr_last': 0.000529239380348485, 'lr_next': 0.0005281776857814797, 'lr_peak': 0.001, 'sessions': 1, 'world': 1, 'amp': 0, 'channels_last': 0, 'best_rce': 2.285142660140991, 'best_step': 923, 'time': '2026-11-16 12:20:32'}
+precision/layout of session 1 ['--amp', '0', '--channels-last', '0'] | single-GPU inference rate 2127.0
+scaling check skipped: 1 GPU(s) as session 1
+WARNING: guard leaves only -188.5 training minutes; allowing 30
+setup 0.3 min; inference estimate 238.9 min; session 1.0 train-min (guard allows 30.0): cumulative 1.00 -> 2.00 of the 2.0-min schedule, on 1 GPU(s)
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\train.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run --budget-min 2.0000 --schedule-min 2.0000 --resume C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input2\aicup2026-go-permove-dryrun-s1\run\state.pt --batch 32 --ch 32 --blocks 2 --pch 16 --eval-every-min 0.3 --mon-positions 256 --max-train-games 3000 --ckpt-every-min 0.5 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\data\train_hd.csv --amp 0 --channels-last 0
+12:21:09 args {"root": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun-chain\\proj2", "data_dir": null, "trial_dir": null, "out": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun-chain\\working2\\run", "device": "cuda", "budget_min": 2.0, "batch": 32, "ch": 32, "blocks": 2, "pch": 16, "lr": 0.001, "wd": 0.01, "lam": 1.0, "rank_dropout": 0.0, "rank_ls": 0.0, "max_train_games": 3000, "eval_every_min": 0.3, "ckpt_every_min": 0.5, "mon_positions": 256, "seed": 0, "use_hd": 1, "hd_csv": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun-chain\\proj2\\data\\train_hd.csv", "channels_last": 0, "amp": 0, "bench": 0, "schedule_min": 2.0, "resume": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun-chain\\input2\\aicup2026-go-permove-dryrun-s1\\run\\state.pt"} | world 1
+12:21:10 gpu NVIDIA GeForce GTX 1660 Ti x 1, torch 2.6.0+cu124
+12:21:20 calib_players.csv sha256 53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c
+12:21:21 leak guard: training games 698408 of 6559 players; calib games 76047 of 400 players; train&dev 0, train&holdout 0, train&calib 0, calib&(dev|holdout) 0
+12:21:28 evalkit.assert_no_leak(train gids, dev/holdout) and (calib gids, dev): OK; train gids subset of evalkit.train_gids()
+12:21:31 pilot subset: 3000 training games
+C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\train.py:78: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  self.colour = torch.as_tensor(np.asarray(colour), dtype=torch.long, device=d)
+12:21:34 training positions (own moves) 333735 in 3000 games
+12:21:36 model {"cin": 26, "ch": 32, "blocks": 2, "pch": 16, "khid": 8, "rhid": 256, "gpool_every": 4, "rdrop": 0.0}, 0.15M params
+12:21:44 resumed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input2\aicup2026-go-permove-dryrun-s1\run\state.pt: step 923, seen 29536, train-min 1.0011, sessions done 1; lr now 5.281777e-04 (last lr of the previous session 5.292394e-04); schedule 2.00 min (previous 2.00), budget 2.00 min, world 1 (previous 1)
+12:21:46 eval step 923: {"ce_true": 2.8273, "ce_other": 2.8192, "top1": 0.3203, "rce": 2.2851, "racc": 0.1406, "gacc": 0.0703, "adv": -0.0081}
+12:21:47 step 928 seen 0.03M lr 5.28e-04 gen 3.0000 rank 2.2687 | 44 pos/s (train time 1.0 min of 2.0)
+12:21:52 step 1000 seen 0.03M lr 4.64e-04 gen 2.7331 rank 2.2719 | 471 pos/s (train time 1.1 min of 2.0)
+12:22:02 eval: {"ce_true": 2.7026, "ce_other": 2.7013, "top1": 0.3438, "rce": 2.2776, "racc": 0.1445, "gacc": 0.0977, "adv": -0.0014, "step": 1144, "seen": 36608, "train_min": 1.2411}
+12:22:06 step 1200 seen 0.04M lr 2.93e-04 gen 2.6764 rank 2.2625 | 477 pos/s (train time 1.3 min of 2.0)
+12:22:19 step 1400 seen 0.04M lr 1.48e-04 gen 2.6109 rank 2.2604 | 469 pos/s (train time 1.5 min of 2.0)
+12:22:20 eval: {"ce_true": 2.6665, "ce_other": 2.6568, "top1": 0.332, "rce": 2.2833, "racc": 0.1328, "gacc": 0.0977, "adv": -0.0097, "step": 1408, "seen": 45056, "train_min": 1.5387}
+12:22:33 step 1600 seen 0.05M lr 4.93e-05 gen 2.5687 rank 2.2508 | 472 pos/s (train time 1.8 min of 2.0)
+12:22:38 eval: {"ce_true": 2.6262, "ce_other": 2.6188, "top1": 0.332, "rce": 2.2826, "racc": 0.1484, "gacc": 0.082, "adv": -0.0074, "step": 1676, "seen": 53632, "train_min": 1.8385}
+12:22:47 step 1800 seen 0.06M lr 1.04e-05 gen 2.5529 rank 2.2576 | 473 pos/s (train time 2.0 min of 2.0)
+12:22:48 final eval: {"ce_true": 2.6108, "ce_other": 2.6031, "top1": 0.3438, "rce": 2.2801, "racc": 0.125, "gacc": 0.082, "adv": -0.0077, "step": 1823, "seen": 58336, "train_min": 2.0009}
+12:22:48 checkpoint choice: model.pt (final rce 2.2801, best 2.2776 at step 1144)
+12:22:48 session stop: {"complete": true, "step": 1823, "seen": 58336, "train_min": 2.0009471654891966, "budget_min": 2.0, "schedule_min": 2.0, "lr_last": 1.0000009319586563e-05, "lr_next": 1e-05, "lr_peak": 0.001, "sessions": 2, "world": 1, "amp": 0, "channels_last": 0, "best_rce": 2.277557849884033, "best_step": 1144, "time": "2026-11-16 12:22:48"}
+12:22:48 saved model.pt; 1823 steps, 0.06M samples, 2.0 train-min
+training exit 0 elapsed 2.2 min
+checkpoint used for inference: C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run\model.pt {'final_rce': 2.2800588607788086, 'best_rce': 2.277557849884033, 'best_step': 1144, 'use': 'model.pt'}
+inference exit codes [0, 0, 0, 0, 0, 0, 0, 0] 3.4 min
+infer_gpu0.log C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\infer.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2 --ckpt C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run\model.pt --set dev --pool full --opponent 0 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats\feat_dev.npz --batch 1024 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\data\train_hd.csv --amp 0 --channels-last 0 --max-games 40 --moves-per-game 3
+dev: 40 games, 120 positions, loaded in 7 s
+done: 120 positions in 2 s = 51 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats\feat_dev.npz
+job feats\feat_dev.npz exit 0
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\infer.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2 --ckpt C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run\model.pt --set test --pool full --opponent 0 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats\feat_test.npz --batch 1024 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\data\train_hd.csv --amp 0 --channels-last 0 --max-games 40 --moves-per-game 3
+test: 40 games, 120 positions, loaded in 0 s
+done: 120 positions in 2 s = 63 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats\feat_test.npz
+job feats\feat_test.npz exit 0
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\infer.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2 --ckpt C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run\model.pt --set holdout --pool full --opponent 0 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats\feat_holdout.npz --batch 1024 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\data\train_hd.csv --amp 0 --channels-last 0 --max-games 40 --moves-per-game 3
+holdout: 40 games, 120 positions, loaded in 7 s
+done: 120 positions in 2 s = 58 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats\feat_holdout.npz
+job feats\feat_holdout.npz exit 0
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\infer.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2 --ckpt C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run\model.pt --set calib --pool full --opponent 0 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats\feat_calib.npz --batch 1024 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\data\train_hd.csv --amp 0 --channels-last 0 --max-games 40 --moves-per-game 3
+calib: 40 games, 120 positions, loaded in 10 s
+done: 120 positions in 2 s = 52 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats\feat_calib.npz
+job feats\feat_calib.npz exit 0
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\infer.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2 --ckpt C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run\model.pt --set dev --pool core --opponent 1 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats_opp\feat_dev.npz --batch 1024 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\data\train_hd.csv --amp 0 --channels-last 0 --max-games 40 --moves-per-game 3
+dev: 40 games, 120 positions, loaded in 7 s
+done: 120 positions in 2 s = 56 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats_opp\feat_dev.npz
+job feats_opp\feat_dev.npz exit 0
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\infer.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2 --ckpt C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run\model.pt --set test --pool full --opponent 1 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats_opp\feat_test.npz --batch 1024 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\data\train_hd.csv --amp 0 --channels-last 0 --max-games 40 --moves-per-game 3
+test: 40 games, 120 positions, loaded in 0 s
+done: 120 positions in 2 s = 63 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats_opp\feat_test.npz
+job feats_opp\feat_test.npz exit 0
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\infer.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2 --ckpt C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run\model.pt --set C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input2\aicup2026-go-permove-src\calib_pool_gids.txt --pool full --opponent 1 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats_opp\feat_calib.npz --batch 1024 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\data\train_hd.csv --amp 0 --channels-last 0 --max-games 40 --moves-per-game 3
+C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input2\aicup2026-go-permove-src\calib_pool_gids.txt: 40 games, 120 positions, loaded in 7 s
+done: 120 positions in 2 s = 54 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats_opp\feat_calib.npz
+job feats_opp\feat_calib.npz exit 0
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\src\permove\infer.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2 --ckpt C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\run\model.pt --set holdout --pool core --opponent 1 --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats_opp\feat_holdout.npz --batch 1024 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\proj2\data\train_hd.csv --amp 0 --channels-last 0 --max-games 40 --moves-per-game 3
+holdout: 40 games, 120 positions, loaded in 7 s
+done: 120 positions in 2 s = 56 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\working2\feats_opp\feat_holdout.npz
+job feats_opp\feat_holdout.npz exit 0
+feats\feat_calib.npz                            0.0 MB
+feats\feat_dev.npz                              0.0 MB
+feats\feat_holdout.npz                          0.0 MB
+feats\feat_test.npz                             0.0 MB
+feats_opp\feat_calib.npz                        0.0 MB
+feats_opp\feat_dev.npz                          0.0 MB
+feats_opp\feat_holdout.npz                      0.0 MB
+feats_opp\feat_test.npz                         0.0 MB
+infer_gpu0.log                                  0.0 MB
+run\best.pt                                     0.6 MB
+run\choice.json                                 0.0 MB
+run\ckpt.pt                                     0.6 MB
+run\history.json                                0.0 MB
+run\model.pt                                    0.6 MB
+run\session.json                                0.0 MB
+run\state.pt                                    1.8 MB
+run\train.log                                   0.0 MB
+scaling_decision.txt                            0.0 MB
+total 0.09 h
+chain dry run session 2 exit 0
+  s1 | 12:20:32 session-stop eval (schedule not complete): {"ce_true": 2.8273, "ce_other": 2.8192, "top1": 0.3203, "rce": 2.2851, "racc": 0.1406, "gacc": 0.0703, "adv": -0.0081, "step": 923, "seen": 29536, "train_min": 1.0011}
+  s1 | 12:20:32 session stop: {"complete": false, "step": 923, "seen": 29536, "train_min": 1.0010748545328776, "budget_min": 1.0, "schedule_min": 2.0, "lr_last": 0.000529239380348485, "lr_next": 0.0005281776857814797, "lr_peak": 0.001, "sessions": 1, "world": 1, "amp": 0, "channels_last": 0, "best_rce": 2.285142660140991, "best_step": 923, "time": "2026-11-16 12:20:32"}
+  s2 | 12:21:44 resumed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-chain\input2\aicup2026-go-permove-dryrun-s1\run\state.pt: step 923, seen 29536, train-min 1.0011, sessions done 1; lr now 5.281777e-04 (last lr of the previous session 5.292394e-04); schedule 2.00 min (previous 2.00), budget 2.00 min, world 1 (previous 1)
+  s2 | 12:21:46 eval step 923: {"ce_true": 2.8273, "ce_other": 2.8192, "top1": 0.3203, "rce": 2.2851, "racc": 0.1406, "gacc": 0.0703, "adv": -0.0081}
+  s2 | 12:22:48 final eval: {"ce_true": 2.6108, "ce_other": 2.6031, "top1": 0.3438, "rce": 2.2801, "racc": 0.125, "gacc": 0.082, "adv": -0.0077, "step": 1823, "seen": 58336, "train_min": 2.0009}
+  s2 | 12:22:48 checkpoint choice: model.pt (final rce 2.2801, best 2.2776 at step 1144)
+  s2 | 12:22:48 session stop: {"complete": true, "step": 1823, "seen": 58336, "train_min": 2.0009471654891966, "budget_min": 2.0, "schedule_min": 2.0, "lr_last": 1.0000009319586563e-05, "lr_next": 1e-05, "lr_peak": 0.001, "sessions": 2, "world": 1, "amp": 0, "channels_last": 0, "best_rce": 2.277557849884033, "best_step": 1144, "time": "2026-11-16 12:22:48"}
+CHECK session 1 stopped incomplete       PASS  complete False, choice.json False
+CHECK resume step == saved step          PASS  saved step 923 seen 29536 | resumed ('923', '29536')
+CHECK train_min continues                PASS  saved 1.0011 | resumed 1.0011 | session-2 end 2.0009
+CHECK LR continuous (< 1 %)              PASS  session-1 last lr 5.292394e-04 | session-2 first lr 5.281777e-04 | ratio 0.99799
+CHECK final LR ~1 % of peak              PASS  complete True, last lr 1.000e-05 = 0.0100 of peak
+CHECK history spans both sessions        PASS  8 evals, train_min [0.24, 0.537, 0.838, 1.001, 1.241, 1.539, 1.839, 2.001]
+CHECK choice.json only after session 2   PASS  {  "final_rce": 2.2800588607788086,  "best_rce": 2.277557849884033,  "best_step": 1144,  "use": "model.pt" }
+CHECK full prefixes != core / pool ones  PASS  first 40 gids differ for dev full/core, holdout full/core, calib full/pool file: the checks below can tell a swapped --pool or --set
+CHECK feats/feat_dev.npz                 PASS  40 gids == first 40 of dev (pool full), opponent 0
+CHECK feats/feat_test.npz                PASS  40 gids == first 40 of test (pool all), opponent 0
+CHECK feats/feat_holdout.npz             PASS  40 gids == first 40 of holdout (pool full), opponent 0
+CHECK feats/feat_calib.npz               PASS  40 gids == first 40 of calib (pool full), opponent 0
+CHECK feats_opp/feat_dev.npz             PASS  40 gids == first 40 of dev (pool core), opponent 1
+CHECK feats_opp/feat_test.npz            PASS  40 gids == first 40 of test (pool all), opponent 1
+CHECK feats_opp/feat_calib.npz           PASS  40 gids == first 40 of calib_pool_gids.txt (pool full), opponent 1
+CHECK feats_opp/feat_holdout.npz         PASS  40 gids == first 40 of holdout (pool core), opponent 1
+chain dry run: 0 check(s) failed
+chain gpu exit 0

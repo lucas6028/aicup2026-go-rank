@@ -1,0 +1,15 @@
+try 1 10:38:43
+Kernel push error: Maximum batch GPU session count of 2 reached.
+try 2 10:43:49
+Kernel push error: Maximum batch GPU session count of 2 reached.
+try 3 10:48:57
+Kernel push error: Maximum batch GPU session count of 2 reached.
+try 1 11:02:54
+Kernel push error: Maximum batch GPU session count of 2 reached.
+try 2 11:06:02
+Kernel push error: Maximum batch GPU session count of 2 reached.
+try 3 11:09:11
+Kernel push error: Maximum batch GPU session count of 2 reached.
+try 4 11:12:19
+Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/haoping6028/aicup2026-go-permove-train
+PUSHED 2026-11-09 11:12:26

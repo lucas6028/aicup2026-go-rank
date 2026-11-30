@@ -1,0 +1,5 @@
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+final a10_v3_full_20261110: lambda 0.0001 alpha 0.03 F=99, fitted on 156000 rows of 909 players -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\stack\final_a10_v3_full_20261110.npz
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-017-stacker\candidates_final\candidate_a10_v3_full_20261110.csv (800 rows, sample order; 40 per level per split). Test-vs-dev feature shift |z|>0.2: [('engine:own_n_scored', -0.21), ('engine:opp_n_scored', -0.2)]
+MODEL data\stack\final_a10_v3_full_20261110.npz sha256 82a5b017984f7087c3fa564f7b925bca4a3122b6bd5bd62cf551c6216c3c126f
+CSV   logs\trials\rank-017-stacker\candidates_final\candidate_a10_v3_full_20261110.csv sha256 e5ab230285e67060017e25d539a8230d22ebaf6869da4f769b57c0ec42aa9604

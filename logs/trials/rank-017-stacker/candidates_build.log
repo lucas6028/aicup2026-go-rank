@@ -1,0 +1,16 @@
+final preview-20261109_C1_cnn: no-fit pool of ['cnn'] -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\stack\final_preview-20261109_C1_cnn.npz
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-017-stacker\candidates\candidate_C1_cnn.csv (800 rows, sample order; 40 per level per split). Test-vs-dev feature shift |z|>0.2: []
+C1 -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-017-stacker\candidates\candidate_C1_cnn.csv sha256 7c17c310e6ca1d3442157c7d047c1c58abc181bb046ebadb6b0eaa48843844a6
+final preview-20261109_C2_stack-noopp: lambda 0.001 alpha 0.04 F=62, fitted on 156000 rows of 909 players -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\stack\final_preview-20261109_C2_stack-noopp.npz
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-017-stacker\candidates\candidate_C2_stack-noopp.csv (800 rows, sample order; 40 per level per split). Test-vs-dev feature shift |z|>0.2: [('engine:own_n_scored', -0.21), ('engine:opp_n_scored', -0.2)]
+C2 -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-017-stacker\candidates\candidate_C2_stack-noopp.csv sha256 f4535c087cd23f907e4846e7ce019827cd71c53f6f019997e686d7f59ec26cec
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+final preview-20261109_C3_stack-full: lambda 0.0001 alpha 0.04 F=73, fitted on 156000 rows of 909 players -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\stack\final_preview-20261109_C3_stack-full.npz
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-017-stacker\candidates\candidate_C3_stack-full.csv (800 rows, sample order; 40 per level per split). Test-vs-dev feature shift |z|>0.2: [('engine:own_n_scored', -0.21), ('engine:opp_n_scored', -0.2)]
+C3 -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-017-stacker\candidates\candidate_C3_stack-full.csv sha256 c3371ac1c18d958daa462c2e1cb1ee5b79fdb301f40b579e56f42420b2327c4d
+logs\trials\rank-017-stacker\candidates\candidate_C1_cnn.csv OK: 800 rows, sample order, labels in the 10 levels, 40 per level in public and private; sha256 7c17c310e6ca1d3442157c7d047c1c58abc181bb046ebadb6b0eaa48843844a6
+logs\trials\rank-017-stacker\candidates\candidate_C2_stack-noopp.csv OK: 800 rows, sample order, labels in the 10 levels, 40 per level in public and private; sha256 f4535c087cd23f907e4846e7ce019827cd71c53f6f019997e686d7f59ec26cec
+logs\trials\rank-017-stacker\candidates\candidate_C3_stack-full.csv OK: 800 rows, sample order, labels in the 10 levels, 40 per level in public and private; sha256 c3371ac1c18d958daa462c2e1cb1ee5b79fdb301f40b579e56f42420b2327c4d
+agreement C1/C2: 0.531 (425 of 800 identical)
+agreement C2/C3: 0.755 (604 of 800 identical)
+agreement C1/C3: 0.500 (400 of 800 identical)

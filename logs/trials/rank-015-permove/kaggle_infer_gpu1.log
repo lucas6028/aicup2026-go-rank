@@ -1,0 +1,48 @@
+holdout: 44062 games, 4859143 positions, loaded in 2 s
+  1024 / 4859143 positions, 776 pos/s
+  243712 / 4859143 positions, 5950 pos/s
+  486400 / 4859143 positions, 6101 pos/s
+  729088 / 4859143 positions, 6152 pos/s
+  971776 / 4859143 positions, 6158 pos/s
+  1214464 / 4859143 positions, 6174 pos/s
+  1457152 / 4859143 positions, 6177 pos/s
+  1699840 / 4859143 positions, 6176 pos/s
+  1942528 / 4859143 positions, 6179 pos/s
+  2185216 / 4859143 positions, 6183 pos/s
+  2427904 / 4859143 positions, 6187 pos/s
+  2670592 / 4859143 positions, 6190 pos/s
+  2913280 / 4859143 positions, 6192 pos/s
+  3155968 / 4859143 positions, 6192 pos/s
+  3398656 / 4859143 positions, 6192 pos/s
+  3641344 / 4859143 positions, 6192 pos/s
+  3884032 / 4859143 positions, 6191 pos/s
+  4126720 / 4859143 positions, 6191 pos/s
+  4369408 / 4859143 positions, 6191 pos/s
+  4612096 / 4859143 positions, 6191 pos/s
+  4854784 / 4859143 positions, 6190 pos/s
+done: 4859143 positions in 785 s = 6187 pos/s
+wrote /kaggle/working/feats/feat_holdout.npz
+calib: 43337 games, 4791529 positions, loaded in 2 s
+  1024 / 4791529 positions, 769 pos/s
+  239616 / 4791529 positions, 6255 pos/s
+  478208 / 4791529 positions, 6302 pos/s
+  716800 / 4791529 positions, 6274 pos/s
+  955392 / 4791529 positions, 6260 pos/s
+  1193984 / 4791529 positions, 6277 pos/s
+  1432576 / 4791529 positions, 6276 pos/s
+  1671168 / 4791529 positions, 6277 pos/s
+  1909760 / 4791529 positions, 6254 pos/s
+  2148352 / 4791529 positions, 6245 pos/s
+  2386944 / 4791529 positions, 6228 pos/s
+  2625536 / 4791529 positions, 6225 pos/s
+  2864128 / 4791529 positions, 6212 pos/s
+  3102720 / 4791529 positions, 6209 pos/s
+  3341312 / 4791529 positions, 6202 pos/s
+  3579904 / 4791529 positions, 6194 pos/s
+  3818496 / 4791529 positions, 6189 pos/s
+  4057088 / 4791529 positions, 6188 pos/s
+  4295680 / 4791529 positions, 6187 pos/s
+  4534272 / 4791529 positions, 6185 pos/s
+  4772864 / 4791529 positions, 6182 pos/s
+done: 4791529 positions in 776 s = 6178 pos/s
+wrote /kaggle/working/feats/feat_calib.npz

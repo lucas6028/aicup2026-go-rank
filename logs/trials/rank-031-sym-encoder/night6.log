@@ -1,0 +1,94 @@
+[11-19 20:15:22] EPOCH 1 (step 3227): held-out games top-1 0.3881 nll 3.6144 (uniform 8.90) | s = 0 | epoch 32.8 min
+[11-19 20:45:43] EPOCH 2 (step 6454): held-out games top-1 0.4011 nll 3.5178 (uniform 8.90) | s = 0 | epoch 30.3 min
+[11-19 21:16:46] EPOCH 3 (step 9681): held-out games top-1 0.4159 nll 3.4396 (uniform 8.90) | s = 0 | epoch 31.0 min
+[11-19 21:53:48] EPOCH 4 (step 12908): held-out games top-1 0.4235 nll 3.3925 (uniform 8.90) | s = 0 | epoch 37.0 min
+[11-19 22:26:13] EPOCH 5 (step 16135): held-out games top-1 0.4236 nll 3.3858 (uniform 8.90) | s = 0 | epoch 32.3 min
+[11-19 22:27:28] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4236 / 3.3858 | mean embedding over 8 symmetries: 0.4354 / 3.3081
+[11-19 22:27:28] DONE: 16135 steps, best held-out nll 3.3858, wall 2.75 h
+11-20 00:45:48 member sid_xdev_w192_sym done
+11-20 00:46:02 sid_xdev_d20_sym: training (--exclude-parts dev --ch 128 --blocks 20 --batch 224)
+[11-20 02:05:50] EPOCH 1 (step 3688): held-out games top-1 0.3912 nll 3.6188 (uniform 8.90) | s = 0 | epoch 79.2 min
+[11-20 03:21:23] EPOCH 2 (step 7376): held-out games top-1 0.4118 nll 3.4885 (uniform 8.90) | s = 0 | epoch 75.4 min
+[11-20 04:37:16] EPOCH 3 (step 11064): held-out games top-1 0.4216 nll 3.3987 (uniform 8.90) | s = 0 | epoch 75.7 min
+[11-20 05:52:30] EPOCH 4 (step 14752): held-out games top-1 0.4286 nll 3.3514 (uniform 8.90) | s = 0 | epoch 75.1 min
+[11-20 07:07:34] EPOCH 5 (step 18440): held-out games top-1 0.4301 nll 3.3445 (uniform 8.90) | s = 0 | epoch 75.0 min
+[11-20 07:10:47] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4301 / 3.3445 | mean embedding over 8 symmetries: 0.4407 / 3.2707
+[11-20 07:10:47] DONE: 18440 steps, best held-out nll 3.3445, wall 6.41 h
+11-20 07:11:04 sid_xdev_d20_sym: embeddings (train_own,train_opp)
+11-20 07:49:04 member sid_xdev_d20_sym done
+11-20 07:49:45 xdev enc: 7 GUARD ok lines
+11-20 07:54:42 xdev ex: 4 GUARD ok lines
+11-20 07:55:55 xdev ens: 6 GUARD ok lines
+11-20 07:56:08 xdev idc: 4 GUARD ok lines
+11-20 07:56:32 xdev evid: 11 GUARD ok lines
+[     8s] xdev idc dev: 14085 sides | mean P(nobody) 0.294 | share top p > 0.5: 0.325, > 0.9: 0.131 (label-free)
+[    18s] xdev evid dev (label-free): mean P(nobody) 0.700 | share of opponent sides with top p > 0.5: 0.169 | B: expected matched sides per question 0.94, confident 0.04
+11-20 07:56:32 apply xdev r31s2 done
+11-20 07:56:32 DEV READ 9 (pre-registered, notes.md section 7): C6 with direction A = e2dp+r31s2
+SET dev | A = e2dp     | weights (stack, A) from calib = (0.588, 0.845) | C6 score 0.7803 +- 0.0094 | CE 0.8125 | n=5/10/15/20: 0.714 / 0.776 / 0.816 / 0.820 | lam per draw [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+SET dev | A = e2dp+r31s2 | weights (stack, A) from calib = (0.579, 0.852) | C6 score 0.7835 +- 0.0095 | CE 0.8010 | n=5/10/15/20: 0.719 / 0.785 / 0.816 / 0.818 | lam per draw [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+paired e2dp+r31s2 - e2dp: +0.0032 +- 0.0019 (better on 0.017 of questions, worse on 0.011)
+11-20 07:57:25 sid_all_w192_sym: training (--all-players --ch 192 --blocks 10 )
+[11-20 08:46:12] EPOCH 1 (step 3611): held-out games top-1 0.3847 nll 3.6024 (uniform 8.97) | s = 0 | epoch 48.2 min
+[11-20 09:35:09] EPOCH 2 (step 7222): held-out games top-1 0.4045 nll 3.4778 (uniform 8.97) | s = 0 | epoch 48.8 min
+[11-20 10:24:08] EPOCH 3 (step 10833): held-out games top-1 0.4167 nll 3.3943 (uniform 8.97) | s = 0 | epoch 48.9 min
+[11-20 11:13:56] EPOCH 4 (step 14444): held-out games top-1 0.4249 nll 3.3480 (uniform 8.97) | s = 0 | epoch 49.7 min
+[11-20 12:03:25] EPOCH 5 (step 18055): held-out games top-1 0.4251 nll 3.3353 (uniform 8.97) | s = 0 | epoch 49.4 min
+[11-20 12:05:14] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4251 / 3.3353 | mean embedding over 8 symmetries: 0.4349 / 3.2597
+[11-20 12:05:14] DONE: 18055 steps, best held-out nll 3.3353, wall 4.13 h
+11-20 12:05:32 sid_all_w192_sym: embeddings (train_own,train_opp,test_own,test_opp)
+11-20 12:37:42 member sid_all_w192_sym done
+11-20 12:38:02 sid_all_d20_sym: training (--all-players --ch 128 --blocks 20 --batch 224)
+[11-20 14:02:48] EPOCH 1 (step 4127): held-out games top-1 0.3914 nll 3.5749 (uniform 8.97) | s = 0 | epoch 84.2 min
+[11-20 15:27:54] EPOCH 2 (step 8254): held-out games top-1 0.3977 nll 3.5393 (uniform 8.97) | s = 0 | epoch 85.0 min
+[11-20 16:52:47] EPOCH 3 (step 12381): held-out games top-1 0.4139 nll 3.4015 (uniform 8.97) | s = 0 | epoch 84.8 min
+[11-20 18:17:28] EPOCH 4 (step 16508): held-out games top-1 0.4254 nll 3.3416 (uniform 8.97) | s = 0 | epoch 84.6 min
+[11-20 19:42:21] EPOCH 5 (step 20635): held-out games top-1 0.4269 nll 3.3308 (uniform 8.97) | s = 0 | epoch 84.8 min
+[11-20 19:45:44] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4269 / 3.3308 | mean embedding over 8 symmetries: 0.4360 / 3.2524
+[11-20 19:45:44] DONE: 20635 steps, best held-out nll 3.3308, wall 7.12 h
+11-20 19:46:00 sid_all_d20_sym: embeddings (train_own,train_opp,test_own,test_opp)
+11-20 20:25:47 member sid_all_d20_sym done
+11-20 20:28:54 all enc: 5 GUARD ok lines
+11-20 20:36:31 all ex: 3 GUARD ok lines
+11-20 20:37:48 all ens: 5 GUARD ok lines
+11-20 20:38:01 all idc: 3 GUARD ok lines
+11-20 20:38:18 all evid: 10 GUARD ok lines
+[     8s] all idc test: 10000 sides | mean P(nobody) 0.304 | share top p > 0.5: 0.300, > 0.9: 0.122 (label-free)
+[    12s] all evid test (label-free): mean P(nobody) 0.711 | share of opponent sides with top p > 0.5: 0.158 | B: expected matched sides per question 0.65, confident 0.01
+11-20 20:38:18 apply all r31s2 done
+TEST (label-free) | A = e2dp+r31s2 | weights (0.5400, 0.8019) | lambda-hat 1.00 | log-likelihood minus lam=0 over [0.0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0]: [0.0, 3.61, 6.17, 7.59, 7.8, 6.72, 4.27, 0.4, -4.95]
+   public half alone: lambda-hat 1.00, profile [0.0, 2.01, 3.52, 4.51, 4.91, 4.7, 3.82, 2.24, -0.07]
+   private half alone: lambda-hat 0.75, profile [0.0, 1.61, 2.65, 3.09, 2.89, 2.02, 0.45, -1.84, -4.88]
+   wrote logs\trials\rank-031-sym-encoder\candidates\candidate_20261120_c7_ens_e2dp_r31s2.csv | sha256 e78cc69bc648b4af
+      answers per level D..6D [87, 83, 94, 119, 51, 74, 79, 74, 70, 69] | differs from S019 on 15 public / 8 private questions (0 by more than one level) | by size [5, 4, 6, 8]
+   wrote logs\trials\rank-031-sym-encoder\candidates\candidate_20261120_c7_ens_e2dp_r31s2_noprior.csv | sha256 650dc0402a83f930
+      answers per level D..6D [85, 90, 94, 97, 68, 76, 77, 77, 67, 69] | differs from S019 on 20 public / 25 private questions (2 by more than one level) | by size [20, 10, 7, 8]
+11-20 20:39:10 sid_xho_w192_sym: training (--exclude-parts holdout --ch 192 --blocks 10 )
+[11-20 21:23:20] EPOCH 1 (step 3287): held-out games top-1 0.3852 nll 3.5953 (uniform 8.90) | s = 0 | epoch 43.6 min
+[11-20 21:55:55] EPOCH 2 (step 6574): held-out games top-1 0.3971 nll 3.5128 (uniform 8.90) | s = 0 | epoch 32.6 min
+[11-20 22:30:03] EPOCH 3 (step 9861): held-out games top-1 0.4171 nll 3.4064 (uniform 8.90) | s = 0 | epoch 34.1 min
+[11-20 23:08:44] EPOCH 4 (step 13148): held-out games top-1 0.4238 nll 3.3714 (uniform 8.90) | s = 0 | epoch 38.7 min
+[11-20 23:53:26] EPOCH 5 (step 16435): held-out games top-1 0.4249 nll 3.3595 (uniform 8.90) | s = 0 | epoch 44.6 min
+[11-20 23:54:51] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4249 / 3.3595 | mean embedding over 8 symmetries: 0.4330 / 3.2875
+[11-20 23:54:51] DONE: 16435 steps, best held-out nll 3.3595, wall 3.26 h
+11-20 23:54:52 sid_xho_w192_sym: embeddings (train_own,train_opp)
+11-21 00:19:51 member sid_xho_w192_sym done
+11-21 00:19:54 sid_xho_d20_sym: training (--exclude-parts holdout --ch 128 --blocks 20 --batch 224)
+[11-21 01:31:22] EPOCH 1 (step 3757): held-out games top-1 0.3890 nll 3.5876 (uniform 8.90) | s = 0 | epoch 71.3 min
+[11-21 02:56:48] EPOCH 2 (step 7514): held-out games top-1 0.4008 nll 3.4776 (uniform 8.90) | s = 0 | epoch 85.3 min
+[11-21 04:27:34] EPOCH 3 (step 11271): held-out games top-1 0.4196 nll 3.3761 (uniform 8.90) | s = 0 | epoch 90.6 min
+[11-21 05:49:13] EPOCH 4 (step 15028): held-out games top-1 0.4297 nll 3.3288 (uniform 8.90) | s = 0 | epoch 81.5 min
+[11-21 07:09:44] EPOCH 5 (step 18785): held-out games top-1 0.4321 nll 3.3221 (uniform 8.90) | s = 0 | epoch 80.4 min
+[11-21 07:13:18] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4321 / 3.3221 | mean embedding over 8 symmetries: 0.4404 / 3.2491
+[11-21 07:13:18] DONE: 18785 steps, best held-out nll 3.3221, wall 6.89 h
+11-21 07:13:32 sid_xho_d20_sym: embeddings (train_own,train_opp)
+11-21 07:53:17 member sid_xho_d20_sym done
+11-21 07:56:12 xho enc: 7 GUARD ok lines
+11-21 08:05:10 xho ex: 4 GUARD ok lines
+11-21 08:06:24 xho ens: 6 GUARD ok lines
+11-21 08:06:38 xho idc: 4 GUARD ok lines
+11-21 08:07:02 xho evid: 11 GUARD ok lines
+[     8s] xho idc holdout: 13458 sides | mean P(nobody) 0.295 | share top p > 0.5: 0.325, > 0.9: 0.133 (label-free)
+[    19s] xho evid holdout (label-free): mean P(nobody) 0.700 | share of opponent sides with top p > 0.5: 0.171 | B: expected matched sides per question 0.92, confident 0.03
+11-21 08:07:03 apply xho r31s2 done
+11-21 08:07:03 night6 chain done (holdout NOT read)

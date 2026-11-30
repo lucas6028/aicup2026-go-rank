@@ -1,0 +1,18 @@
+﻿gallery games 726607 held 72404
+K=12 mu= 1.0 w=(1, 1, 1, 1) | top1 B 0.2340 W 0.1618 | best beta/logpost B 0.15/-8.610 W 0.15/-10.164 | profiles B 5824 W 5864 | 47s
+K=12 mu= 3.0 w=(1, 1, 1, 1) | top1 B 0.2245 W 0.1485 | best beta/logpost B 0.15/-7.756 W 0.15/-9.292 | profiles B 5824 W 5864 | 88s
+K=12 mu=10.0 w=(1, 1, 1, 1) | top1 B 0.1947 W 0.1298 | best beta/logpost B 0.15/-7.632 W 0.15/-8.931 | profiles B 5824 W 5864 | 127s
+K=20 mu= 1.0 w=(1, 1, 1, 1) | top1 B 0.1640 W 0.1017 | best beta/logpost B 0.15/-14.316 W 0.15/-16.746 | profiles B 5824 W 5864 | 185s
+K=20 mu= 3.0 w=(1, 1, 1, 1) | top1 B 0.1688 W 0.1213 | best beta/logpost B 0.15/-11.902 W 0.15/-13.738 | profiles B 5824 W 5864 | 242s
+K=20 mu=10.0 w=(1, 1, 1, 1) | top1 B 0.1787 W 0.1097 | best beta/logpost B 0.15/-9.988 W 0.15/-11.695 | profiles B 5824 W 5864 | 298s
+K=30 mu= 1.0 w=(1, 1, 1, 1) | top1 B 0.0980 W 0.0620 | best beta/logpost B 0.15/-24.845 W 0.15/-28.073 | profiles B 5824 W 5864 | 376s
+K=30 mu= 3.0 w=(1, 1, 1, 1) | top1 B 0.1098 W 0.0717 | best beta/logpost B 0.15/-20.000 W 0.15/-22.718 | profiles B 5824 W 5864 | 453s
+K=30 mu=10.0 w=(1, 1, 1, 1) | top1 B 0.1285 W 0.0805 | best beta/logpost B 0.15/-15.437 W 0.15/-17.606 | profiles B 5824 W 5864 | 530s
+K=20 mu= 3.0 w=(1, 0, 0, 0) | top1 B 0.0607 W 0.0388 | best beta/logpost B 0.15/-8.215 W 0.15/-9.207 | profiles B 5824 W 5864 | 586s
+K=20 mu= 3.0 w=(0, 1, 0, 0) | top1 B 0.0277 W 0.0148 | best beta/logpost B 0.15/-7.683 W 0.15/-7.891 | profiles B 5824 W 5864 | 640s
+K=20 mu= 3.0 w=(0, 0, 1, 0) | top1 B 0.1232 W 0.0703 | best beta/logpost B 0.15/-7.477 W 0.15/-8.362 | profiles B 5824 W 5864 | 693s
+K=20 mu= 3.0 w=(0, 0, 0, 1) | top1 B 0.1235 W 0.0875 | best beta/logpost B 0.15/-6.933 W 0.15/-7.768 | profiles B 5824 W 5864 | 750s
+K=20 mu= 3.0 w=(1, 0, 1, 1) | top1 B 0.1710 W 0.1185 | best beta/logpost B 0.15/-10.917 W 0.15/-12.880 | profiles B 5824 W 5864 | 811s
+K=20 mu= 3.0 w=(1, 1, 1, 0) | top1 B 0.1340 W 0.0905 | best beta/logpost B 0.15/-10.048 W 0.15/-11.520 | profiles B 5824 W 5864 | 868s
+K=20 mu= 3.0 w=(1, 1, 0, 1) | top1 B 0.1313 W 0.0943 | best beta/logpost B 0.15/-10.164 W 0.15/-11.468 | profiles B 5824 W 5864 | 924s
+K=20 mu= 3.0 w=(2, 1, 2, 2) | top1 B 0.1702 W 0.1122 | best beta/logpost B 0.15/-22.049 W 0.15/-25.841 | profiles B 5824 W 5864 | 981s

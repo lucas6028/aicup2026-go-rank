@@ -1,0 +1,12 @@
+[     6s] config(s) ['xdev'] stage enc | pool B [894359] | tag '_e2dp' fit 'e2dp' runs [['sid_xdev_d20', 'sid_xdev_w192']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+[    19s] xdev enc: ensemble of 2 encoders (mean of the scores): ['sid_xdev_d20', 'sid_xdev_w192']
+GUARD ok: xdev/dev: all 14085 query games belong to part dev, none to a gallery player
+GUARD ok: xdev enc_lab_dev: every candidate is a gallery player
+[    23s] wrote data\oppid\xdev\enc_lab_dev_e2dp.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+GUARD ok: xdev enc_lab_poolB: every candidate is a gallery player
+GUARD ok: xdev enc_lab_poolB: rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev enc_lab_poolB: no side has its own owner as a candidate
+[   152s] wrote data\oppid\xdev\enc_lab_poolB_e2dp.npz {'rows': (894359,), 'idx': (894359, 12), 'val': (894359, 12)}
+[   153s] done

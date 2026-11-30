@@ -1,0 +1,4 @@
+GUARD ok: xdev b2: ens_lab_poolB rows are pool B
+[     8s] wrote data\oppid\xdev\LLb2_e2_dev.npz {'LLb': (8, 380, 10), 'pid': (8, 380)}
+[     8s] xdev b2 evid dev (label-free): kept sides with weight: expected 1.12 per question, > 0.5: 0.60
+[     8s] done

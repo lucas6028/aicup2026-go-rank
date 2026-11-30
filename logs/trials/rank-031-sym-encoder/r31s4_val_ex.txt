@@ -1,0 +1,13 @@
+[     1s] config(s) ['val'] stage ex | pool B [726607] | tag '_r31s4' fit 'r31s4' runs [['sid_val_d20_sym', 'sid_val_w192_st']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val ex: the exemplars are games of gallery players only (670044 games)
+GUARD ok: val ex dev: no query game is among the exemplars
+[   156s] wrote data\oppid\val\ex_lab_dev_r31s4.npz {'rows': (14085,), 'idx': (14085, 50), 'ex': (14085, 50, 2), 'names': (2,)}
+[   156s] val ex dev: 14085 sides, mean max-cosine of the first candidate 0.653, of the others 0.515
+GUARD ok: val ex calib: no query game is among the exemplars
+[   264s] wrote data\oppid\val\ex_lab_calib_r31s4.npz {'rows': (11490,), 'idx': (11490, 50), 'ex': (11490, 50, 2), 'names': (2,)}
+[   264s] val ex calib: 11490 sides, mean max-cosine of the first candidate 0.655, of the others 0.515
+GUARD ok: val ex val: no query game is among the exemplars
+[   568s] wrote data\oppid\val\ex_lab_val_r31s4.npz {'rows': (28045,), 'idx': (28045, 50), 'ex': (28045, 50, 2), 'names': (2,)}
+[   568s] val ex val: 28045 sides, mean max-cosine of the first candidate 0.666, of the others 0.516
+[   568s] done

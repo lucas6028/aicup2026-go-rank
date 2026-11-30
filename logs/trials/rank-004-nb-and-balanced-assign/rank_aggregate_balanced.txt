@@ -1,0 +1,16 @@
+local val: 2000 questions, 9.9 games/question (test averages 12.5)
+  meanprob-argmax    score 0.4268  exact 0.301  vs meanprob-argmax +0.0000 +- 0.0000 (1 SE)  dist [509, 82, 303, 61, 62, 170, 156, 55, 52, 550]
+  meanprob-expscore  score 0.4710  exact 0.320  vs meanprob-argmax +0.0443 +- 0.0083 (1 SE)  dist [124, 536, 196, 84, 82, 179, 158, 53, 465, 123]
+  logprob-argmax     score 0.5016  exact 0.360  vs meanprob-argmax +0.0749 +- 0.0081 (1 SE)  dist [299, 135, 327, 173, 80, 253, 249, 85, 136, 263]
+  logprob-expscore   score 0.4981  exact 0.330  vs meanprob-argmax +0.0714 +- 0.0103 (1 SE)  dist [70, 422, 241, 168, 128, 245, 240, 114, 334, 38]
+  logprob-balanced   score 0.5363  exact 0.390  vs meanprob-argmax +0.1095 +- 0.0099 (1 SE)  dist [200, 200, 200, 200, 200, 200, 200, 200, 200, 200]
+  games  5- 9 (n=1083): meanprob-argmax 0.416  meanprob-expscore 0.455  logprob-argmax 0.464  logprob-expscore 0.468  logprob-balanced 0.495
+  games 10-14 (n= 537): meanprob-argmax 0.422  meanprob-expscore 0.482  logprob-argmax 0.550  logprob-expscore 0.534  logprob-balanced 0.585
+  games 15-20 (n= 380): meanprob-argmax 0.465  meanprob-expscore 0.500  logprob-argmax 0.540  logprob-expscore 0.532  logprob-balanced 0.586
+test: 800 questions
+  meanprob-argmax    dist [209, 43, 119, 38, 21, 66, 65, 22, 30, 187]  changes vs 2026-11-04_2348_rank_logprob-argmax.csv: 346
+  meanprob-expscore  dist [47, 228, 87, 45, 33, 67, 62, 20, 171, 40]  changes vs 2026-11-04_2348_rank_logprob-argmax.csv: 384
+  logprob-argmax     dist [109, 71, 135, 89, 30, 88, 94, 45, 54, 85]  changes vs 2026-11-04_2348_rank_logprob-argmax.csv: 0
+  logprob-expscore   dist [25, 186, 92, 80, 59, 89, 89, 47, 120, 13]  changes vs 2026-11-04_2348_rank_logprob-argmax.csv: 280
+  logprob-balanced   dist [80, 80, 80, 80, 80, 80, 80, 80, 80, 80]  changes vs 2026-11-04_2348_rank_logprob-argmax.csv: 320
+wrote logs/trials/rank-004-nb-and-balanced-assign/submission_logprob-balanced.csv (800 rows) using logprob-balanced

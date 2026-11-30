@@ -1,0 +1,13 @@
+run1               epoch 13
+sid_val_s7         epoch 11
+sid_val_s7_crop    epoch 14
+run1                                         top-1 0.3859  logp -3.5588 | + NB (beta 0.045 from the fit half): other half top-1 0.4154 logp -3.3351 (encoder alone there: 0.3746)
+sid_val_s7                                   top-1 0.3804  logp -3.5661 | + NB (beta 0.045 from the fit half): other half top-1 0.4068 logp -3.3353 (encoder alone there: 0.3634)
+sid_val_s7_crop                              top-1 0.3911  logp -3.5407 | + NB (beta 0.045 from the fit half): other half top-1 0.4119 logp -3.3284 (encoder alone there: 0.3801)
+mean(run1, s7)                               top-1 0.4072  logp -3.4121 | + NB (beta 0.045 from the fit half): other half top-1 0.4294 logp -3.2085 (encoder alone there: 0.3905)
+mean(run1, s7_crop)                          top-1 0.4107  logp -3.4003 | + NB (beta 0.045 from the fit half): other half top-1 0.4282 logp -3.2062 (encoder alone there: 0.3987)
+mean(s7, s7_crop)                            top-1 0.4062  logp -3.4174 | + NB (beta 0.045 from the fit half): other half top-1 0.4257 logp -3.2167 (encoder alone there: 0.3927)
+mean(run1, s7, s7_crop)                      top-1 0.4181  logp -3.3617 | + NB (beta 0.045 from the fit half): other half top-1 0.4325 logp -3.1698 (encoder alone there: 0.4015)
+top-1 agreement run1 vs sid_val_s7: 0.535; both right 0.320, exactly one right 0.126
+top-1 agreement run1 vs sid_val_s7_crop: 0.534; both right 0.328, exactly one right 0.122
+top-1 agreement sid_val_s7 vs sid_val_s7_crop: 0.548; both right 0.326, exactly one right 0.119

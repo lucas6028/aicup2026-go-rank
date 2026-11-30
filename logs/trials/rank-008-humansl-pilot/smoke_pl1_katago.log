@@ -1,0 +1,168 @@
+KataGo v1.18.1
+Creating context for OpenCL Platform: NVIDIA CUDA (NVIDIA Corporation) (OpenCL 3.0 CUDA 13.3.80)
+Using OpenCL Device 0: NVIDIA GeForce GTX 1660 Ti (NVIDIA Corporation) OpenCL 3.0 CUDA (Extensions: cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_fp64 cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_icd cl_khr_gl_sharing cl_nv_compiler_options cl_nv_device_attribute_query cl_nv_pragma_unroll cl_nv_d3d10_sharing cl_khr_d3d10_sharing cl_nv_d3d11_sharing cl_nv_copy_opts cl_nv_create_buffer cl_khr_int64_base_atomics cl_khr_int64_extended_atomics cl_khr_device_uuid cl_khr_pci_bus_info cl_khr_external_semaphore cl_khr_external_memory cl_khr_external_semaphore_win32 cl_khr_external_memory_win32 cl_khr_semaphore)
+No existing tuning parameters found or parseable or valid at: C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\ext\katago\bin/KataGoData/opencltuning/tune13_gpuNVIDIAGeForceGTX1660Ti_x19_y19_c384_mv15.txt
+Performing autotuning
+*** On some systems, this may take several minutes, please be patient ***
+Creating context for OpenCL Platform: NVIDIA CUDA (NVIDIA Corporation) (OpenCL 3.0 CUDA 13.3.80)
+Using OpenCL Device 0: NVIDIA GeForce GTX 1660 Ti (NVIDIA Corporation) OpenCL 3.0 CUDA (Extensions: cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_fp64 cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_icd cl_khr_gl_sharing cl_nv_compiler_options cl_nv_device_attribute_query cl_nv_pragma_unroll cl_nv_d3d10_sharing cl_khr_d3d10_sharing cl_nv_d3d11_sharing cl_nv_copy_opts cl_nv_create_buffer cl_khr_int64_base_atomics cl_khr_int64_extended_atomics cl_khr_device_uuid cl_khr_pci_bus_info cl_khr_external_semaphore cl_khr_external_memory cl_khr_external_semaphore_win32 cl_khr_external_memory_win32 cl_khr_semaphore)
+Beginning GPU tuning for NVIDIA GeForce GTX 1660 Ti modelVersion 15 channels 384
+Creating context for OpenCL Platform: NVIDIA CUDA (NVIDIA Corporation) (OpenCL 3.0 CUDA 13.3.80)
+Using OpenCL Device 0: NVIDIA GeForce GTX 1660 Ti (NVIDIA Corporation) OpenCL 3.0 CUDA (Extensions: cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_fp64 cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_icd cl_khr_gl_sharing cl_nv_compiler_options cl_nv_device_attribute_query cl_nv_pragma_unroll cl_nv_d3d10_sharing cl_khr_d3d10_sharing cl_nv_d3d11_sharing cl_nv_copy_opts cl_nv_create_buffer cl_khr_int64_base_atomics cl_khr_int64_extended_atomics cl_khr_device_uuid cl_khr_pci_bus_info cl_khr_external_semaphore cl_khr_external_memory cl_khr_external_semaphore_win32 cl_khr_external_memory_win32 cl_khr_semaphore)
+Setting winograd3x3TileSize = 4
+------------------------------------------------------
+Tuning xGemmDirect for 1x1 convolutions and matrix mult
+Testing 55 different configs
+Tuning 0/55 (reference) Calls/sec 141.522 ErrorProp 5.54638e-08 WGD=8 MDIMCD=1 NDIMCD=1 MDIMAD=1 NDIMBD=1 KWID=1 VWMD=1 VWND=1 PADA=1 PADB=1
+Tuning 1/55 Calls/sec 909.334 ErrorProp 5.54638e-08 WGD=8 MDIMCD=8 NDIMCD=8 MDIMAD=8 NDIMBD=8 KWID=1 VWMD=1 VWND=1 PADA=1 PADB=1
+Tuning 2/55 Calls/sec 2120.09 ErrorProp 5.54638e-08 WGD=16 MDIMCD=8 NDIMCD=8 MDIMAD=8 NDIMBD=8 KWID=1 VWMD=1 VWND=1 PADA=1 PADB=1
+Tuning 3/55 Calls/sec 4714.22 ErrorProp 5.54638e-08 WGD=32 MDIMCD=16 NDIMCD=8 MDIMAD=16 NDIMBD=16 KWID=2 VWMD=2 VWND=2 PADA=1 PADB=1
+Tuning 7/55 Calls/sec 4930.01 ErrorProp 5.54638e-08 WGD=32 MDIMCD=8 NDIMCD=8 MDIMAD=8 NDIMBD=16 KWID=8 VWMD=4 VWND=2 PADA=1 PADB=1
+Tuning 18/55 Calls/sec 5373.85 ErrorProp 5.54638e-08 WGD=32 MDIMCD=8 NDIMCD=8 MDIMAD=16 NDIMBD=8 KWID=2 VWMD=2 VWND=4 PADA=1 PADB=1
+Tuning 38/55 Calls/sec 5398.41 ErrorProp 5.54638e-08 WGD=32 MDIMCD=8 NDIMCD=8 MDIMAD=16 NDIMBD=8 KWID=8 VWMD=2 VWND=4 PADA=1 PADB=1
+Tuning 52/55 Calls/sec 5905.84 ErrorProp 5.54638e-08 WGD=32 MDIMCD=8 NDIMCD=8 MDIMAD=16 NDIMBD=16 KWID=2 VWMD=2 VWND=2 PADA=1 PADB=1
+Tuning 53/55 Calls/sec 5918.32 ErrorProp 5.54638e-08 WGD=32 MDIMCD=8 NDIMCD=8 MDIMAD=16 NDIMBD=16 KWID=8 VWMD=2 VWND=2 PADA=1 PADB=1
+------------------------------------------------------
+Tuning xGemm for convolutions
+Testing 69 different configs
+Tuning 0/69 (reference) Calls/sec 123.46 ErrorProp 4.98216e-08 MWG=8 NWG=8 KWG=8 MDIMC=1 NDIMC=1 MDIMA=1 NDIMB=1 KWI=1 VWM=1 VWN=1 STRM=0 STRN=0 SA=0 SB=0
+Tuning 1/69 Calls/sec 542.897 ErrorProp 4.98216e-08 MWG=8 NWG=8 KWG=8 MDIMC=8 NDIMC=8 MDIMA=8 NDIMB=8 KWI=1 VWM=1 VWN=1 STRM=0 STRN=0 SA=0 SB=0
+Tuning 2/69 Calls/sec 1037.74 ErrorProp 4.98216e-08 MWG=16 NWG=16 KWG=16 MDIMC=8 NDIMC=8 MDIMA=8 NDIMB=8 KWI=1 VWM=1 VWN=1 STRM=0 STRN=0 SA=0 SB=0
+Tuning 3/69 Calls/sec 2056.52 ErrorProp 4.98216e-08 MWG=64 NWG=64 KWG=16 MDIMC=8 NDIMC=16 MDIMA=8 NDIMB=16 KWI=2 VWM=4 VWN=4 STRM=0 STRN=0 SA=1 SB=1
+Tuning 6/69 Calls/sec 2959.48 ErrorProp 4.98216e-08 MWG=64 NWG=64 KWG=32 MDIMC=8 NDIMC=8 MDIMA=8 NDIMB=8 KWI=2 VWM=4 VWN=4 STRM=0 STRN=0 SA=0 SB=0
+Tuning 20/69 ...
+Tuning 22/69 Calls/sec 4383.02 ErrorProp 4.98216e-08 MWG=64 NWG=64 KWG=32 MDIMC=16 NDIMC=8 MDIMA=16 NDIMB=8 KWI=2 VWM=4 VWN=4 STRM=0 STRN=0 SA=1 SB=1
+Tuning 26/69 Calls/sec 4453.51 ErrorProp 4.98216e-08 MWG=64 NWG=64 KWG=16 MDIMC=16 NDIMC=8 MDIMA=16 NDIMB=8 KWI=2 VWM=4 VWN=4 STRM=0 STRN=0 SA=1 SB=1
+Tuning 40/69 ...
+Tuning 60/69 ...
+------------------------------------------------------
+Tuning hGemmWmma for convolutions
+Testing 144 different configs
+Tuning 0/144 (reference) Calls/sec 1156.15 ErrorProp 0.000813334 MWG=16 NWG=16 KWG=16 MWAVE=16 NWAVE=16 MWARP=16 NWARP=16 VWM=2 VWN=2 SA=0 SB=0
+Tuning 20/144 ...
+Tuning 40/144 ...
+Tuning 60/144 ...
+Tuning 80/144 ...
+Tuning 100/144 ...
+Tuning 120/144 ...
+Tuning 131/144 Calls/sec 1156.6 ErrorProp 0.000813334 MWG=16 NWG=16 KWG=64 MWAVE=16 NWAVE=16 MWARP=16 NWARP=16 VWM=2 VWN=2 SA=0 SB=0
+FP16 tensor cores not significantly faster, not enabling
+------------------------------------------------------
+Tuning hGemmWmmaNCHW for 1x1 convolutions
+Testing 72 different configs
+Tuning 0/72 (reference) Calls/sec 4407.09 ErrorProp 0.000866934 MWG=16 NWG=16 KWG=16 MWAVE=16 NWAVE=16 MWARP=16 NWARP=16 VWM=1 VWN=2 SB=0 PAD_ELTS_PER_THREAD=1 PAD_ROWS_PER_THREAD=1
+Tuning 20/72 ...
+Tuning 40/72 ...
+Tuning 60/72 ...
+FP16 tensor cores not enabled for 1x1 convs
+------------------------------------------------------
+Tuning xGemm for convolutions - trying with FP16 storage
+1 warning generated.
+Testing 69 different configs
+Tuning 0/69 (reference) Calls/sec 119.345 ErrorProp 0.000173596 MWG=8 NWG=8 KWG=8 MDIMC=1 NDIMC=1 MDIMA=1 NDIMB=1 KWI=1 VWM=1 VWN=1 STRM=0 STRN=0 SA=0 SB=0
+Tuning 1/69 Calls/sec 5369.49 ErrorProp 0.000173596 MWG=64 NWG=64 KWG=16 MDIMC=16 NDIMC=8 MDIMA=16 NDIMB=8 KWI=2 VWM=4 VWN=4 STRM=0 STRN=0 SA=1 SB=1
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+Tuning 9/69 Calls/sec 5440.7 ErrorProp 0.000173596 MWG=64 NWG=64 KWG=32 MDIMC=16 NDIMC=8 MDIMA=16 NDIMB=8 KWI=2 VWM=4 VWN=4 STRM=0 STRN=0 SA=1 SB=1
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+Tuning 20/69 ...
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+Tuning 40/69 ...
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+Tuning 60/69 ...
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+Enabling FP16 storage due to better performance
+------------------------------------------------------
+Using FP16 storage!
+Using FP32 compute!
+------------------------------------------------------
+Tuning winograd transform for convolutions
+Testing 45 different configs
+Tuning 0/45 (reference) Calls/sec 3751.18 ErrorProp 0  transLocalSize0=1 transLocalSize1=1
+Tuning 1/45 Calls/sec 37993.9 ErrorProp 0  transLocalSize0=64 transLocalSize1=4
+Tuning 10/45 Calls/sec 37999.1 ErrorProp 0  transLocalSize0=32 transLocalSize1=1
+Tuning 13/45 Calls/sec 38065.9 ErrorProp 0  transLocalSize0=128 transLocalSize1=4
+Tuning 40/45 ...
+------------------------------------------------------
+Tuning winograd untransform for convolutions
+Testing 109 different configs
+Tuning 0/109 (reference) Calls/sec 6432.54 ErrorProp 0  untransLocalSize0=1 untransLocalSize1=1 untransLocalSize2=1
+Tuning 1/109 Calls/sec 24876.2 ErrorProp 0  untransLocalSize0=2 untransLocalSize1=32 untransLocalSize2=4
+Tuning 3/109 Calls/sec 31985.7 ErrorProp 0  untransLocalSize0=16 untransLocalSize1=2 untransLocalSize2=4
+Tuning 16/109 Calls/sec 32271.9 ErrorProp 0  untransLocalSize0=8 untransLocalSize1=4 untransLocalSize2=2
+Tuning 40/109 ...
+Tuning 60/109 ...
+Tuning 80/109 ...
+Tuning 86/109 Calls/sec 32314.6 ErrorProp 0  untransLocalSize0=8 untransLocalSize1=4 untransLocalSize2=1
+Tuning 100/109 ...
+------------------------------------------------------
+Tuning global pooling strides
+Testing 104 different configs
+Tuning 0/104 (reference) Calls/sec 51487.4 ErrorProp 0.000123586 XYSTRIDE=1 CHANNELSTRIDE=1 BATCHSTRIDE=1
+Tuning 1/104 Calls/sec 94601.4 ErrorProp 0.000123586 XYSTRIDE=4 CHANNELSTRIDE=32 BATCHSTRIDE=2
+Tuning 2/104 Calls/sec 110663 ErrorProp 0.000123586 XYSTRIDE=4 CHANNELSTRIDE=16 BATCHSTRIDE=1
+Tuning 7/104 Calls/sec 113774 ErrorProp 0.000123586 XYSTRIDE=16 CHANNELSTRIDE=16 BATCHSTRIDE=2
+Tuning 8/104 Calls/sec 121359 ErrorProp 0.000123586 XYSTRIDE=32 CHANNELSTRIDE=4 BATCHSTRIDE=4
+Tuning 14/104 Calls/sec 128807 ErrorProp 0.000123586 XYSTRIDE=16 CHANNELSTRIDE=4 BATCHSTRIDE=1
+Tuning 34/104 Calls/sec 136133 ErrorProp 0.000123586 XYSTRIDE=32 CHANNELSTRIDE=2 BATCHSTRIDE=1
+Tuning 60/104 ...
+Tuning 80/104 ...
+Tuning 100/104 ...
+------------------------------------------------------
+Tuning pointWise (addPointWise + swiGLU)
+Testing 20 different configs
+Tuning 0/20 (reference) Calls/sec 25269.5 ErrorProp 0.000268319 ELTS_PER_THREAD=1 LOCAL_SIZE=32
+Tuning 1/20 Calls/sec 48113.9 ErrorProp 0.000268319 ELTS_PER_THREAD=8 LOCAL_SIZE=64
+Tuning 3/20 Calls/sec 50543.6 ErrorProp 0.000268319 ELTS_PER_THREAD=2 LOCAL_SIZE=64
+Tuning 8/20 Calls/sec 51313.6 ErrorProp 0.000268319 ELTS_PER_THREAD=2 LOCAL_SIZE=128
+Tuning 12/20 Calls/sec 51943.9 ErrorProp 0.000268319 ELTS_PER_THREAD=4 LOCAL_SIZE=128
+Tuning 13/20 Calls/sec 52374.3 ErrorProp 0.000268319 ELTS_PER_THREAD=2 LOCAL_SIZE=256
+------------------------------------------------------
+Tuning addChannelBiasesNCHW
+Testing 12 different configs
+Tuning 0/12 (reference) Calls/sec 25891.8 ErrorProp 0.000224613 XY_ELTS_PER_THREAD=1 NC_ELTS_PER_THREAD=1
+Tuning 1/12 Calls/sec 37792.3 ErrorProp 0.000224613 XY_ELTS_PER_THREAD=4 NC_ELTS_PER_THREAD=4
+Tuning 2/12 Calls/sec 38654.5 ErrorProp 0.000224613 XY_ELTS_PER_THREAD=4 NC_ELTS_PER_THREAD=1
+------------------------------------------------------
+Tuning spatialRMSNorm
+Testing 25 different configs
+Tuning 0/25 (reference) Calls/sec 26238.5 ErrorProp 0.000228408 TILE_SIZE=32 APPLY_ELTS_PER_THREAD=1
+Tuning 2/25 Calls/sec 37348.1 ErrorProp 0.000228408 TILE_SIZE=512 APPLY_ELTS_PER_THREAD=4
+Tuning 3/25 Calls/sec 37886.4 ErrorProp 0.000228408 TILE_SIZE=32 APPLY_ELTS_PER_THREAD=4
+Tuning 5/25 Calls/sec 39766.7 ErrorProp 0.000228408 TILE_SIZE=256 APPLY_ELTS_PER_THREAD=8
+Tuning 6/25 Calls/sec 39888 ErrorProp 0.000228408 TILE_SIZE=128 APPLY_ELTS_PER_THREAD=8
+Tuning 13/25 Calls/sec 40101.2 ErrorProp 0.000228412 TILE_SIZE=64 APPLY_ELTS_PER_THREAD=8
+Tuning 14/25 Calls/sec 40360.2 ErrorProp 0.000228408 TILE_SIZE=32 APPLY_ELTS_PER_THREAD=8
+Done tuning
+------------------------------------------------------
+Done tuning, saved results to C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\ext\katago\bin/KataGoData/opencltuning/tune13_gpuNVIDIAGeForceGTX1660Ti_x19_y19_c384_mv15.txt
+Started, ready to begin handling requests

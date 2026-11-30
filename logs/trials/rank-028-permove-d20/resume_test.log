@@ -1,0 +1,71 @@
+train.py (from Task2_Project) common args: --blocks 2 --ch 32 --pch 16 --batch 32 --max-train-games 3000 --use-hd 1 --eval-every-min 0.3 --mon-positions 256 --ckpt-every-min 0.5 --device cuda; out dirs under C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-resume-test
+=== part 1: amp 0 channels_last 0; A --budget-min 1 --schedule-min 2; B --resume A/state.pt --budget-min 2 --schedule-min 2
+A exit 0
+B exit 0
+--- A train.log (step lines at the end, stop)
+12:28:20 step 600 seen 0.02M lr 7.85e-04 gen 3.0288 rank 2.2886 | 484 pos/s (train time 0.7 min of 1.0)
+12:28:33 step 800 seen 0.03M lr 6.25e-04 gen 2.8600 rank 2.2772 | 482 pos/s (train time 0.9 min of 1.0)
+12:28:41 session-stop eval (schedule not complete): {"ce_true": 2.849, "ce_other": 2.8406, "top1": 0.3281, "rce": 2.3053, "racc": 0.1094, "gacc": 0.0703, "adv": -0.0085, "step": 910, "seen": 29120, "train_min": 1.0002}
+12:28:41 session stop: {"complete": false, "step": 910, "seen": 29120, "train_min": 1.0002013921737671, "budget_min": 1.0, "schedule_min": 2.0, "lr_last": 0.0005296472426875614, "lr_next": 0.0005288770547946928, "lr_peak": 0.001, "sessions": 1, "world": 1, "amp": 0, "channels_last": 0, "best_rce": 2.302461862564087, "best_step": 223, "time": "2026-11-16 12:28:41"}
+--- B train.log (resume, first step lines, end)
+12:29:32 resumed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-resume-test\1A\state.pt: step 910, seen 29120, train-min 1.0002, sessions done 1; lr now 5.288771e-04 (last lr of the previous session 5.296472e-04); schedule 2.00 min (previous 2.00), budget 2.00 min, world 1 (previous 1)
+12:29:35 eval step 910: {"ce_true": 2.849, "ce_other": 2.8406, "top1": 0.3281, "rce": 2.3053, "racc": 0.1094, "gacc": 0.0703, "adv": -0.0085}
+12:29:36 step 915 seen 0.03M lr 5.29e-04 gen 3.0124 rank 2.2818 | 42 pos/s (train time 1.0 min of 2.0)
+12:29:41 step 1000 seen 0.03M lr 4.54e-04 gen 2.7274 rank 2.2751 | 479 pos/s (train time 1.1 min of 2.0)
+12:30:36 final eval: {"ce_true": 2.6514, "ce_other": 2.6397, "top1": 0.3164, "rce": 2.2831, "racc": 0.1367, "gacc": 0.082, "adv": -0.0117, "step": 1826, "seen": 58432, "train_min": 2.0004}
+12:30:36 checkpoint choice: model.pt (final rce 2.2831, best 2.2805 at step 1130)
+12:30:36 session stop: {"complete": true, "step": 1826, "seen": 58432, "train_min": 2.000359789530436, "budget_min": 2.0, "schedule_min": 2.0, "lr_last": 1.0000549078918147e-05, "lr_next": 1e-05, "lr_peak": 0.001, "sessions": 2, "world": 1, "amp": 0, "channels_last": 0, "best_rce": 2.2805192470550537, "best_step": 1130, "time": "2026-11-16 12:30:36"}
+A session.json: complete False step 910 seen 29120 train_min 1.0002 lr_last 5.296472e-04 lr_next 5.288771e-04
+A state.pt keys ['args', 'best_rce', 'best_step', 'cfg', 'hist', 'lr_last', 'model', 'opt', 'scaler', 'schedule_min', 'seen', 'sessions', 'step', 'train_sec', 'world']; scaler state empty
+B session.json: complete True step 1826 seen 58432 train_min 2.0004 lr_last 1.000055e-05 (= 0.0100 of peak)
+A history (step, seen, train_min): [(223, 7136, 0.24), (490, 15680, 0.539), (762, 24384, 0.839), (910, 29120, 1.0)]
+B history (step, seen, train_min): [(223, 7136, 0.24), (490, 15680, 0.539), (762, 24384, 0.839), (910, 29120, 1.0), (1130, 36160, 1.237), (1406, 44992, 1.535), (1680, 53760, 1.836), (1826, 58432, 2.0)]
+B history starts with A history: True; monotonic steps/seen/train_min: True
+choice.json: A False, B {  "final_rce": 2.2831404209136963,  "best_rce": 2.2805192470550537,  "best_step": 1130,  "use": "model.pt" }
+=== part 2: amp 1 channels_last 0; A --budget-min 0.4 --schedule-min 0.8; B --resume A/state.pt --budget-min 0.8 --schedule-min 0.8
+A exit 0
+B exit 0
+--- A train.log (step lines at the end, stop)
+12:31:48 step 5 seen 0.00M lr 2.00e-05 gen 5.5643 rank 2.2923 | 37 pos/s (train time 0.0 min of 0.4)
+12:32:03 step 200 seen 0.01M lr 8.07e-04 gen 4.2949 rank 2.3084 | 412 pos/s (train time 0.3 min of 0.4)
+12:32:12 session-stop eval (schedule not complete): {"ce_true": 3.395, "ce_other": 3.3921, "top1": 0.2344, "rce": 2.3121, "racc": 0.1211, "gacc": 0.0859, "adv": -0.003, "step": 315, "seen": 10080, "train_min": 0.4001}
+12:32:12 session stop: {"complete": false, "step": 315, "seen": 10080, "train_min": 0.40009748538335166, "budget_min": 0.4, "schedule_min": 0.8, "lr_last": 0.0005314909485607124, "lr_next": 0.0005288431698279215, "lr_peak": 0.001, "sessions": 1, "world": 1, "amp": 1, "channels_last": 0, "best_rce": 2.304610013961792, "best_step": 182, "time": "2026-11-16 12:32:12"}
+--- B train.log (resume, first step lines, end)
+12:33:06 resumed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-resume-test\2A\state.pt: step 315, seen 10080, train-min 0.4001, sessions done 1; lr now 5.288432e-04 (last lr of the previous session 5.314909e-04); schedule 0.80 min (previous 0.80), budget 0.80 min, world 1 (previous 1)
+12:33:09 eval step 315: {"ce_true": 3.395, "ce_other": 3.3921, "top1": 0.2344, "rce": 2.3121, "racc": 0.1211, "gacc": 0.0859, "adv": -0.003}
+12:33:10 step 320 seen 0.01M lr 5.29e-04 gen 3.5435 rank 2.2760 | 36 pos/s (train time 0.4 min of 0.8)
+12:33:17 step 400 seen 0.01M lr 3.25e-04 gen 3.2039 rank 2.2850 | 406 pos/s (train time 0.5 min of 0.8)
+12:33:35 final eval: {"ce_true": 2.9976, "ce_other": 2.9924, "top1": 0.2773, "rce": 2.2918, "racc": 0.1328, "gacc": 0.082, "adv": -0.0051, "step": 627, "seen": 20064, "train_min": 0.8003}
+12:33:35 checkpoint choice: model.pt (final rce 2.2918, best 2.2833 at step 492)
+12:33:35 session stop: {"complete": true, "step": 627, "seen": 20064, "train_min": 0.8003209352493286, "budget_min": 0.8, "schedule_min": 0.8, "lr_last": 1.0004442473803222e-05, "lr_next": 1e-05, "lr_peak": 0.001, "sessions": 2, "world": 1, "amp": 1, "channels_last": 0, "best_rce": 2.2833375930786133, "best_step": 492, "time": "2026-11-16 12:33:35"}
+A session.json: complete False step 315 seen 10080 train_min 0.4001 lr_last 5.314909e-04 lr_next 5.288432e-04
+A state.pt keys ['args', 'best_rce', 'best_step', 'cfg', 'hist', 'lr_last', 'model', 'opt', 'scaler', 'schedule_min', 'seen', 'sessions', 'step', 'train_sec', 'world']; scaler state {'scale': 16384.0, '_growth_tracker': 211}
+B session.json: complete True step 627 seen 20064 train_min 0.8003 lr_last 1.000444e-05 (= 0.0100 of peak)
+A history (step, seen, train_min): [(182, 5824, 0.228), (315, 10080, 0.4)]
+B history (step, seen, train_min): [(182, 5824, 0.228), (315, 10080, 0.4), (492, 15744, 0.625), (627, 20064, 0.8)]
+B history starts with A history: True; monotonic steps/seen/train_min: True
+choice.json: A False, B {  "final_rce": 2.291811466217041,  "best_rce": 2.2833375930786133,  "best_step": 492,  "use": "model.pt" }
+=== part 3: amp 1 channels_last 1; A --budget-min 0.4 --schedule-min 0.8; B --resume A/state.pt --budget-min 0.8 --schedule-min 0.8
+A exit 0
+B exit 0
+--- A train.log (step lines at the end, stop)
+12:34:45 step 5 seen 0.00M lr 2.00e-05 gen 5.5643 rank 2.2923 | 38 pos/s (train time 0.0 min of 0.4)
+12:35:01 step 200 seen 0.01M lr 7.99e-04 gen 4.2921 rank 2.3085 | 402 pos/s (train time 0.3 min of 0.4)
+12:35:10 session-stop eval (schedule not complete): {"ce_true": 3.3933, "ce_other": 3.3916, "top1": 0.25, "rce": 2.3025, "racc": 0.1016, "gacc": 0.1016, "adv": -0.0018, "step": 308, "seen": 9856, "train_min": 0.4011}
+12:35:10 session stop: {"complete": false, "step": 308, "seen": 9856, "train_min": 0.4010833779970805, "budget_min": 0.4, "schedule_min": 0.8, "lr_last": 0.0005300476618378535, "lr_next": 0.000526869569525817, "lr_peak": 0.001, "sessions": 1, "world": 1, "amp": 1, "channels_last": 1, "best_rce": 2.3025007247924805, "best_step": 308, "time": "2026-11-16 12:35:10"}
+--- B train.log (resume, first step lines, end)
+12:36:01 resumed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-resume-test\3A\state.pt: step 308, seen 9856, train-min 0.4011, sessions done 1; lr now 5.268696e-04 (last lr of the previous session 5.300477e-04); schedule 0.80 min (previous 0.80), budget 0.80 min, world 1 (previous 1)
+12:36:04 eval step 308: {"ce_true": 3.3933, "ce_other": 3.3916, "top1": 0.25, "rce": 2.3025, "racc": 0.1016, "gacc": 0.1016, "adv": -0.0018}
+12:36:06 step 313 seen 0.01M lr 5.27e-04 gen 3.6161 rank 2.2848 | 37 pos/s (train time 0.4 min of 0.8)
+12:36:13 step 400 seen 0.01M lr 3.01e-04 gen 3.1774 rank 2.2860 | 396 pos/s (train time 0.5 min of 0.8)
+12:36:30 final eval: {"ce_true": 3.0113, "ce_other": 3.0054, "top1": 0.2891, "rce": 2.2932, "racc": 0.1602, "gacc": 0.0938, "adv": -0.006, "step": 604, "seen": 19328, "train_min": 0.8007}
+12:36:30 checkpoint choice: model.pt (final rce 2.2932, best 2.2889 at step 481)
+12:36:30 session stop: {"complete": true, "step": 604, "seen": 19328, "train_min": 0.8006783962249756, "budget_min": 0.8, "schedule_min": 0.8, "lr_last": 1.0005643896864211e-05, "lr_next": 1e-05, "lr_peak": 0.001, "sessions": 2, "world": 1, "amp": 1, "channels_last": 1, "best_rce": 2.2889082431793213, "best_step": 481, "time": "2026-11-16 12:36:30"}
+A session.json: complete False step 308 seen 9856 train_min 0.4011 lr_last 5.300477e-04 lr_next 5.268696e-04
+A state.pt keys ['args', 'best_rce', 'best_step', 'cfg', 'hist', 'lr_last', 'model', 'opt', 'scaler', 'schedule_min', 'seen', 'sessions', 'step', 'train_sec', 'world']; scaler state {'scale': 16384.0, '_growth_tracker': 204}
+B session.json: complete True step 604 seen 19328 train_min 0.8007 lr_last 1.000564e-05 (= 0.0100 of peak)
+A history (step, seen, train_min): [(180, 5760, 0.23), (308, 9856, 0.401)]
+B history (step, seen, train_min): [(180, 5760, 0.23), (308, 9856, 0.401), (481, 15392, 0.63), (604, 19328, 0.801)]
+B history starts with A history: True; monotonic steps/seen/train_min: True
+choice.json: A False, B {  "final_rce": 2.2931599617004395,  "best_rce": 2.2889082431793213,  "best_step": 481,  "use": "model.pt" }
+resume test exit 0

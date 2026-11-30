@@ -1,0 +1,10 @@
+[     1s] config(s) ['val'] stage idc | pool B [726607] | tag '_r_d20' fit 'r_d20' runs [['sid_val_d20']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val: the encoder trained on gallery players only (670044 games)
+GUARD ok: val idc_lab_dev: every candidate is a gallery player
+[     2s] wrote data\oppid\val\idc_lab_dev_r_d20.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+[     2s] val idc dev: 14085 sides | mean P(nobody) 0.338 | share top p > 0.5: 0.248, > 0.9: 0.090 (label-free)
+GUARD ok: val idc_lab_calib: every candidate is a gallery player
+[     2s] wrote data\oppid\val\idc_lab_calib_r_d20.npz {'rows': (11490,), 'idx': (11490, 50), 'val': (11490, 50)}
+[     2s] val idc calib: 11490 sides | mean P(nobody) 0.333 | share top p > 0.5: 0.260, > 0.9: 0.102 (label-free)
+[     2s] done

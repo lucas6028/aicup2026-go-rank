@@ -1,0 +1,28 @@
+train/calib: 5745 games, 467029 evals
+chunk 1/4: 150064 evals in 282 s = 532 evals/s; total 282 s
+GATE calib {"n_games": 1843, "own_loss": 2.4311769008636475, "opp_loss": 2.4312570095062256, "own_top1": 0.3353288769721985, "opp_top1": 0.3374466001987457, "own_n": 39.716766357421875, "mean_black_view_change_black_moves": -2.8939826488494873, "mean_black_view_change_white_moves": 2.8328897953033447}
+chunk 2/4: 150010 evals in 273 s = 550 evals/s; total 557 s
+chunk 3/4: 150059 evals in 277 s = 542 evals/s; total 834 s
+chunk 4/4: 16896 evals in 39 s = 437 evals/s; total 873 s
+GATE calib-final {"n_games": 5745, "own_loss": 2.4354422092437744, "opp_loss": 2.4269869327545166, "own_top1": 0.3371922969818115, "opp_top1": 0.3409063518047333, "own_n": 39.65309143066406, "mean_black_view_change_black_moves": -3.0786423683166504, "mean_black_view_change_white_moves": 3.037984609603882}
+wrote /kaggle/working/out/engine_calib_s0of2.npz warnings 0
+train/dev: 7046 games, 573993 evals
+chunk 1/4: 150069 evals in 275 s = 546 evals/s; total 275 s
+chunk 2/4: 150025 evals in 278 s = 540 evals/s; total 553 s
+chunk 3/4: 150079 evals in 280 s = 536 evals/s; total 832 s
+chunk 4/4: 123820 evals in 232 s = 534 evals/s; total 1064 s
+GATE dev-final {"n_games": 7046, "own_loss": 2.454166889190674, "opp_loss": 2.4597840309143066, "own_top1": 0.3360960781574249, "opp_top1": 0.33639293909072876, "own_n": 39.7381477355957, "mean_black_view_change_black_moves": -3.104644298553467, "mean_black_view_change_white_moves": 3.0054779052734375}
+wrote /kaggle/working/out/engine_dev_s0of2.npz warnings 0
+train/holdout: 6736 games, 547420 evals
+chunk 1/4: 150019 evals in 274 s = 547 evals/s; total 274 s
+chunk 2/4: 150079 evals in 280 s = 536 evals/s; total 554 s
+chunk 3/4: 150055 evals in 276 s = 544 evals/s; total 830 s
+chunk 4/4: 97267 evals in 183 s = 531 evals/s; total 1013 s
+GATE holdout-final {"n_games": 6736, "own_loss": 2.467120409011841, "opp_loss": 2.460554838180542, "own_top1": 0.33763745427131653, "opp_top1": 0.34009966254234314, "own_n": 39.64177703857422, "mean_black_view_change_black_moves": -3.1283953189849854, "mean_black_view_change_white_moves": 3.0677406787872314}
+wrote /kaggle/working/out/engine_holdout_s0of2.npz warnings 0
+test/test: 5000 games, 406303 evals
+chunk 1/3: 150075 evals in 274 s = 547 evals/s; total 274 s
+chunk 2/3: 150048 evals in 276 s = 544 evals/s; total 550 s
+chunk 3/3: 106180 evals in 197 s = 539 evals/s; total 747 s
+GATE test-final {"n_games": 5000, "own_loss": 2.484224319458008, "opp_loss": 2.5204803943634033, "own_top1": 0.34121912717819214, "opp_top1": 0.3326529562473297, "own_n": 39.638999938964844, "mean_black_view_change_black_moves": -2.123551845550537, "mean_black_view_change_white_moves": 2.068695545196533}
+wrote /kaggle/working/out/engine_test_s0of2.npz warnings 0

@@ -1,0 +1,44 @@
+2026-11-09 20:44:37+0000: Running with following config:
+cudaUseFP16 = true
+cudaUseNHWC = true
+ignorePreRootHistory = false
+logDir = /kaggle/working/kglogs0
+logToStderr = false
+maxVisits = 8
+nnCacheSizePowerOfTwo = 18
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 14
+nnRandomize = false
+numAnalysisThreads = 128
+numNNServerThreadsPerModel = 2
+numSearchThreads = 1
+reportAnalysisWinratesAs = BLACK
+rootNumSymmetriesToSample = 1
+
+2026-11-09 20:44:37+0000: Analysis Engine starting...
+2026-11-09 20:44:37+0000: KataGo v1.18.1
+2026-11-09 20:44:37+0000: nnRandSeed0 = 5289579820827584745
+2026-11-09 20:44:37+0000: After dedups: nnModelFile0 = /kaggle/working/model.bin.gz useFP16 true
+2026-11-09 20:44:37+0000: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-11-09 20:44:39+0000: Cuda backend thread 0: Found GPU Tesla T4 memory 15636037632 compute capability major 7 minor 5
+2026-11-09 20:44:39+0000: Cuda backend thread 0: Model version 14 useFP16 = true useNHWC = true
+2026-11-09 20:44:39+0000: Cuda backend thread 0: Model name: kata1-b18c384nbt-s9996604416-d4316597426 (nbt convnet, 26326985 params)
+2026-11-09 20:44:39+0000: Cuda backend thread 1: Found GPU Tesla T4 memory 15636037632 compute capability major 7 minor 5
+2026-11-09 20:44:39+0000: Cuda backend thread 1: Model version 14 useFP16 = true useNHWC = true
+2026-11-09 20:44:39+0000: Cuda backend thread 1: Model name: kata1-b18c384nbt-s9996604416-d4316597426 (nbt convnet, 26326985 params)
+2026-11-09 20:44:40+0000: CUDA backend: running 1x1 NHWC convolutions as a GEMM
+2026-11-09 20:44:40+0000: CUDA backend: running 1x1 NHWC convolutions as a GEMM
+2026-11-09 20:44:42+0000: Note: nnMaxBatchSize * number of GPUs (64) is smaller than numSearchThreads * numAnalysisThreads (128)
+2026-11-09 20:44:42+0000: The number of simultaneous threads that might query the GPU could be larger than the batch size that the GPU will handle at once.
+2026-11-09 20:44:42+0000: It may improve performance to increase nnMaxBatchSize, unless you are constrained on GPU memory.
+2026-11-09 20:44:42+0000: Loaded config /kaggle/working/cfg0.cfg
+2026-11-09 20:44:42+0000: Loaded model /kaggle/working/model.bin.gz
+2026-11-09 20:44:43+0000: Analyzing up to 128 positions at a time in parallel
+2026-11-09 20:44:43+0000: Started, ready to begin handling requests
+2026-11-09 20:52:08+0000: /kaggle/working/model.bin.gz
+2026-11-09 20:52:08+0000: NN rows: 288144
+2026-11-09 20:52:08+0000: NN batches: 5739
+2026-11-09 20:52:08+0000: NN avg batch size: 50.2081
+2026-11-09 20:52:08+0000: GPU -1 finishing, processed 144134 rows 2869 batches
+2026-11-09 20:52:08+0000: GPU -1 finishing, processed 144010 rows 2870 batches
+2026-11-09 20:52:08+0000: All cleaned up, quitting

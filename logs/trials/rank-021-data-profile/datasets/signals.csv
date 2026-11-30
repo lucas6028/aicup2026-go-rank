@@ -1,0 +1,10 @@
+feature,label,spearman_game,spearman_player,var_level_pct,var_player_pct,var_game_pct,level_share_1_game_pct,level_share_5_games_pct,level_share_10_games_pct,level_share_20_games_pct,level_share_limit_pct
+opp_dist,Opponent distance to the previous move,0.203,0.603,4.5,4.9,90.6,4.5,16.4,24.4,32.3,47.9
+own_dist,Own distance to the previous move,0.202,0.455,4.22,13.2,82.6,4.2,12.4,16.5,19.6,24.3
+own_far,Own moves 5+ points away,0.188,0.424,3.68,13.6,82.8,3.7,10.9,14.4,17.2,21.3
+opp_line1,Opponent moves on the first line,-0.137,-0.427,1.83,5.0,93.1,1.8,7.2,11.3,15.9,26.6
+own_line1,Own moves on the first line,-0.139,-0.407,1.7,5.5,92.8,1.7,6.6,10.3,14.3,23.6
+n_moves,Game length,-0.081,-0.236,0.74,8.0,91.3,0.7,2.7,4.1,5.6,8.5
+early33,Player took a 3-3 point in the first 40 moves,0.04,0.176,0.27,6.3,93.4,0.3,1.1,1.7,2.4,4.1
+own_line2,Own moves on the second line,0.033,0.118,0.11,5.7,94.2,0.1,0.4,0.7,1.1,1.9
+last_mover,Player made the last move,0.008,0.072,0.06,2.8,97.1,0.1,0.3,0.5,0.8,2.2

@@ -1,0 +1,10 @@
+lock taken Mon Nov  9 11:21:14     2026
+rate check OK: 698 pos/s Mon Nov  9 11:32:18     2026
+training exit 0 Mon Nov  9 16:49:54     2026
+checkpoint for inference: model.pt
+infer dev exit 0 Mon Nov  9 17:27:13     2026
+infer test exit 0 Mon Nov  9 17:34:20     2026
+infer calib exit 0 Mon Nov  9 18:04:35     2026
+infer holdout exit 0 Mon Nov  9 18:34:48     2026
+PC GPU part done Mon Nov  9 18:34:48     2026
+lock released Mon Nov  9 18:34:48     2026

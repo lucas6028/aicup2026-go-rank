@@ -1,0 +1,11 @@
+[   537s] profiles B 458893 games
+[   539s] scored test B 734
+[   805s] profiles W 465738 games
+[   807s] scored test W 695
+[   808s] saved data/t1test2/bench/nb_t2test_every7.npz (1429, 7858)
+CHECK vs data/oppid/nbF_test.npz: 1429 rows, max |diff| 0, rows identical 1.00000
+[   663s] profiles B 458893 games
+[   821s] scored test B 7222
+[  1566s] profiles W 465738 games
+[  1731s] scored test W 6978
+[  1741s] saved data/t1test2/oppid/nb_test.npz (14200, 7858)

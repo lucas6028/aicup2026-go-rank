@@ -1,0 +1,16 @@
+  train_A   100000 games  22388264 moves  58 s
+  train_1D  100000 games  22395612 moves  58 s
+  train_B   100000 games  22658737 moves  58 s
+  train_C   100000 games  22725771 moves  59 s
+  train_D   100000 games  22783531 moves  59 s
+  train_3D  100000 games  21822719 moves  60 s
+  train_4D  100000 games  21753595 moves  60 s
+  train_6D  100000 games  21352426 moves  59 s
+  train_2D  100000 games  22161098 moves  61 s
+  train_5D  100000 games  21852255 moves  60 s
+train: 1000000 games, 221894008 moves, 128 s
+test: 800 questions, 10000 games, 2222151 moves
+train: 0 games outside the official format / not black-first alternating / illegal
+test: 0 games outside the official format / not black-first alternating / illegal
+done 133 s
+exit 0

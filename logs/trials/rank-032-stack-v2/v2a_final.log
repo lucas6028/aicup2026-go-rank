@@ -1,0 +1,17 @@
+=== refit2.sh final VARIANT=v2a [2026-11-19 23:26:49]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-032-stack-v2/build_final2.py v2a
+sources ['cnn', 'cnn_opp', 'humansl', 'engine8', 'permove', 'permove_opp', 'hand', 'spread8']
+members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+members of spread8: ['data/humansl/humansl_{split}.npz', 'data/engine8/engine8_{split}_moves.npz', 'data/preds/cnn_v2/cnn_v2_{split}.npz']
+members of cnn_opp: ['data/preds/cnn_v2/cnn_v2_opp_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+final l1_ord_tau_full_v2a: lambda 0.0001 alpha 0.04 F=110, fitted on 156000 rows of 909 players -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\stack\final_l1_ord_tau_full_v2a.npz
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-032-stack-v2\candidates\candidate_l1_ord_tau_full_v2a.csv (800 rows, sample order; 40 per level per split). Test-vs-dev feature shift |z|>0.2: [('engine8:own_n_scored', -0.21), ('engine8:opp_n_scored', -0.2)]
+manifest check OK: every frozen file record unchanged; sources added: ['cnn_opp']
+lambda 0.0001 alpha 0.0354 (frozen: lambda 1e-04 alpha 0.0352) | F = 110 | 90 s
+OUT   data\stack\final_l1_ord_tau_full_v2a.npz sha256 2bf1148368e43bdae6d3c4994aa5e3040680dca56c9c6e889d7fc43f1c9162ff
+OUT   data\stack\test_qlogp_v2a.npz sha256 1aa799858bb7b6c1773e903097377a06c775766244b40cc58ea3204b402f5095
+OUT   logs\trials\rank-032-stack-v2\candidates\candidate_l1_ord_tau_full_v2a.csv sha256 b609cf329a8c8f9d932635cf26b877ff8337bdf1ba8df19529dfca7371b7e1cb
+--- final: exit 0, 91 s [2026-11-19 23:28:20]

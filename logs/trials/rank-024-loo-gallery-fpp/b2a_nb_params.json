@@ -1,0 +1,12 @@
+{
+ "alpha": 2.029929980321364,
+ "beta": -9.614568191299053,
+ "c": 0.609128230093341,
+ "ce_fit": 0.8294070232549893,
+ "ce_stack_A": 0.8888625598847868,
+ "runs": [
+  "run1"
+ ],
+ "k_top": 64,
+ "fit": "calib draws 0-7, CE of stack(dev-fitted) + A + B2; e = exp(alpha (z - c z_K) + beta)"
+}

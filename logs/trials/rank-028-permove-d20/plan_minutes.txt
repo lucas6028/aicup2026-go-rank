@@ -1,0 +1,41 @@
+rank-028 chained 20 x 128: session minutes and the guard arithmetic (written 2026-11-16, before any push)
+
+Chosen:  session 1 = 620 train-min,  session 2 = 540 train-min,  LR schedule (--schedule-min) = 1160 train-min total.
+Kernels: kaggle/permove/kernel-d20-s1 (chain1, --train-min 620), kernel-d20-s2 (chain2, trains to 1160 - s1's actual).
+Both:    --guard-h 11.3 (678 min) under Kaggle's 12 h (720 min) hard limit; --eval-frac 0.03; --train-overhead-min 5.
+
+Assumed rates (20 x 128 = 6.37M params, 1.92 x the 10 x 128's 3.31M; taken as HALF the measured 10 x 128 T4 rates):
+  2-GPU DDP training ~2,000 pos/s (10 x 128: 4,377 at start, ~3,700 late), inference ~3,300 pos/s per GPU (7,003 bench,
+  6,178-6,767 real). Measured 10 x 128 overheads (rank-015 kaggle_kernel.log): setup (bench + 2 DDP benches) 8.1 min;
+  train.py start-up 14 s; 480 train-min took 482.9 wall-min of training (x 1.006; the 491 is since kernel start).
+
+Kernel guard (what the generated kernels compute at run time, with the measured setup and bench rate):
+  chain1: allow = (678 - setup - 10 margin - 5 start/stop) / 1.03;  session = min(620, allow)
+  chain2: allow = (678 - setup - infer_est - 10 - 5) / 1.03;        session = min(1160 - s1_train_min, allow)
+          infer_est = max over GPUs of 1.3 x positions / bench_rate / 60 + 1.5 x jobs + 2
+          (no bench rate: --infer-min-est 90). If allow < remaining: WARNING, schedule incomplete, model.pt used.
+
+Session 1 (chain1): setup at 20 x 128 planned 16 min (bench 4 configs + 300-step DDP check on 1 and 2 GPUs, ~2 x 10 x 128).
+  allow = (678 - 16 - 10 - 5) / 1.03 = 628.2  ->  session 1 = min(620, 628.2) = 620 train-min
+  wall  = 16 + 5 + 620 x 1.03 = 659.6 min = 11.0 h  (<= 11.3 h; 60 min under 12 h).  At the measured x 1.006: 645 min = 10.8 h.
+  samples = 620 x 60 x 2,000 = 74.4M
+
+Session 2 (chain2): no bench, no DDP check (session 1's precision / layout / GPU count and bench rate reused): setup ~4 min.
+  inference = own 16.63M (dev full 5.87M, test 1.11M, holdout full 4.86M, calib full 4.79M)
+            + opponent 5.45M (dev core 1.57M, test 1.11M, calib pool 1.28M, holdout core 1.49M) = 22.08M positions;
+  split by position count (build.py split2): GPU0 11.14M (own holdout, own calib, opp holdout; 3 jobs),
+                                             GPU1 10.94M (own dev, own test, opp dev, opp test, opp calib; 5 jobs)
+  infer_est = max(1.3 x 11.14M / 3,300 / 60 + 1.5 x 3 + 2, 1.3 x 10.94M / 3,300 / 60 + 1.5 x 5 + 2)
+            = max(79.6, 81.3) = 81.3 min   (plain: 11.14M / 3,300 / 60 = 56.3 min)
+  allow = (678 - 4 - 81.3 - 10 - 5) / 1.03 = 560.9  >=  1160 - 620 = 540  ->  the schedule completes in session 2
+  wall  = 4 + 5 + 540 x 1.03 + 81.3 = 646.5 min = 10.8 h  (<= 11.3 h).  Realistic (x 1.006, inference 56 + 3): ~611 min = 10.2 h.
+  samples = 540 x 60 x 2,000 = 64.8M
+
+Total: 1160 train-min, ~139M samples at 2,000 pos/s (~120M if the rate drifts down 15 % as the 10 x 128's did; 10 x 128: 117M).
+Quota: ~11.0 h + ~10.8 h = ~21.8 h of the 30 h week (estimates; the guard minutes are upper bounds).
+
+Head-room left on purpose: the guard would allow s1 628 / s2 561 at the planned setup; 620 / 540 keep ~8 / ~21 min for a
+slower setup, the depth-20 eval (2 x the 10 x 128's, still < 1 % of train time) and a lower inference rate.
+Break-even for completing the schedule: session 2 can train at most ~561 train-min, so session 1 must reach
+>= 1160 - 561 = 599 train-min; if it stops earlier (crash; session 2 resumes the last 30-min state.pt), session 2 ends
+short of the schedule (LR not at its floor; warned in the log; inference on run/model.pt).

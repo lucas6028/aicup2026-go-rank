@@ -1,0 +1,4 @@
+gpu NVIDIA GeForce GTX 1660 Ti | torch 2.6.0+cu124 | batch 512
+board rebuild only: 17.8 ms / batch of 512 = 28722 pos/s
+6x96    fp16 1.26M params | train 3074 ms/step = 167 pos/s (peak 1.89 GiB) | inference 1259 pos/s
+6x96    fp32 1.26M params | train 2623 ms/step = 195 pos/s (peak 2.91 GiB) | inference 2461 pos/s

@@ -1,0 +1,15 @@
+recall at false-match rates 1e-3 / 1e-4 / 1e-5 per question (all 398 calib players; 30,000 distractors, so 1e-5 is coarse)
+enc run1                           same colour: 0.380 / 0.144 / 0.064 | other colour: 0.028 / 0.003 / 0.002
+   + 0.25 NB                       same colour: 0.400 / 0.162 / 0.076 | other colour: 0.000 / 0.000 / 0.000
+enc sid_val_s7                     same colour: 0.372 / 0.137 / 0.064 | other colour: 0.025 / 0.003 / 0.002
+   + 0.25 NB                       same colour: 0.393 / 0.157 / 0.077 | other colour: 0.000 / 0.000 / 0.000
+enc sid_val_s7_crop                same colour: 0.373 / 0.136 / 0.063 | other colour: 0.025 / 0.003 / 0.002
+   + 0.25 NB                       same colour: 0.393 / 0.156 / 0.076 | other colour: 0.000 / 0.000 / 0.000
+enc run1+sid_val_s7                same colour: 0.392 / 0.150 / 0.068 | other colour: 0.028 / 0.003 / 0.002
+   + 0.25 NB                       same colour: 0.412 / 0.168 / 0.079 | other colour: 0.000 / 0.000 / 0.000
+enc run1+sid_val_s7_crop           same colour: 0.393 / 0.150 / 0.069 | other colour: 0.029 / 0.003 / 0.002
+   + 0.25 NB                       same colour: 0.412 / 0.167 / 0.081 | other colour: 0.000 / 0.000 / 0.000
+enc sid_val_s7+sid_val_s7_crop     same colour: 0.387 / 0.144 / 0.069 | other colour: 0.026 / 0.003 / 0.002
+   + 0.25 NB                       same colour: 0.404 / 0.163 / 0.081 | other colour: 0.000 / 0.000 / 0.000
+enc run1+sid_val_s7+sid_val_s7_crop same colour: 0.398 / 0.154 / 0.071 | other colour: 0.029 / 0.004 / 0.002
+   + 0.25 NB                       same colour: 0.413 / 0.168 / 0.082 | other colour: 0.000 / 0.000 / 0.000

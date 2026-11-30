@@ -1,0 +1,25 @@
+calib: 11490 games, 344700 positions, loaded in 9 s
+  1024 / 344700 positions, 266 pos/s
+  17408 / 344700 positions, 2311 pos/s
+  33792 / 344700 positions, 2770 pos/s
+  50176 / 344700 positions, 2654 pos/s
+  66560 / 344700 positions, 2584 pos/s
+  82944 / 344700 positions, 2565 pos/s
+  99328 / 344700 positions, 2518 pos/s
+  115712 / 344700 positions, 2490 pos/s
+  132096 / 344700 positions, 2358 pos/s
+  148480 / 344700 positions, 2357 pos/s
+  164864 / 344700 positions, 2363 pos/s
+  181248 / 344700 positions, 2364 pos/s
+  197632 / 344700 positions, 2367 pos/s
+  214016 / 344700 positions, 2368 pos/s
+  230400 / 344700 positions, 2369 pos/s
+  246784 / 344700 positions, 2371 pos/s
+  263168 / 344700 positions, 2370 pos/s
+  279552 / 344700 positions, 2374 pos/s
+  295936 / 344700 positions, 2360 pos/s
+  312320 / 344700 positions, 2360 pos/s
+  328704 / 344700 positions, 2365 pos/s
+  344700 / 344700 positions, 2275 pos/s
+done: 344700 positions in 152 s = 2272 pos/s
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/pilot/feat_calib.npz

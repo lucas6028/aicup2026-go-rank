@@ -1,0 +1,24 @@
+test: 10000 games, 1111124 positions, loaded in 0 s
+  1024 / 1111124 positions, 296 pos/s
+  56320 / 1111124 positions, 2827 pos/s
+  111616 / 1111124 positions, 2838 pos/s
+  166912 / 1111124 positions, 2831 pos/s
+  222208 / 1111124 positions, 2814 pos/s
+  277504 / 1111124 positions, 2829 pos/s
+  332800 / 1111124 positions, 2825 pos/s
+  388096 / 1111124 positions, 2825 pos/s
+  443392 / 1111124 positions, 2830 pos/s
+  498688 / 1111124 positions, 2839 pos/s
+  553984 / 1111124 positions, 2843 pos/s
+  609280 / 1111124 positions, 2840 pos/s
+  664576 / 1111124 positions, 2844 pos/s
+  719872 / 1111124 positions, 2840 pos/s
+  775168 / 1111124 positions, 2840 pos/s
+  830464 / 1111124 positions, 2841 pos/s
+  885760 / 1111124 positions, 2840 pos/s
+  941056 / 1111124 positions, 2843 pos/s
+  996352 / 1111124 positions, 2840 pos/s
+  1051648 / 1111124 positions, 2841 pos/s
+  1106944 / 1111124 positions, 2839 pos/s
+done: 1111124 positions in 393 s = 2827 pos/s
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/pc/feat_test.npz

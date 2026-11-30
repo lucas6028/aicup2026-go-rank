@@ -1,0 +1,17 @@
+personal counts from confident sides only (top p >= 0.50): 108846 of 726607 sides
+pi0 rows should sum to 1: min 0.749 max 1.144 (conditions 0-2)
+level table vs the level averages of the soft counts (even games): mean opponent level differs by [ 0.14  0.13  0.11  0.08  0.06 -0.03 -0.05 -0.12 -0.15 -0.21]
+gallery players with recognised opponents: 6165; soft count per player (all conditions): median 6.0, quartiles 2.6 / 16.3
+even games, 990 players with >= 20 recognised opponents: mean opponent level, personal minus level table: sd 0.37 levels (binomial noise alone would give about 0.18)
+  kappa 1e+09 : stack x A CE 0.8515 score 0.7647 | halves 0.8537 / 0.8491
+  kappa 300   : stack x A CE 0.8453 score 0.7662 | halves 0.8468 / 0.8437
+  kappa 100   : stack x A CE 0.8386 score 0.7674 | halves 0.8394 / 0.8376
+  kappa 30    : stack x A CE 0.8312 score 0.7687 | halves 0.8312 / 0.8312
+  kappa 10    : stack x A CE 0.8326 score 0.7707 | halves 0.8327 / 0.8325
+  kappa 3     : stack x A CE 0.8518 score 0.7714 | halves 0.8552 / 0.8480
+offset model: 1284 players with >= 20 soft counts: sd of the raw offset 0.376, noise 0.183 -> tau 0.328 levels; shrunk offsets of all gallery players: sd 0.197
+  offset, gamma 0.0: stack x A CE 0.8515 score 0.7647 | halves 0.8537 / 0.8491
+  offset, gamma 0.5: stack x A CE 0.8419 score 0.7659 | halves 0.8430 / 0.8406
+  offset, gamma 1.0: stack x A CE 0.8356 score 0.7634 | halves 0.8345 / 0.8368
+  offset, gamma 1.5: stack x A CE 0.8336 score 0.7662 | halves 0.8291 / 0.8385
+kappa chosen on half 1: 30 -> half 2 CE 0.8312 (today 0.8491) | chosen on half 2: 30 -> half 1 CE 0.8312 (today 0.8537)

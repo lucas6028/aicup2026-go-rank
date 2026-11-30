@@ -1,0 +1,33 @@
+### refusal demo 1: post_calib.sh with TAG=permove [2026-11-16 13:34:17]
+REFUSED: TAG 'permove' is a frozen member
+exit 2
+### refusal demo 1b: post_calib.sh with TAG=permove_pc_opp
+REFUSED: TAG 'permove_pc_opp' is a frozen member
+exit 2
+### refusal demo 2: refit.sh cv_a when its outputs exist [2026-11-16 14:08:18]
+REFUSED: data/stack/partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8__d20dry.npz exists (step cv_a never overwrites)
+exit 2
+### refusal demo 3: refit.sh final when its outputs exist
+REFUSED: data/stack/final_l1_ord_tau_full_d20dry.npz exists (step final never overwrites)
+exit 2
+### refusal demo 4: refit.sh dev2calib when its output exists
+REFUSED: data/oppid/stack_dev2calib_d20dry.npz exists (step dev2calib never overwrites)
+exit 2
+### refusal demo 5: stacker.py devcv --folds 0 --out-tag d20dry called directly (stacker's own guard)
+FileExistsError: --out-tag d20dry: oof_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8__d20dry.npz exists; refusing to overwrite
+exit 1
+### refusal demo 6: build_final.py / dev2calib.py called directly
+REFUSED: data\stack\final_l1_ord_tau_full_d20dry.npz exists; build_final.py never overwrites
+exit 1
+REFUSED: data\oppid\stack_dev2calib_d20dry.npz exists; dev2calib.py never overwrites
+exit 1
+### refusal demo 7: post_calib.sh permove_d20dry again (outputs exist)
+REFUSED: data/preds/permove/permove_d20dry_calibration.json exists; this script never overwrites
+exit 2
+### refusal demo 8: candidate.sh d20dry again (outputs exist)
+REFUSED: data/oppid/qlogp_test_d20dry.npz exists; candidate.sh never overwrites
+exit 2
+### refusal demo 9: refit.sh with a frozen member as MEMBER
+REFUSED: member 'permove_pc' (frozen member, ends in _opp, or not [a-z0-9_])
+REFUSED: members.py refused MEMBER 'permove_pc'
+exit 2

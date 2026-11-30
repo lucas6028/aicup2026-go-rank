@@ -1,0 +1,103 @@
+Task 1 games loaded: 104200   not black-first/alternating: 0   [68s]
+
+=== 1. contents ===
+set         owners   games games/owner (min-med-max)  black    HD0    HD1  HD>=2     len
+cand_pub       400   40000 100 - 100 - 100         1.000  0.834  0.166  0.000   221.8
+cand_priv      400   40000 100 - 100 - 100         1.000  0.830  0.170  0.000   221.7
+q_pub          400    5000 5 - 12.5 - 20           1.000  0.845  0.155  0.000   220.3
+q_priv         400    5000 5 - 12.5 - 20           1.000  0.823  0.177  0.000   221.9
+cand2_pub      600    6000 10 - 10 - 10            0.496  0.758  0.242  0.000   217.9
+cand2_priv     600    6000 10 - 10 - 10            0.488  0.771  0.229  0.000   220.2
+q2_pub         400    1100 1 - 2.5 - 5             0.480  0.755  0.245  0.000   216.6
+q2_priv        400    1100 1 - 2.5 - 5             0.496  0.758  0.242  0.000   218.6
+q2_pub: owners with both colours 214 / 400; black games per owner min 0 median 1 max 5
+q2_priv: owners with both colours 206 / 400; black games per owner min 0 median 1 max 5
+cand2_pub: owners with both colours 591 / 600; black games per owner min 0 median 5 max 10
+cand2_priv: owners with both colours 582 / 600; black games per owner min 0 median 5 max 10
+
+=== 2. same game record? ===
+Task 1 games 104200, distinct move sequences 104200 (repeats inside the package: 0)
+Task 1 games identical to a Task 2 test game: 0
+Task 1 games identical to a training game:    0
+40-move prefix, per symmetry: Task 1 vs Task 2 test [0, 0, 0, 0, 0, 0, 0, 0] ; Task 1 vs training [0, 0, 0, 0, 0, 0, 0, 0]
+   (games with >= 40 moves: Task 1 104200, test 10000, training 1000000; rotated-copy control found 100 / 100)
+
+Task 2 questions: black 396, white 404
+
+################ games as recorded ################
+
+=== 3a. Task 2 BLACK questions vs the original Task 1 pools (800 candidates, 100 black games each) ===
+task1 public questions (400): top-1 falls in its own pool 0.975
+   gap inside own pool (answer present)   10%=  2.87  50%= 11.07  90%= 31.78  99%= 57.53
+   gap inside the OTHER pool               10%=  0.25  50%=  1.43  90%=  5.25  99%= 11.59
+task1 private questions (400): top-1 falls in its own pool 0.958
+   gap inside own pool (answer present)   10%=  1.83  50%= 11.11  90%= 30.44  99%= 57.00
+   gap inside the OTHER pool               10%=  0.22  50%=  1.47  90%=  5.21  99%= 12.82
+gap top-1 minus top-2 over all 800 candidates:
+   positive control, Task 1 questions (answer present)   n= 800  10%=  1.77  50%=  9.85  90%= 28.78  99%= 52.50
+   negative control, training players (answer absent)    n= 600  10%=  0.22  50%=  1.37  90%=  5.21  99%= 13.46
+   Task 2 black questions                                n= 396  10%=  0.22  50%=  1.47  90%=  5.23  99%= 14.82
+   above the 99th pct of the negative control (13.46): Task 2 5 / 396 (1.3%) ; positive control 35.0% ; expected by chance 1%
+   share of Task 2 black questions whose player is in the pools, read at the negative control's 50-th pct: +0.042 +- 0.076 (positive control above it: 0.93)
+   share of Task 2 black questions whose player is in the pools, read at the negative control's 75-th pct: +0.045 +- 0.047 (positive control above it: 0.86)
+   share of Task 2 black questions whose player is in the pools, read at the negative control's 90-th pct: +0.009 +- 0.030 (positive control above it: 0.76)
+      Task 2 questions with  5 games: 2 / 114 above
+      Task 2 questions with 10 games: 1 / 92 above
+      Task 2 questions with 15 games: 0 / 94 above
+      Task 2 questions with 20 games: 2 / 96 above
+   ten largest Task 2 gaps: pub_q_0196->priv_p_0060 20.3 (20 games), priv_q_0360->priv_p_0274 19.4 (5 games), pub_q_0062->pub_p_0091 15.3 (20 games), priv_q_0368->pub_p_0099 15.0 (10 games), pub_q_0142->pub_p_0196 14.8 (5 games), pub_q_0310->priv_p_0132 13.4 (20 games), pub_q_0298->priv_p_0219 11.8 (15 games), priv_q_0255->priv_p_0318 11.4 (5 games), pub_q_0358->priv_p_0357 11.2 (5 games), pub_q_0367->pub_p_0292 10.6 (15 games)
+
+=== 3b. Task 2 questions vs the NEW Task 1 pools (10 games per candidate, both colours), per colour ===
+colour B: 1187 candidates with B-games (median 5 per candidate)
+   positive control, new Task 1 questions (1-5 games)  n= 597  10%=  0.57  50%=  3.58  90%= 14.95  99%= 44.75   above thr 9.9% (with >=3 games: 13.2%)
+   negative control, training players (5-20 games)     n= 600  10%=  0.24  50%=  1.71  90%=  5.93  99%= 15.10
+   Task 2 questions (5-20 games)                       n= 396  10%=  0.32  50%=  1.99  90%=  8.78  99%= 23.20   above thr (15.10): 15 (3.8%)
+   original Task 1 questions, black (5-20 games)       n= 800  10%=  0.21  50%=  1.68  90%=  7.17  99%= 17.18   above thr: 12 (1.5%)
+   Task 2 hits: 15 questions -> 13 distinct candidates; HD1 share of the hit questions 0.39 (all B questions 0.22)
+      pub_q_0020->pub2_p_0270 16.5, pub_q_0106->priv2_p_0293 23.5, pub_q_0144->priv2_p_0379 19.7, pub_q_0235->priv2_p_0190 23.2, pub_q_0244->priv2_p_0412 20.2, pub_q_0299->pub2_p_0548 17.1, pub_q_0318->pub2_p_0583 17.3, priv_q_0009->pub2_p_0119 17.5, priv_q_0080->priv2_p_0484 17.6, priv_q_0139->priv2_p_0429 17.9, priv_q_0150->pub2_p_0004 19.5, priv_q_0249->pub2_p_0004 24.6, priv_q_0273->priv2_p_0484 23.2, priv_q_0331->priv2_p_0221 32.3, priv_q_0358->pub2_p_0450 16.6
+colour W: 1186 candidates with W-games (median 5 per candidate)
+   positive control, new Task 1 questions (1-5 games)  n= 623  10%=  0.39  50%=  2.90  90%= 11.86  99%= 30.81   above thr 6.1% (with >=3 games: 4.8%)
+   negative control, training players (5-20 games)     n= 600  10%=  0.24  50%=  1.62  90%=  5.69  99%= 14.59
+   Task 2 questions (5-20 games)                       n= 404  10%=  0.30  50%=  1.74  90%=  5.74  99%= 15.26   above thr (14.59): 5 (1.2%)
+   Task 2 hits: 5 questions -> 5 distinct candidates; HD1 share of the hit questions 0.23 (all W questions 0.23)
+      pub_q_0073->priv2_p_0519 15.3, pub_q_0119->priv2_p_0369 17.7, pub_q_0220->priv2_p_0163 36.0, pub_q_0316->pub2_p_0268 17.3, priv_q_0279->pub2_p_0343 16.7
+
+################ every game turned to one canonical orientation (first 6 moves) ################
+
+=== 3a. Task 2 BLACK questions vs the original Task 1 pools (800 candidates, 100 black games each) ===
+task1 public questions (400): top-1 falls in its own pool 0.970
+   gap inside own pool (answer present)   10%=  1.85  50%=  9.02  90%= 22.64  99%= 45.25
+   gap inside the OTHER pool               10%=  0.23  50%=  1.25  90%=  4.04  99%=  7.13
+task1 private questions (400): top-1 falls in its own pool 0.960
+   gap inside own pool (answer present)   10%=  1.77  50%=  8.91  90%= 22.85  99%= 45.57
+   gap inside the OTHER pool               10%=  0.19  50%=  1.23  90%=  4.43  99%=  8.41
+gap top-1 minus top-2 over all 800 candidates:
+   positive control, Task 1 questions (answer present)   n= 800  10%=  1.30  50%=  7.92  90%= 20.85  99%= 44.88
+   negative control, training players (answer absent)    n= 600  10%=  0.19  50%=  1.29  90%=  3.87  99%= 10.07
+   Task 2 black questions                                n= 396  10%=  0.16  50%=  1.38  90%=  4.23  99%= 13.35
+   above the 99th pct of the negative control (10.07): Task 2 6 / 396 (1.5%) ; positive control 38.2% ; expected by chance 1%
+   share of Task 2 black questions whose player is in the pools, read at the negative control's 50-th pct: +0.044 +- 0.081 (positive control above it: 0.90)
+   share of Task 2 black questions whose player is in the pools, read at the negative control's 75-th pct: +0.026 +- 0.049 (positive control above it: 0.82)
+   share of Task 2 black questions whose player is in the pools, read at the negative control's 90-th pct: +0.021 +- 0.031 (positive control above it: 0.75)
+      Task 2 questions with  5 games: 1 / 114 above
+      Task 2 questions with 10 games: 1 / 92 above
+      Task 2 questions with 15 games: 0 / 94 above
+      Task 2 questions with 20 games: 4 / 96 above
+   ten largest Task 2 gaps: priv_q_0331->pub_p_0354 41.3 (20 games), pub_q_0196->priv_p_0060 25.2 (20 games), priv_q_0360->priv_p_0274 15.3 (5 games), pub_q_0310->priv_p_0132 13.8 (20 games), pub_q_0138->priv_p_0299 13.3 (10 games), pub_q_0149->priv_p_0167 10.7 (20 games), priv_q_0158->priv_p_0391 9.9 (10 games), priv_q_0208->pub_p_0174 8.6 (5 games), pub_q_0155->pub_p_0289 7.9 (15 games), pub_q_0313->pub_p_0375 7.9 (5 games)
+
+=== 3b. Task 2 questions vs the NEW Task 1 pools (10 games per candidate, both colours), per colour ===
+colour B: 1187 candidates with B-games (median 5 per candidate)
+   positive control, new Task 1 questions (1-5 games)  n= 597  10%=  0.45  50%=  3.10  90%= 12.04  99%= 34.54   above thr 6.0% (with >=3 games: 5.4%)
+   negative control, training players (5-20 games)     n= 600  10%=  0.28  50%=  1.72  90%=  5.86  99%= 16.89
+   Task 2 questions (5-20 games)                       n= 396  10%=  0.26  50%=  1.97  90%=  6.63  99%= 19.89   above thr (16.89): 5 (1.3%)
+   original Task 1 questions, black (5-20 games)       n= 800  10%=  0.20  50%=  1.59  90%=  5.73  99%= 11.49   above thr: 2 (0.2%)
+   Task 2 hits: 5 questions -> 5 distinct candidates; HD1 share of the hit questions 0.25 (all B questions 0.22)
+      pub_q_0235->priv2_p_0190 23.5, pub_q_0236->priv2_p_0383 19.7, pub_q_0244->priv2_p_0412 27.4, priv_q_0112->priv2_p_0074 33.4, priv_q_0120->priv2_p_0581 30.7
+colour W: 1186 candidates with W-games (median 5 per candidate)
+   positive control, new Task 1 questions (1-5 games)  n= 623  10%=  0.51  50%=  2.88  90%= 11.62  99%= 32.01   above thr 9.5% (with >=3 games: 8.0%)
+   negative control, training players (5-20 games)     n= 600  10%=  0.24  50%=  1.70  90%=  6.15  99%= 12.05
+   Task 2 questions (5-20 games)                       n= 404  10%=  0.23  50%=  1.74  90%=  6.04  99%= 13.78   above thr (12.05): 8 (2.0%)
+   Task 2 hits: 8 questions -> 8 distinct candidates; HD1 share of the hit questions 0.33 (all W questions 0.23)
+      pub_q_0073->priv2_p_0519 18.4, pub_q_0099->pub2_p_0028 12.9, pub_q_0189->pub2_p_0068 25.2, pub_q_0219->priv2_p_0155 13.8, pub_q_0220->priv2_p_0163 15.1, priv_q_0176->pub2_p_0257 14.1, priv_q_0314->priv2_p_0391 12.6, priv_q_0344->pub2_p_0029 12.4
+
+done 602s

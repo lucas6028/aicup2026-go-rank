@@ -1,0 +1,50 @@
+DEV READ started 2026-11-11 11:58:20: s5_evidence.py dev ens_sim name=ens_sim_nbq rmax=8
+PIPELINE = stack x A x B  (B kept: True)
+DEV A alone split=dev  R=8 draws x 380 questions, mean games/question 12.28
+  PRIMARY   balanced 0.6732 +/- 0.0106 (player-bootstrap SE)   draw0 0.6804   exact 0.5418
+  secondary expscore 0.6720 +/- 0.0109 (player-bootstrap SE)   draw0 0.6790   exact 0.5401
+  secondary argmax   0.6701 +/- 0.0110 (player-bootstrap SE)   draw0 0.6728   exact 0.5414
+  per-level (balanced): D 0.773  C 0.694  B 0.686  A 0.622  1D 0.596  2D 0.619  3D 0.615  4D 0.683  5D 0.683  6D 0.761
+  question CE 1.1914 (uniform 2.3026)
+DEV B alone split=dev  R=8 draws x 380 questions, mean games/question 12.28
+  PRIMARY   balanced 0.4609 +/- 0.0134 (player-bootstrap SE)   draw0 0.4556   exact 0.3457
+  secondary expscore 0.4090 +/- 0.0121 (player-bootstrap SE)   draw0 0.3879   exact 0.2839
+  secondary argmax   0.4318 +/- 0.0118 (player-bootstrap SE)   draw0 0.4171   exact 0.3247
+  per-level (balanced): D 0.476  C 0.518  B 0.496  A 0.349  1D 0.398  2D 0.341  3D 0.413  4D 0.474  5D 0.500  6D 0.643
+  question CE 2.0710 (uniform 2.3026)
+DEV A + B split=dev  R=8 draws x 380 questions, mean games/question 12.28
+  PRIMARY   balanced 0.6816 +/- 0.0103 (player-bootstrap SE)   draw0 0.6853   exact 0.5497
+  secondary expscore 0.6848 +/- 0.0103 (player-bootstrap SE)   draw0 0.6929   exact 0.5543
+  secondary argmax   0.6824 +/- 0.0102 (player-bootstrap SE)   draw0 0.6936   exact 0.5549
+  per-level (balanced): D 0.780  C 0.695  B 0.701  A 0.628  1D 0.583  2D 0.611  3D 0.634  4D 0.696  5D 0.698  6D 0.791
+  question CE 1.1405 (uniform 2.3026)
+oof keys {'oof': (200, 380, 10), 'names': (99,)}
+DEV stage-F stack alone (same draws) split=dev  R=8 draws x 380 questions, mean games/question 12.28
+  PRIMARY   balanced 0.6797 +/- 0.0094 (player-bootstrap SE)   draw0 0.6657   exact 0.5266
+  secondary expscore 0.6774 +/- 0.0092 (player-bootstrap SE)   draw0 0.6640   exact 0.5220
+  secondary argmax   0.6763 +/- 0.0091 (player-bootstrap SE)   draw0 0.6621   exact 0.5224
+  per-level (balanced): D 0.826  C 0.663  B 0.669  A 0.594  1D 0.606  2D 0.558  3D 0.628  4D 0.666  5D 0.729  6D 0.858
+  question CE 1.0941 (uniform 2.3026)
+DEV PIPELINE (stack x identity) split=dev  R=8 draws x 380 questions, mean games/question 12.28
+  PRIMARY   balanced 0.7443 +/- 0.0096 (player-bootstrap SE)   draw0 0.7452   exact 0.6168
+  secondary expscore 0.7480 +/- 0.0095 (player-bootstrap SE)   draw0 0.7622   exact 0.6217
+  secondary argmax   0.7501 +/- 0.0096 (player-bootstrap SE)   draw0 0.7612   exact 0.6250
+  per-level (balanced): D 0.853  C 0.734  B 0.784  A 0.703  1D 0.645  2D 0.626  3D 0.722  4D 0.762  5D 0.755  6D 0.860
+  question CE 0.9600 (uniform 2.3026)
+DEV stack x A split=dev  R=8 draws x 380 questions, mean games/question 12.28
+  PRIMARY   balanced 0.7411 +/- 0.0096 (player-bootstrap SE)   draw0 0.7393   exact 0.6128
+  secondary expscore 0.7453 +/- 0.0090 (player-bootstrap SE)   draw0 0.7512   exact 0.6178
+  secondary argmax   0.7445 +/- 0.0092 (player-bootstrap SE)   draw0 0.7479   exact 0.6158
+  per-level (balanced): D 0.853  C 0.728  B 0.767  A 0.700  1D 0.653  2D 0.636  3D 0.713  4D 0.758  5D 0.750  6D 0.853
+  question CE 0.9724 (uniform 2.3026)
+DEV stack x (A + B) split=dev  R=8 draws x 380 questions, mean games/question 12.28
+  PRIMARY   balanced 0.7443 +/- 0.0096 (player-bootstrap SE)   draw0 0.7452   exact 0.6168
+  secondary expscore 0.7480 +/- 0.0095 (player-bootstrap SE)   draw0 0.7622   exact 0.6217
+  secondary argmax   0.7501 +/- 0.0096 (player-bootstrap SE)   draw0 0.7612   exact 0.6250
+  per-level (balanced): D 0.853  C 0.734  B 0.784  A 0.703  1D 0.645  2D 0.626  3D 0.722  4D 0.762  5D 0.755  6D 0.860
+  question CE 0.9600 (uniform 2.3026)
+   n= 5: argmax score  stack 0.6194   pipeline 0.6916
+   n=10: argmax score  stack 0.6675   pipeline 0.7423
+   n=15: argmax score  stack 0.6962   pipeline 0.7758
+   n=20: argmax score  stack 0.7247   pipeline 0.8020
+[  132s] done

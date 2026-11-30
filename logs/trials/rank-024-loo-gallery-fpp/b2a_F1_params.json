@@ -1,0 +1,17 @@
+{
+ "alpha": 6.19255908170539,
+ "beta": -12.707009467404294,
+ "c": 0.7724878653392253,
+ "ce_fit": 0.8203766166351069,
+ "ce_stack_A": 0.8804522032503038,
+ "runs": [
+  "run1",
+  "sid_val_s7_crop"
+ ],
+ "k_top": 64,
+ "gamma_nb": 0.0,
+ "top_tag": "_e2",
+ "idpipe_tag": "_e2",
+ "idpipe_fit": "e2",
+ "fit": "calib draws 0-7, CE of stack(dev-fitted) + A + B2; e = exp(alpha (z - c z_K) + beta)"
+}

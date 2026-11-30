@@ -1,0 +1,49 @@
+[     1s] config(s) ['val'] stage fit_a | pool B [726607] | tag '_e4' fit 'e4' runs [['run1', 'sid_val_s7_crop', 'sid_val_d20', 'sid_val_w192']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val idc_lab_calib (as read by fit_a): every candidate is a gallery player
+[     3s] stack alone on calib (draws 0-7): CE 1.0853
+[     3s]   A: a 0.50 c0 -1.0: mean p_none 0.091 share top p > 0.5 0.167 | A alone CE 1.0825 | stack x A CE 1.0813
+[     3s]   A: a 0.50 c0 +0.0: mean p_none 0.212 share top p > 0.5 0.137 | A alone CE 1.0188 | stack x A CE 1.0111
+[     3s]   A: a 0.50 c0 +1.0: mean p_none 0.417 share top p > 0.5 0.092 | A alone CE 0.9737 | stack x A CE 0.9424
+[     3s]   A: a 0.50 c0 +2.0: mean p_none 0.653 share top p > 0.5 0.040 | A alone CE 1.0058 | stack x A CE 0.9061
+[     3s]   A: a 0.50 c0 +3.0: mean p_none 0.831 share top p > 0.5 0.008 | A alone CE 1.1884 | stack x A CE 0.9210
+[     3s]   A: a 0.50 c0 +4.0: mean p_none 0.928 share top p > 0.5 0.000 | A alone CE 1.5333 | stack x A CE 0.9717
+[     3s]   A: a 0.50 c0 +5.5: mean p_none 0.983 share top p > 0.5 0.000 | A alone CE 2.0309 | stack x A CE 1.0429
+[     3s]   A: a 0.75 c0 -1.0: mean p_none 0.132 share top p > 0.5 0.281 | A alone CE 1.0504 | stack x A CE 1.0505
+[     3s]   A: a 0.75 c0 +0.0: mean p_none 0.284 share top p > 0.5 0.226 | A alone CE 0.9798 | stack x A CE 0.9694
+[     3s]   A: a 0.75 c0 +1.0: mean p_none 0.497 share top p > 0.5 0.157 | A alone CE 0.9425 | stack x A CE 0.9024
+[     3s]   A: a 0.75 c0 +2.0: mean p_none 0.704 share top p > 0.5 0.096 | A alone CE 0.9887 | stack x A CE 0.8751
+[     3s]   A: a 0.75 c0 +3.0: mean p_none 0.847 share top p > 0.5 0.046 | A alone CE 1.1604 | stack x A CE 0.8920
+[     3s]   A: a 0.75 c0 +4.0: mean p_none 0.928 share top p > 0.5 0.017 | A alone CE 1.4486 | stack x A CE 0.9375
+[     3s]   A: a 0.75 c0 +5.5: mean p_none 0.979 share top p > 0.5 0.001 | A alone CE 1.9064 | stack x A CE 1.0124
+[     3s]   A: a 1.00 c0 -1.0: mean p_none 0.181 share top p > 0.5 0.370 | A alone CE 1.0541 | stack x A CE 1.0427
+[     3s]   A: a 1.00 c0 +0.0: mean p_none 0.350 share top p > 0.5 0.287 | A alone CE 0.9779 | stack x A CE 0.9535
+[     3s]   A: a 1.00 c0 +1.0: mean p_none 0.553 share top p > 0.5 0.203 | A alone CE 0.9473 | stack x A CE 0.8895
+[     3s]   A: a 1.00 c0 +2.0: mean p_none 0.726 share top p > 0.5 0.134 | A alone CE 0.9970 | stack x A CE 0.8658
+[     3s]   A: a 1.00 c0 +3.0: mean p_none 0.843 share top p > 0.5 0.086 | A alone CE 1.1421 | stack x A CE 0.8782
+[     4s]   A: a 1.00 c0 +4.0: mean p_none 0.912 share top p > 0.5 0.047 | A alone CE 1.3639 | stack x A CE 0.9134
+[     4s]   A: a 1.00 c0 +5.5: mean p_none 0.966 share top p > 0.5 0.015 | A alone CE 1.7398 | stack x A CE 0.9791
+[     4s]   A: a 1.50 c0 -1.0: mean p_none 0.283 share top p > 0.5 0.455 | A alone CE 1.0855 | stack x A CE 1.0411
+[     4s]   A: a 1.50 c0 +0.0: mean p_none 0.451 share top p > 0.5 0.354 | A alone CE 1.0099 | stack x A CE 0.9507
+[     4s]   A: a 1.50 c0 +1.0: mean p_none 0.610 share top p > 0.5 0.258 | A alone CE 0.9869 | stack x A CE 0.8938
+[     4s]   A: a 1.50 c0 +2.0: mean p_none 0.733 share top p > 0.5 0.188 | A alone CE 1.0258 | stack x A CE 0.8702
+[     4s]   A: a 1.50 c0 +3.0: mean p_none 0.818 share top p > 0.5 0.138 | A alone CE 1.1211 | stack x A CE 0.8723
+[     4s]   A: a 1.50 c0 +4.0: mean p_none 0.874 share top p > 0.5 0.102 | A alone CE 1.2540 | stack x A CE 0.8901
+[     4s]   A: a 1.50 c0 +5.5: mean p_none 0.928 share top p > 0.5 0.059 | A alone CE 1.4887 | stack x A CE 0.9315
+[     4s]   A: a 2.00 c0 -1.0: mean p_none 0.367 share top p > 0.5 0.477 | A alone CE 1.1225 | stack x A CE 1.0471
+[     4s]   A: a 2.00 c0 +0.0: mean p_none 0.508 share top p > 0.5 0.381 | A alone CE 1.0536 | stack x A CE 0.9640
+[     4s]   A: a 2.00 c0 +1.0: mean p_none 0.630 share top p > 0.5 0.291 | A alone CE 1.0306 | stack x A CE 0.9118
+[     4s]   A: a 2.00 c0 +2.0: mean p_none 0.724 share top p > 0.5 0.223 | A alone CE 1.0518 | stack x A CE 0.8850
+[     4s]   A: a 2.00 c0 +3.0: mean p_none 0.793 share top p > 0.5 0.175 | A alone CE 1.1120 | stack x A CE 0.8781
+[     4s]   A: a 2.00 c0 +4.0: mean p_none 0.842 share top p > 0.5 0.139 | A alone CE 1.1989 | stack x A CE 0.8854
+[     4s]   A: a 2.00 c0 +5.5: mean p_none 0.893 share top p > 0.5 0.098 | A alone CE 1.3555 | stack x A CE 0.9093
+[     4s]   A: a 3.00 c0 -1.0: mean p_none 0.461 share top p > 0.5 0.473 | A alone CE 1.1969 | stack x A CE 1.0767
+[     4s]   A: a 3.00 c0 +0.0: mean p_none 0.555 share top p > 0.5 0.398 | A alone CE 1.1376 | stack x A CE 1.0060
+[     4s]   A: a 3.00 c0 +1.0: mean p_none 0.636 share top p > 0.5 0.328 | A alone CE 1.1073 | stack x A CE 0.9562
+[     4s]   A: a 3.00 c0 +2.0: mean p_none 0.701 share top p > 0.5 0.270 | A alone CE 1.1012 | stack x A CE 0.9228
+[     4s]   A: a 3.00 c0 +3.0: mean p_none 0.753 share top p > 0.5 0.225 | A alone CE 1.1179 | stack x A CE 0.9025
+[     4s]   A: a 3.00 c0 +4.0: mean p_none 0.795 share top p > 0.5 0.191 | A alone CE 1.1557 | stack x A CE 0.8945
+[     4s]   A: a 3.00 c0 +5.5: mean p_none 0.842 share top p > 0.5 0.149 | A alone CE 1.2384 | stack x A CE 0.8998
+[     5s] A chosen: a 1.0 c0 2.0 | calib CE stack x A 0.8658 | stack x A x B(rank-020 B on these candidates) 0.8603
+[     5s] updated logs\trials\rank-024-loo-gallery-fpp\fit_e4.json ['a', 'a_grid', 'c0', 'ce_calib_stack', 'ce_calib_stack_A', 'ce_calib_stack_A_B']
+[     5s] done

@@ -1,0 +1,73 @@
+﻿fit opp colour B 29958 queries 85 s
+fit opp colour W 30042 queries 161 s
+
+fit set: 60k gallery games; per-game log-evidence gain over the prior (nats), kernel fitted on the other half of players
+  beta  0.05 pi0    0.0  gain/game +0.0146  mean top-match posterior 0.138
+  beta  0.05 pi0    1.0  gain/game +0.0002  mean top-match posterior 0.000
+  beta  0.05 pi0   10.0  gain/game +0.0000  mean top-match posterior 0.000
+  beta  0.05 pi0  100.0  gain/game +0.0000  mean top-match posterior 0.000
+  beta  0.08 pi0    0.0  gain/game +0.0470  mean top-match posterior 0.368
+  beta  0.08 pi0    1.0  gain/game +0.0006  mean top-match posterior 0.001
+  beta  0.08 pi0   10.0  gain/game +0.0002  mean top-match posterior 0.000
+  beta  0.08 pi0  100.0  gain/game +0.0001  mean top-match posterior 0.000
+  beta  0.12 pi0    0.0  gain/game +0.0553  mean top-match posterior 0.526
+  beta  0.12 pi0    1.0  gain/game +0.0015  mean top-match posterior 0.002
+  beta  0.12 pi0   10.0  gain/game +0.0008  mean top-match posterior 0.001
+  beta  0.12 pi0  100.0  gain/game +0.0004  mean top-match posterior 0.001
+  beta  0.18 pi0    0.0  gain/game +0.0535  mean top-match posterior 0.703
+  beta  0.18 pi0    1.0  gain/game +0.0031  mean top-match posterior 0.004
+  beta  0.18 pi0   10.0  gain/game +0.0019  mean top-match posterior 0.002
+  beta  0.18 pi0  100.0  gain/game +0.0012  mean top-match posterior 0.002
+  beta  0.25 pi0    0.0  gain/game +0.0493  mean top-match posterior 0.813
+  beta  0.25 pi0    1.0  gain/game +0.0044  mean top-match posterior 0.006
+  beta  0.25 pi0   10.0  gain/game +0.0033  mean top-match posterior 0.004
+  beta  0.25 pi0  100.0  gain/game +0.0024  mean top-match posterior 0.003
+  beta  0.40 pi0    0.0  gain/game +0.0449  mean top-match posterior 0.888
+  beta  0.40 pi0    1.0  gain/game +0.0058  mean top-match posterior 0.009
+  beta  0.40 pi0   10.0  gain/game +0.0050  mean top-match posterior 0.007
+  beta  0.40 pi0  100.0  gain/game +0.0043  mean top-match posterior 0.006
+chosen beta 0.12 pi0 0.0
+kernel HD0  K[t, l] (rows: target level, cols: opponent level):
+ [[0.1  0.1  0.01 0.   0.68 0.05 0.04 0.01 0.01 0.  ]
+ [0.05 0.13 0.01 0.   0.69 0.06 0.04 0.   0.01 0.  ]
+ [0.02 0.06 0.04 0.01 0.73 0.06 0.05 0.01 0.02 0.  ]
+ [0.01 0.03 0.01 0.03 0.76 0.06 0.05 0.02 0.02 0.01]
+ [0.01 0.02 0.   0.03 0.74 0.1  0.06 0.02 0.02 0.01]
+ [0.   0.02 0.   0.01 0.7  0.13 0.1  0.02 0.02 0.01]
+ [0.01 0.01 0.   0.01 0.64 0.11 0.13 0.05 0.04 0.01]
+ [0.   0.   0.   0.   0.6  0.07 0.1  0.12 0.07 0.02]
+ [0.   0.01 0.   0.   0.58 0.05 0.06 0.08 0.14 0.08]
+ [0.   0.   0.   0.   0.58 0.05 0.05 0.04 0.1  0.18]]
+kernel HD1 target black:
+ [[0.08 0.07 0.   0.   0.8  0.03 0.01 0.   0.01 0.  ]
+ [0.02 0.09 0.01 0.   0.82 0.03 0.01 0.   0.   0.  ]
+ [0.01 0.04 0.02 0.   0.84 0.05 0.02 0.01 0.01 0.  ]
+ [0.01 0.01 0.   0.01 0.85 0.06 0.02 0.01 0.02 0.01]
+ [0.   0.   0.   0.01 0.78 0.11 0.03 0.03 0.02 0.  ]
+ [0.01 0.01 0.   0.   0.76 0.07 0.04 0.04 0.04 0.02]
+ [0.01 0.02 0.   0.01 0.67 0.06 0.09 0.08 0.04 0.02]
+ [0.   0.01 0.   0.   0.64 0.02 0.03 0.18 0.09 0.03]
+ [0.   0.   0.   0.   0.68 0.02 0.03 0.03 0.04 0.19]
+ [0.   0.01 0.   0.   0.75 0.02 0.03 0.03 0.06 0.09]]
+kernel HD1 target white:
+ [[0.22 0.11 0.   0.   0.54 0.04 0.06 0.01 0.01 0.  ]
+ [0.11 0.13 0.03 0.   0.55 0.07 0.07 0.02 0.02 0.  ]
+ [0.06 0.12 0.05 0.01 0.59 0.05 0.08 0.02 0.02 0.01]
+ [0.03 0.06 0.06 0.04 0.6  0.07 0.09 0.03 0.01 0.01]
+ [0.04 0.04 0.01 0.09 0.6  0.09 0.08 0.01 0.03 0.  ]
+ [0.01 0.02 0.   0.07 0.59 0.17 0.06 0.02 0.04 0.01]
+ [0.01 0.02 0.01 0.02 0.44 0.25 0.15 0.04 0.04 0.02]
+ [0.02 0.01 0.01 0.02 0.44 0.14 0.14 0.12 0.06 0.04]
+ [0.   0.01 0.   0.   0.45 0.1  0.1  0.15 0.12 0.06]
+ [0.   0.01 0.   0.01 0.34 0.06 0.09 0.06 0.23 0.2 ]]
+games per condition (fit): [47031  5227  5432  2310]
+calib opp colour B 6212 queries 309 s
+calib opp colour W 5278 queries 333 s
+
+calib pool: 11490 games; mean top-match posterior 0.525 (fit set 0.526); share with top posterior > 0.5: 0.499 (fit 0.501)
+direction A alone, calib draws (uniform prior) split=calib  R=200 draws x 400 questions, mean games/question 12.50
+  PRIMARY   balanced 0.4301 +/- 0.0104 (player-bootstrap SE)   draw0 0.4384   exact 0.3067
+  secondary expscore 0.4284 +/- 0.0105 (player-bootstrap SE)   draw0 0.4257   exact 0.3045
+  secondary argmax   0.4226 +/- 0.0102 (player-bootstrap SE)   draw0 0.4206   exact 0.3036
+  per-level (balanced): D 0.499  C 0.450  B 0.405  A 0.324  1D 0.358  2D 0.334  3D 0.432  4D 0.409  5D 0.499  6D 0.591
+done 353 s

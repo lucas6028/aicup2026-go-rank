@@ -1,0 +1,17 @@
+game length of the held-out games: quartiles [129. 185. 228. 262. 300.]
+[    9s] k1 model                           log p(truth) -1.9474 | top-1 0.4515 | top p > 0.5: 0.341 (right 0.851), > 0.9: 0.138 (right 0.982) | truth removed: log p(nobody) -
+[    9s]     moves 0-150 (1567)             log p(truth) -1.9628 | top-1 0.4416 | top p > 0.5: 0.343 (right 0.812), > 0.9: 0.141 (right 0.968) | truth removed: log p(nobody) -
+[    9s]     moves 150-250 (7744)           log p(truth) -1.9462 | top-1 0.4499 | top p > 0.5: 0.341 (right 0.852), > 0.9: 0.134 (right 0.982) | truth removed: log p(nobody) -
+[    9s]     moves 250-1000 (4878)          log p(truth) -1.9445 | top-1 0.4574 | top p > 0.5: 0.341 (right 0.862), > 0.9: 0.143 (right 0.987) | truth removed: log p(nobody) -
+[   14s] + nobody: L                        log p(truth) -1.9474 | top-1 0.4515 | top p > 0.5: 0.341 (right 0.852), > 0.9: 0.138 (right 0.983) | truth removed: log p(nobody) -
+[   14s]     moves 0-150 (1567)             log p(truth) -1.9657 | top-1 0.4416 | top p > 0.5: 0.337 (right 0.820), > 0.9: 0.138 (right 0.972) | truth removed: log p(nobody) -
+[   14s]     moves 150-250 (7744)           log p(truth) -1.9465 | top-1 0.4499 | top p > 0.5: 0.341 (right 0.852), > 0.9: 0.134 (right 0.982) | truth removed: log p(nobody) -
+[   14s]     moves 250-1000 (4878)          log p(truth) -1.9428 | top-1 0.4574 | top p > 0.5: 0.342 (right 0.861), > 0.9: 0.144 (right 0.987) | truth removed: log p(nobody) -
+[   19s] + nobody: L, best enc * L          log p(truth) -1.9474 | top-1 0.4515 | top p > 0.5: 0.341 (right 0.852), > 0.9: 0.138 (right 0.982) | truth removed: log p(nobody) -
+[   19s]     moves 0-150 (1567)             log p(truth) -1.9653 | top-1 0.4416 | top p > 0.5: 0.338 (right 0.819), > 0.9: 0.141 (right 0.968) | truth removed: log p(nobody) -
+[   19s]     moves 150-250 (7744)           log p(truth) -1.9465 | top-1 0.4499 | top p > 0.5: 0.341 (right 0.852), > 0.9: 0.134 (right 0.982) | truth removed: log p(nobody) -
+[   19s]     moves 250-1000 (4878)          log p(truth) -1.9430 | top-1 0.4574 | top p > 0.5: 0.342 (right 0.861), > 0.9: 0.144 (right 0.987) | truth removed: log p(nobody) -
+[   26s] + all four                         log p(truth) -1.9470 | top-1 0.4518 | top p > 0.5: 0.341 (right 0.852), > 0.9: 0.138 (right 0.983) | truth removed: log p(nobody) -
+[   26s]     moves 0-150 (1567)             log p(truth) -1.9610 | top-1 0.4435 | top p > 0.5: 0.327 (right 0.832), > 0.9: 0.130 (right 0.970) | truth removed: log p(nobody) -
+[   26s]     moves 150-250 (7744)           log p(truth) -1.9460 | top-1 0.4498 | top p > 0.5: 0.339 (right 0.855), > 0.9: 0.133 (right 0.983) | truth removed: log p(nobody) -
+[   26s]     moves 250-1000 (4878)          log p(truth) -1.9441 | top-1 0.4576 | top p > 0.5: 0.347 (right 0.855), > 0.9: 0.148 (right 0.986) | truth removed: log p(nobody) -

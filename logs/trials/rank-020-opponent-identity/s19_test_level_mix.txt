@@ -1,0 +1,17 @@
+﻿
+levels:                       D    C    B    A    1D    2D    3D    4D    5D    6D
+dev, expected count per level (true 38 each), mean over draws:  [39.7 36.1 37.4 37.5 39.3 38.9 37.3 39.7 35.1 39. ]
+dev, per-draw SD of the expected count:                         [0.9 1.3 2.6 2.3 1.7 1.1 2.  1.7 2.1 1.3]
+dev, stack alone:                                               [39.1 37.5 38.5 38.8 35.  37.9 39.3 39.3 37.4 37.1]
+test public  expected count per level (40 each if balanced), pipeline:  [48.  41.1 51.9 44.5 38.8 37.3 36.  37.9 28.  3
+6.5]  | stack alone:  [48.6 37.9 53.2 49.  36.8 34.  34.8 38.5 32.5 34.7]
+   answers without the balance constraint: counts [48, 41, 53, 42, 45, 31, 37, 41, 25, 37] | differ from the balanced a
+nswers on 0.113 of questions | self-estimated expected score: balanced 0.7721, free 0.8089
+test private expected count per level (40 each if balanced), pipeline:  [36.8 43.  46.8 47.3 34.6 35.1 40.6 38.9 38.9 3
+8. ]  | stack alone:  [37.9 45.7 45.4 44.3 33.5 34.3 39.7 42.  40.1 37.1]
+   answers without the balance constraint: counts [36, 43, 47, 52, 31, 33, 42, 35, 47, 34] | differ from the balanced a
+nswers on 0.113 of questions | self-estimated expected score: balanced 0.7782, free 0.7906
+dev: self-estimated expected score of the balanced answers 0.8064 vs their true score 0.7454 (calibration of the poster
+ior)
+
+

@@ -1,0 +1,7 @@
+[     6s] config(s) ['all'] stage ex | pool B [1000000] | tag '_r31s2' fit 'r31s2' runs [['sid_all_d20_sym', 'sid_all_w192_sym']]
+GUARD ok: all: all 7858 classes are gallery players
+GUARD ok: all ex: the exemplars are games of gallery players only (924631 games)
+GUARD ok: all ex test: the query sides are test games
+[   451s] wrote data\oppid\all\ex_lab_test_r31s2.npz {'rows': (10000,), 'idx': (10000, 50), 'ex': (10000, 50, 2), 'names': (2,)}
+[   451s] all ex test: 10000 sides, mean max-cosine of the first candidate 0.652, of the others 0.518
+[   452s] done

@@ -1,0 +1,53 @@
+=== 11-11 21:05:19 holdout pool gids
+13458 holdout pool games
+=== 11-11 21:05:21 guard: hash of all other embedding rows, before
+emb_train_own: sha256 of the 986542 rows outside the holdout pool 79ee154d2c9114429b00d1e3e957f2c143bc7eefed750f7a80045897d5828aa4 | holdout-pool rows non-zero: 0 of 13458
+emb_train_opp: sha256 of the 986542 rows outside the holdout pool 78ba3a296952880d0e642fb95db32042a5527eb2228145396281481e1606aedd | holdout-pool rows non-zero: 0 of 13458
+=== 11-11 21:05:24 embeddings of the holdout games (both sides) written into the run1 files
+[21:05:28] checkpoint epoch 13 step 34021
+[21:05:30] train_own: 13458 sides
+[21:05:31]   512 / 13458  (673 sides/s)
+[21:05:38] train_opp: 13458 sides
+[21:05:39]   512 / 13458  (1792 sides/s)
+[21:05:47] done
+=== 11-11 21:05:47 guard: hash of all other embedding rows, after (must equal the hash before)
+emb_train_own: sha256 of the 986542 rows outside the holdout pool 79ee154d2c9114429b00d1e3e957f2c143bc7eefed750f7a80045897d5828aa4 | holdout-pool rows non-zero: 13458 of 13458
+emb_train_opp: sha256 of the 986542 rows outside the holdout pool 78ba3a296952880d0e642fb95db32042a5527eb2228145396281481e1606aedd | holdout-pool rows non-zero: 13458 of 13458
+=== 11-11 21:05:50 encoder scores (simho)
+checkpoint best.pth epoch 13 tag nnwc
+[     1s] labelled candidates 6452 variant w
+[     2s] labelled pass holdout 13458
+[    10s] question pass holdout 9200 profiles
+[    10s] saved
+=== 11-11 21:06:04 NB scores of the holdout opponent sides
+[    37s] profiles B 332377 games
+[    41s] scored holdout B 6802
+[    75s] profiles W 337667 games
+[    78s] scored holdout W 6656
+[    79s] saved
+=== 11-11 21:07:24 NB question profiles of the holdout questions against pool B
+[     4s] profiles 3680 question games 45628
+[    32s] tokens + profiles B 22713 games
+[    32s]   scored 1000 / 362748
+[    40s]   scored 51000 / 362748
+[    48s]   scored 101000 / 362748
+[    56s]   scored 151000 / 362748
+[    65s]   scored 201000 / 362748
+[    74s]   scored 251000 / 362748
+[    82s]   scored 301000 / 362748
+[    92s]   scored 351000 / 362748
+[   122s] tokens + profiles W 22915 games
+[   122s]   scored 1000 / 363859
+[   130s]   scored 51000 / 363859
+[   138s]   scored 101000 / 363859
+[   146s]   scored 151000 / 363859
+[   154s]   scored 201000 / 363859
+[   163s]   scored 251000 / 363859
+[   171s]   scored 301000 / 363859
+[   179s]   scored 351000 / 363859
+[   181s] saved
+=== 11-11 21:10:27 calibrated identity model applied (no fitting)
+applying s15_model_idc_sim.json (fitted with the validation gallery); no fitting here
+wrote idc_simho_lab_holdout.npz: 13458 sides | mean P(nobody) 0.341 | share top p > 0.5: 0.248, > 0.9: 0.090
+=== 11-11 21:10:32 THE holdout scoring
+=== 11-11 21:11:12 done

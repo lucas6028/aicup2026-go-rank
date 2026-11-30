@@ -1,0 +1,8 @@
+questions 5141, per level [559, 465, 555, 698, 373, 471, 481, 463, 521, 555]
+features (per-question means)              argmax expscore
+always A                                    0.174        -
+all 12                                      0.300    0.310   (3 CV seeds: 0.299 0.303 0.297)
+line1, line2, dist, far                     0.290    0.304   (3 CV seeds: 0.290 0.292 0.290)
+length only                                 0.180    0.202   (3 CV seeds: 0.182 0.180 0.177)
+all but length                              0.299    0.308   (3 CV seeds: 0.296 0.301 0.299)
+all but orientation (quad_*)                0.299    0.308   (3 CV seeds: 0.297 0.300 0.299)

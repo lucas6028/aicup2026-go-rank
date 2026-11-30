@@ -1,0 +1,17 @@
+Spearman(moves, true level) = -0.092
+Spearman(moves, model answer) = -0.316
+
+median moves per TRUE level:
+  D 234  C 234  B 232  A 229  1D 227  2D 227  3D 224  4D 218  5D 216  6D 210
+median moves per MODEL answer:
+  D 247  C 230  B 241  A 224  1D 244  2D 232  3D 211  4D 205  5D 225  6D 182
+
+by game length: share of games, model accuracy, share answered D / 6D
+             games  acc  ans_D  ans_6D
+bin                                   
+(0, 100]        20 0.10   0.05    0.60
+(100, 150]    2248 0.21   0.06    0.46
+(150, 200]    4520 0.24   0.09    0.29
+(200, 250]    6616 0.24   0.20    0.13
+(250, 300]    5615 0.23   0.25    0.10
+(300, 1000]    848 0.22   0.24    0.12

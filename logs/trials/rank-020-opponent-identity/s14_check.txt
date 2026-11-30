@@ -1,0 +1,13 @@
+﻿
+dev draws 0-7: stack 0.6797  pipeline 0.7443  difference +0.0646 +/- 0.0081 (paired player bootstrap, 1000 resamples)
+questions better 0.207  worse 0.100  same 0.694
+candidate_20261111_ens_nbq_stack_x_A.csv: 800 rows / columns / order / labels OK: True; 40 per level per split: True; s
+ha256 b5817634fd684eeb
+    vs S009 (frozen L1 stack): differs on 0.295 of all questions, public 0.305 (122 of 400; by >= 2 levels 24)
+    vs S010 (leaderboard entry): differs on 0.309 of all questions, public 0.323 (129 of 400; by >= 2 levels 26)
+candidate_20261111_ens_nbq_stack_x_AB.csv: 800 rows / columns / order / labels OK: True; 40 per level per split: True; 
+sha256 c694d49e9a824c22
+    vs S009 (frozen L1 stack): differs on 0.294 of all questions, public 0.312 (125 of 400; by >= 2 levels 25)
+    vs S010 (leaderboard entry): differs on 0.307 of all questions, public 0.330 (132 of 400; by >= 2 levels 27)
+
+

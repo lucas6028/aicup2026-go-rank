@@ -1,0 +1,8 @@
+seq_val_a alone, all 6452 classes: top-1 0.1317
+seq_val_b alone, all 6452 classes: top-1 0.0487
+held-out queries 28045 | true player among the 50 candidates 0.8244 | report half: 13587 queries
+CNN (d20 + w192) alone:            top-1 0.4198
+CNN + NB (beta 0.045):              top-1 0.4450
+run 0: CNN + seq (gamma 0.20): top-1 0.4170 | CNN + NB + seq (gamma 0.00): top-1 0.4450 (+0.0000 over CNN + NB)
+run 1: CNN + seq (gamma 0.00): top-1 0.4198 | CNN + NB + seq (gamma 0.00): top-1 0.4450 (+0.0000 over CNN + NB)
+both runs averaged: CNN + NB + seq (gamma 0.00): top-1 0.4450 (+0.0000 over CNN + NB)

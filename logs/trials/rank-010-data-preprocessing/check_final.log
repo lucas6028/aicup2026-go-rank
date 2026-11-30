@@ -1,0 +1,6 @@
+train renderer vs tutorial parser: 2000 games, 0 mismatches
+test renderer vs tutorial parser: 1000 games (500 HD[1]), 0 mismatches
+train_moves.npy == Task1 moves.bin: True | metadata == Task1 index.csv: True
+rank-007 game refs resolving to the wrong player or colour: 0
+CHECK PASS
+exit 0 elapsed 374 s

@@ -1,0 +1,38 @@
+held-out questions 600 (players disjoint), mean games 12.0  test mean games 12.5  [4s]
+  20,000 games [5s]
+  220,000 games [19s]
+  420,000 games [32s]
+  620,000 games [45s]
+  820,000 games [57s]
+features done [69s]
+
+=== B. player overlap (Task1 NB, weights op4 bg4 rs2 ln1 sf2, vs 8007 training players) ===
+(a) held-out games, true player in gallery: top-1 player acc 0.295
+    z(top1) 10%=  3.93 25%=  4.23 50%=  4.75 75%=  5.71 90%=  7.10
+    gap     10%=  0.37 25%=  0.93 50%=  2.04 75%=  5.58 90%= 12.40
+(b) true player masked out:
+    z(top1) 10%=  3.85 25%=  4.13 50%=  4.55 75%=  5.29 90%=  6.13
+    gap     10%=  0.36 25%=  0.80 50%=  1.68 75%=  3.32 90%=  5.60
+TEST (800 questions):
+    z(top1) 10%=  3.87 25%=  4.12 50%=  4.57 75%=  5.34 90%=  6.18
+    gap     10%=  0.30 25%=  0.71 50%=  1.74 75%=  3.60 90%=  5.73
+test questions with gap above the 99th pct of (b) [11.63]: 10 / 800   (a) above it: 0.117
+copy rank of top-1 player: (a) 0.4422   (b, player unseen) 0.2265
+  (b) median rank of top-5 style neighbours: 0.2333
+  (b) median rank of top-20 style neighbours: 0.2323
+  (b) median rank of top-50 style neighbours: 0.2267
+test: distinct top-1 players 194; their ranks [33, 37, 12, 3, 293, 108, 75, 128, 47, 64]
+
+=== C. Naive Bayes with the 10 ranks as candidates (held-out players never seen) ===
+reference: always predict 'A' -> 0.1736; uniform truth here
+  op                           score 0.2926   exact 0.200
+  bg                           score 0.3162   exact 0.208
+  rs                           score 0.3106   exact 0.203
+  ln                           score 0.2405   exact 0.170
+  sf                           score 0.3143   exact 0.215
+  len                          score 0.2360   exact 0.167
+  task1 weights                score 0.3391   exact 0.230
+  all equal                    score 0.3046   exact 0.197
+  style only (rs ln sf len)    score 0.3064   exact 0.208
+
+total 80s

@@ -1,0 +1,19 @@
+C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-026-stack-test-shift\diag3.py:33: RuntimeWarning: Mean of empty slice
+  row.append('[%.2f,%.2f) A-s %+.2f | %+.2f+-%.2f (q %d)  comb-s %+.2f | %+.2f' % (lo, hi, Ed[aa].mean(), Et[bb].mean(),
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\numpy\_core\_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\numpy\_core\_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\numpy\_core\_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-026-stack-test-shift\diag3.py:34: RuntimeWarning: Mean of empty slice
+  Et[bb].std() / np.sqrt(max(bb.sum(), 1)), b.sum(), Cd[a].mean(), Ct[b].mean()))
+A - stack (A spread >= 4) and stack x A - stack (all questions), by size and last-move share; dev | test
+  n= 5  [0.00,0.45) A-s +0.04 | -0.26+-0.17 (q 78)  comb-s +0.02 | -0.02   ||   [0.45,0.55) A-s +nan | +nan+-nan (q 0)  comb-s +nan | +nan   ||   [0.55,1.01) A-s +0.04 | -0.24+-0.14 (q 122)  comb-s +0.04 | -0.07
+  n=10  [0.00,0.45) A-s -0.02 | +0.31+-0.12 (q 71)  comb-s +0.00 | +0.12   ||   [0.45,0.55) A-s +0.03 | -0.11+-0.14 (q 35)  comb-s +0.01 | -0.12   ||   [0.55,1.01) A-s -0.04 | -0.37+-0.09 (q 94)  comb-s -0.02 | -0.18
+  n=15  [0.00,0.45) A-s +0.00 | +0.16+-0.08 (q 60)  comb-s +0.01 | +0.05   ||   [0.45,0.55) A-s -0.03 | +0.09+-0.08 (q 55)  comb-s -0.01 | +0.02   ||   [0.55,1.01) A-s -0.01 | -0.00+-0.08 (q 85)  comb-s -0.01 | -0.03
+  n=20  [0.00,0.45) A-s -0.04 | +0.04+-0.09 (q 51)  comb-s -0.01 | +0.00   ||   [0.45,0.55) A-s +0.00 | +0.09+-0.08 (q 56)  comb-s -0.01 | +0.05   ||   [0.55,1.01) A-s -0.02 | +0.02+-0.08 (q 93)  comb-s -0.01 | -0.00
+  dev: slope of A - stack on (last share - 0.5), sizes as factors: -0.00 +- 0.08 levels per unit share (naive SE; dev questions repeat players)
+  test: slope of A - stack on (last share - 0.5), sizes as factors: -0.74 +- 0.16 levels per unit share (naive SE; dev questions repeat players)

@@ -1,0 +1,18 @@
+val players per level: {'D': 45, 'C': 51, 'B': 54, 'A': 97, '1D': 40, '2D': 40, '3D': 42, '4D': 50, '5D': 48, '6D': 48}
+players: train 7492, val 515
+games by split: {'train': 894359, 'val': 105641}
+drops by reason: {}
+val questions: 515, per level {'D': 45, 'C': 51, 'B': 54, 'A': 97, '1D': 40, '2D': 40, '3D': 42, '4D': 50, '5D': 48, '6D': 48}, mean games 12.31
+split  train    val  val share
+level                         
+D      89499  10501      0.105
+C      89785  10215      0.102
+B      89762  10238      0.102
+A      89824  10176      0.102
+1D     86858  13142      0.131
+2D     89647  10353      0.104
+3D     89969  10031      0.100
+4D     89633  10367      0.104
+5D     89628  10372      0.104
+6D     89754  10246      0.102
+asserts passed: no player and no move sequence is in both train and val

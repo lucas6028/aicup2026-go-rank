@@ -1,0 +1,8 @@
+[     6s] config(s) ['xho'] stage ex | pool B [909840] | tag '_r31s2' fit 'r31s2' runs [['sid_xho_d20_sym', 'sid_xho_w192_sym']]
+GUARD ok: xho: all 7361 classes are gallery players
+GUARD ok: xho: part holdout has zero classes
+GUARD ok: xho ex: the exemplars are games of gallery players only (841672 games)
+GUARD ok: xho ex holdout: no query game is among the exemplars
+[   533s] wrote data\oppid\xho\ex_lab_holdout_r31s2.npz {'rows': (13458,), 'idx': (13458, 50), 'ex': (13458, 50, 2), 'names': (2,)}
+[   533s] xho ex holdout: 13458 sides, mean max-cosine of the first candidate 0.660, of the others 0.521
+[   534s] done

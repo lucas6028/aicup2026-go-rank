@@ -1,0 +1,4 @@
+dev            plain: corr 0.966, >2.5 apart 0.003, xent(stack, A) 1.8319, |level gap| 0.595 || with profiles: corr 0.967, >2.5 apart 0.004, xent 1.9029, |level gap| 0.583 | A strong on 0.90 | questions the profiles move by > 0.5 nat: 0.53
+test           plain: corr 0.958, >2.5 apart 0.009, xent(stack, A) 1.9644, |level gap| 0.684 || with profiles: corr 0.957, >2.5 apart 0.012, xent 2.0390, |level gap| 0.676 | A strong on 0.86 | questions the profiles move by > 0.5 nat: 0.52
+test public    plain: corr 0.964, >2.5 apart 0.006, xent(stack, A) 1.9821, |level gap| 0.649 || with profiles: corr 0.964, >2.5 apart 0.009, xent 2.0682, |level gap| 0.635 | A strong on 0.86 | questions the profiles move by > 0.5 nat: 0.54
+test private   plain: corr 0.953, >2.5 apart 0.012, xent(stack, A) 1.9466, |level gap| 0.719 || with profiles: corr 0.951, >2.5 apart 0.015, xent 2.0098, |level gap| 0.717 | A strong on 0.86 | questions the profiles move by > 0.5 nat: 0.49

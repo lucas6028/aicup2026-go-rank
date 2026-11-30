@@ -1,0 +1,15 @@
+=== refit.sh final TAG=d20dry MEMBER=permove_d20dry [2026-11-16 14:00:23]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-028-permove-d20/post/build_final.py d20dry permove_d20dry
+members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz', 'data/preds/permove/permove_d20dry_{split}.npz']
+members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz', 'data/preds/permove/permove_d20dry_opp_{split}.npz']
+members of spread8: ['data/humansl/humansl_{split}.npz', 'data/engine8/engine8_{split}_moves.npz', 'data/preds/cnn_v2/cnn_v2_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+final l1_ord_tau_full_d20dry: lambda 0.0001 alpha 0.04 F=99, fitted on 156000 rows of 909 players -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\stack\final_l1_ord_tau_full_d20dry.npz
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-028-permove-d20\candidates\candidate_l1_ord_tau_full_d20dry.csv (800 rows, sample order; 40 per level per split). Test-vs-dev feature shift |z|>0.2: [('engine8:own_n_scored', -0.21), ('engine8:opp_n_scored', -0.2)]
+manifest check OK: frozen records unchanged, added ['data/preds/permove/permove_d20dry_opp_{split}.npz', 'data/preds/permove/permove_d20dry_{split}.npz']
+lambda 0.0001 alpha 0.0352 (frozen: lambda 1e-04 alpha 0.0352) | 262 s
+OUT   data\stack\final_l1_ord_tau_full_d20dry.npz sha256 b62623bfbafd83815585ea95172a5adde07f3e121419a861543e9dc511fba66b
+OUT   data\stack\test_qlogp_d20dry.npz sha256 9218c462edb7f7fe665604d76b859482bf5fe92c3f451f149abfdb3606ff9684
+OUT   logs\trials\rank-028-permove-d20\candidates\candidate_l1_ord_tau_full_d20dry.csv sha256 97a3aa749e81367562827a69bf910003480347de5374d34c7d2291a5db85e587
+--- final: exit 0, 269 s [2026-11-16 14:04:52]

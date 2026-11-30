@@ -1,0 +1,20 @@
+﻿
+28045 held-out games; encoder top-1 0.3881, NB top-1 0.2148 (among 6452 classes)
+training games of the true player (all colours) | queries | encoder top-1 | truth in encoder top-50
+   [   5,   10)      174   0.006   0.207
+   [  10,   20)      825   0.024   0.303
+   [  20,   40)     1706   0.081   0.450
+   [  40,   80)     2330   0.141   0.613
+   [  80,  160)     4094   0.280   0.763
+   [ 160,  400)     9875   0.421   0.862
+   [ 400, 5000)     9027   0.564   0.925
+training games of the true player in the QUERY colour | queries | NB top-1
+   [   0,    5)      263   0.030
+   [   5,   10)      767   0.069
+   [  10,   20)     1683   0.088
+   [  20,   40)     2269   0.120
+   [  40,   80)     4000   0.146
+   [  80,  160)     7121   0.200
+   [ 160, 5000)    11942   0.296
+
+

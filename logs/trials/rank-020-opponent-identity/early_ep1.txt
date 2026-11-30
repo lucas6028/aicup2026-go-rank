@@ -1,0 +1,111 @@
+[02:36:43]   717312 / 752182  (712 sides/s)
+[02:37:40] done
+[02:39:39] checkpoint epoch 1 step 2617
+[02:40:20] test_own: 10000 sides
+[02:40:30]   512 / 10000  (62 sides/s)
+[02:40:44] test_opp: 10000 sides
+[02:40:45]   512 / 10000  (619 sides/s)
+[02:40:58] done
+checkpoint last_ep1_backup.pth epoch 1 tag nnw_ep1
+[    43s] labelled candidates 6452 variant w
+[   170s] labelled pass calib 11490
+[   171s] labelled pass dev 14085
+[   207s] labelled pass poolB 726607
+[   265s] question pass gsim 8000 profiles
+[   317s] question pass calib 8000 profiles
+[   369s] question pass dev 7600 profiles
+[   369s] saved
+checkpoint last_ep1_backup.pth epoch 1 tag nnw_ep1
+[    43s] labelled candidates 6452 variant w
+[    56s] labelled pass test 10000
+[    90s] question pass test 800 profiles
+[    90s] saved
+top labelled score, opponent sides of encoder-TRAINING games: median 8.462 p90 10.482 | of encoder HELD-OUT games (28045): median 8.452 p90 10.472
+  A: a 0.18 c0   1.3  log-posterior gain per game at the true level +0.1453  mean p_none 0.077  mean top p 0.102
+  A: a 0.18 c0   1.5  log-posterior gain per game at the true level +0.1447  mean p_none 0.097  mean top p 0.100
+  A: a 0.18 c0   1.8  log-posterior gain per game at the true level +0.1439  mean p_none 0.121  mean top p 0.098
+  A: a 0.18 c0   2.0  log-posterior gain per game at the true level +0.1428  mean p_none 0.150  mean top p 0.094
+  A: a 0.18 c0   2.3  log-posterior gain per game at the true level +0.1411  mean p_none 0.185  mean top p 0.091
+  A: a 0.36 c0   2.5  log-posterior gain per game at the true level +0.1525  mean p_none 0.077  mean top p 0.136
+  A: a 0.36 c0   3.0  log-posterior gain per game at the true level +0.1515  mean p_none 0.121  mean top p 0.130
+  A: a 0.36 c0   3.5  log-posterior gain per game at the true level +0.1491  mean p_none 0.184  mean top p 0.121
+  A: a 0.36 c0   4.0  log-posterior gain per game at the true level +0.1441  mean p_none 0.269  mean top p 0.109
+  A: a 0.36 c0   4.5  log-posterior gain per game at the true level +0.1349  mean p_none 0.376  mean top p 0.093
+  A: a 0.71 c0   5.0  log-posterior gain per game at the true level +0.1619  mean p_none 0.078  mean top p 0.223
+  A: a 0.71 c0   6.0  log-posterior gain per game at the true level +0.1605  mean p_none 0.181  mean top p 0.201
+  A: a 0.71 c0   7.0  log-posterior gain per game at the true level +0.1505  mean p_none 0.358  mean top p 0.162
+  A: a 0.71 c0   8.0  log-posterior gain per game at the true level +0.1244  mean p_none 0.579  mean top p 0.111
+  A: a 0.71 c0   9.0  log-posterior gain per game at the true level +0.0850  mean p_none 0.772  mean top p 0.064
+  A: a 1.07 c0   7.5  log-posterior gain per game at the true level +0.1591  mean p_none 0.080  mean top p 0.316
+  A: a 1.07 c0   9.0  log-posterior gain per game at the true level +0.1566  mean p_none 0.248  mean top p 0.269
+  A: a 1.07 c0  10.5  log-posterior gain per game at the true level +0.1352  mean p_none 0.530  mean top p 0.182
+  A: a 1.07 c0  12.0  log-posterior gain per game at the true level +0.0896  mean p_none 0.786  mean top p 0.094
+  A: a 1.07 c0  13.5  log-posterior gain per game at the true level +0.0431  mean p_none 0.925  mean top p 0.038
+  A: a 1.78 c0  12.6  log-posterior gain per game at the true level +0.1387  mean p_none 0.085  mean top p 0.474
+  A: a 1.78 c0  15.1  log-posterior gain per game at the true level +0.1313  mean p_none 0.360  mean top p 0.359
+  A: a 1.78 c0  17.6  log-posterior gain per game at the true level +0.0970  mean p_none 0.715  mean top p 0.185
+  A: a 1.78 c0  20.1  log-posterior gain per game at the true level +0.0513  mean p_none 0.911  mean top p 0.069
+  A: a 1.78 c0  22.6  log-posterior gain per game at the true level +0.0193  mean p_none 0.977  mean top p 0.021
+  A: a 2.85 c0  20.1  log-posterior gain per game at the true level +0.1160  mean p_none 0.093  mean top p 0.617
+  A: a 2.85 c0  24.1  log-posterior gain per game at the true level +0.1045  mean p_none 0.440  mean top p 0.418
+  A: a 2.85 c0  28.1  log-posterior gain per game at the true level +0.0702  mean p_none 0.790  mean top p 0.177
+  A: a 2.85 c0  32.1  log-posterior gain per game at the true level +0.0366  mean p_none 0.940  mean top p 0.057
+  A: a 2.85 c0  36.1  log-posterior gain per game at the true level +0.0134  mean p_none 0.984  mean top p 0.016
+[  460s] A chosen a 0.7128549846349586 c0 5.025277
+rho HD0 (rows target level, cols opponent level):
+ [[3.75 1.93 0.18 0.04 0.   0.   0.   0.   0.   0.  ]
+ [2.4  2.67 1.13 0.09 0.01 0.   0.   0.   0.   0.  ]
+ [1.63 1.82 2.56 1.   0.19 0.1  0.01 0.01 0.   0.  ]
+ [1.11 1.   1.84 2.58 1.07 0.57 0.3  0.04 0.01 0.01]
+ [0.73 0.78 1.08 2.45 1.75 1.63 0.74 0.12 0.02 0.02]
+ [0.48 0.74 0.88 1.46 1.77 2.43 1.61 0.44 0.06 0.05]
+ [0.3  0.6  0.84 0.67 1.29 2.18 2.43 1.75 0.46 0.28]
+ [0.1  0.39 0.62 0.62 1.1  1.28 2.02 3.27 1.93 0.72]
+ [0.02 0.27 0.48 0.42 1.21 0.78 1.33 2.52 4.05 2.63]
+ [0.01 0.06 0.12 0.3  1.4  0.76 1.32 1.61 3.44 6.57]]
+rho HD1, target black:
+ [[2.02 1.24 0.05 0.01 0.01 0.01 0.01 0.01 0.   0.  ]
+ [1.46 1.73 0.73 0.02 0.04 0.01 0.01 0.01 0.01 0.  ]
+ [1.04 1.29 2.07 0.8  0.48 0.1  0.04 0.02 0.01 0.01]
+ [0.87 0.66 1.51 2.57 1.59 2.18 0.06 0.08 0.02 0.01]
+ [0.46 0.56 1.84 1.82 2.21 3.58 2.08 0.34 0.13 0.03]
+ [0.38 1.06 1.11 1.86 2.16 2.46 3.41 1.42 0.26 0.03]
+ [0.3  0.78 1.26 1.39 2.51 1.9  3.47 3.75 1.06 0.06]
+ [0.2  0.5  1.56 0.84 1.95 1.29 2.31 5.08 4.18 0.98]
+ [0.03 0.42 1.6  0.64 2.11 0.72 2.74 2.21 4.37 5.12]
+ [0.01 0.1  0.25 2.67 1.55 2.09 1.95 3.52 4.82 6.58]]
+rho HD1, target white:
+ [[2.96 1.06 0.06 0.   0.01 0.01 0.02 0.01 0.01 0.01]
+ [1.82 2.03 0.81 0.   0.04 0.01 0.02 0.01 0.01 0.01]
+ [0.88 1.96 2.77 0.11 0.11 0.01 0.04 0.02 0.01 0.01]
+ [0.56 0.94 2.48 2.27 0.76 0.1  0.27 0.02 0.05 0.02]
+ [0.48 0.8  0.96 3.47 1.7  0.56 0.18 0.04 0.24 0.02]
+ [0.24 0.55 0.88 2.7  2.86 2.7  0.92 0.06 0.52 0.03]
+ [0.07 0.46 0.73 1.41 2.53 4.78 2.75 0.85 1.31 0.48]
+ [0.02 0.37 0.67 0.65 1.91 3.51 5.82 4.37 1.13 0.96]
+ [0.02 0.43 0.5  0.42 1.61 1.01 3.27 7.56 2.66 2.55]
+ [0.01 0.11 0.25 0.4  1.17 1.53 1.85 2.02 5.52 6.7 ]]
+[  466s] question-profile top score: median 17.397 sd 2.774 | fitted on calib
+    B fit: aq*sd 0.500 thr +1.00 sd -> calib question CE 12.8854
+    B fit: aq*sd 0.500 thr +2.00 sd -> calib question CE 8.7466
+    B fit: aq*sd 0.500 thr +3.00 sd -> calib question CE 6.1124
+    B fit: aq*sd 0.500 thr +4.50 sd -> calib question CE 3.8313
+    B fit: aq*sd 1.000 thr +1.00 sd -> calib question CE 10.1437
+    B fit: aq*sd 1.000 thr +2.00 sd -> calib question CE 4.9381
+    B fit: aq*sd 1.000 thr +3.00 sd -> calib question CE 2.8950
+    B fit: aq*sd 1.000 thr +4.50 sd -> calib question CE 2.1014
+    B fit: aq*sd 2.000 thr +1.00 sd -> calib question CE 7.8131
+    B fit: aq*sd 2.000 thr +2.00 sd -> calib question CE 2.6305
+    B fit: aq*sd 2.000 thr +3.00 sd -> calib question CE 2.1404
+    B fit: aq*sd 2.000 thr +4.50 sd -> calib question CE 2.2854
+    B fit: aq*sd 4.000 thr +1.00 sd -> calib question CE 7.1762
+    B fit: aq*sd 4.000 thr +2.00 sd -> calib question CE 2.1846
+    B fit: aq*sd 4.000 thr +3.00 sd -> calib question CE 2.2965
+    B fit: aq*sd 4.000 thr +4.50 sd -> calib question CE 2.3026
+    B fit: aq*sd 1.000 thr +4.50 sd -> calib question CE 2.1014
+    B fit: aq*sd 1.050 thr +4.50 sd -> calib question CE 2.0930
+Traceback (most recent call last):
+  File "C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-020-opponent-identity\s5_evidence.py", line 322, in <module>
+    # Label-free: the same frozen parameters and the same sim gallery applied to the 800 test questions
+                   ^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task2_Project\\logs\\trials\\rank-020-opponent-identity\\s5_params_nnw_ep1_sim.json'

@@ -1,0 +1,15 @@
+level probe on 28045 held-out own sides (512-d), wd 1e-3
+  seen players, other half of the players        top-1 0.257 | within one level 0.577 | CE 1.9098 (prior alone 2.3024) | mean |error| 1.55 levels
+  calib players (never seen), own sides          top-1 0.252 | within one level 0.586 | CE 1.8900 (prior alone 2.3035) | mean |error| 1.51 levels
+check: sum_b rho[c, t, b] P(b | c) should be 1: min 0.862 max 1.076 (conditions 0-2)
+calib, draws 0-7: stack alone CE 1.0853 score 0.6749
+  tau 0.00: stack x A CE 0.8593 score 0.7589 | halves CE 0.8576 / 0.8612 | stack x probe only (no identity) CE 1.0853 score 0.6749
+  tau 0.25: stack x A CE 0.8717 score 0.7576 | halves CE 0.8708 / 0.8727 | stack x probe only (no identity) CE 1.0772 score 0.6782
+  tau 0.50: stack x A CE 0.8961 score 0.7521 | halves CE 0.8948 / 0.8976 | stack x probe only (no identity) CE 1.1087 score 0.6767
+  tau 0.75: stack x A CE 0.9301 score 0.7459 | halves CE 0.9274 / 0.9330 | stack x probe only (no identity) CE 1.1611 score 0.6751
+  tau 1.00: stack x A CE 0.9706 score 0.7440 | halves CE 0.9660 / 0.9757 | stack x probe only (no identity) CE 1.2251 score 0.6716
+  tau 1.25: stack x A CE 1.0149 score 0.7371 | halves CE 1.0078 / 1.0227 | stack x probe only (no identity) CE 1.2957 score 0.6708
+  tau 1.50: stack x A CE 1.0608 score 0.7326 | halves CE 1.0509 / 1.0717 | stack x probe only (no identity) CE 1.3699 score 0.6701
+  tau 2.00: stack x A CE 1.1523 score 0.7297 | halves CE 1.1358 / 1.1705 | stack x probe only (no identity) CE 1.5214 score 0.6642
+tau chosen on half 1: 0.00 -> half 2 CE 0.8612 (tau 0: 0.8612) | chosen on half 2: 0.00 -> half 1 CE 0.8576 (tau 0: 0.8576)
+tau on all of calib: 0.00

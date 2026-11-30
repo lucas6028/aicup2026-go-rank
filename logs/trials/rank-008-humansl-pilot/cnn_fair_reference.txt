@@ -1,0 +1,2 @@
+rank-003 val CNN logprob-argmax   raw 0.5016 (9.9 games/q)  reweighted to pilot mix 0.5333 (12.45 games/q)
+rank-003 val CNN logprob-balanced raw 0.5363 (9.9 games/q)  reweighted to pilot mix 0.5542 (12.45 games/q)

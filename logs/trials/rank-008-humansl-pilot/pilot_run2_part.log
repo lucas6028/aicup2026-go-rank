@@ -1,0 +1,7 @@
+400 questions, 4980 games, 12 profiles, up to 20 moves/game -> 1195200 evaluations
+  20000/1195200 evals  206 s  97 evals/s
+  chunk 1/40 saved: 30000/1195200 evals, 330 s, 91 evals/s this run
+  40000/1195200 evals  461 s  87 evals/s
+  60000/1195200 evals  720 s  83 evals/s
+  chunk 2/40 saved: 60000/1195200 evals, 736 s, 81 evals/s this run
+exit=1

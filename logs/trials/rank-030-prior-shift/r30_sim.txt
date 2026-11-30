@@ -1,0 +1,8 @@
+  sets drawn from dev   with true lam 0.0: lambda-hat 0.00 (sd 0.00) | uniform prior 0.7815 | rule 0.7815 (+0.0000) | true lam 0.7815
+  sets drawn from dev   with true lam 0.5: lambda-hat 0.21 (sd 0.31) | uniform prior 0.7830 | rule 0.7838 (+0.0008) | true lam 0.7856
+  sets drawn from dev   with true lam 1.0: lambda-hat 0.88 (sd 0.33) | uniform prior 0.7821 | rule 0.7872 (+0.0051) | true lam 0.7878
+  sets drawn from dev   with true lam 1.5: lambda-hat 1.43 (sd 0.25) | uniform prior 0.7833 | rule 0.7956 (+0.0124) | true lam 0.7960
+  sets drawn from calib with true lam 0.0: lambda-hat 0.02 (sd 0.11) | uniform prior 0.7748 | rule 0.7748 (-0.0000) | true lam 0.7748
+  sets drawn from calib with true lam 0.5: lambda-hat 0.42 (sd 0.35) | uniform prior 0.7746 | rule 0.7772 (+0.0026) | true lam 0.7770
+  sets drawn from calib with true lam 1.0: lambda-hat 1.08 (sd 0.24) | uniform prior 0.7746 | rule 0.7861 (+0.0115) | true lam 0.7869
+  sets drawn from calib with true lam 1.5: lambda-hat 1.61 (sd 0.22) | uniform prior 0.7737 | rule 0.7958 (+0.0221) | true lam 0.7961

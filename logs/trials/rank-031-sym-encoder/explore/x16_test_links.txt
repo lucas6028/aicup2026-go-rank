@@ -1,0 +1,44 @@
+train columns: ['gid', 'level', 'player_id', 'color', 'n_moves', 'start', 'hd', 'y']
+players 8007 | not classes of the leave-dev-out encoder 658
+dev-side reference: 509 players (501 with an other-colour draw)
+  same player, same colour   cosine quantiles 1/5/25/50/75/95/99%: [0.419 0.554 0.693 0.781 0.849 0.914 0.95 ]
+  same player, other colour  : [0.18  0.233 0.366 0.473 0.55  0.663 0.737]
+  nearest DIFFERENT player among 509 draws (same-colour pool): [0.394 0.453 0.528 0.59  0.668 0.752 0.798]
+  nearest DIFFERENT player (other-colour pool): [0.398 0.431 0.516 0.587 0.659 0.741 0.789]
+  the true same-colour partner is the nearest of 509: 0.904 | other colour: 0.220
+test: 800 questions | nearest other question, cosine quantiles: [0.427 0.478 0.563 0.628 0.698 0.804 0.929]
+  threshold 0.798: 45 test questions have a neighbour above it (36 mutual) | dev: same colour 0.444, other colour 0.004 of true pairs above, 0.0118 of players with a different player above
+  threshold 0.852: 19 test questions have a neighbour above it (16 mutual) | dev: same colour 0.242, other colour 0.000 of true pairs above, 0.0020 of players with a different player above
+  threshold 0.781: 67 test questions have a neighbour above it (54 mutual) | dev: same colour 0.501, other colour 0.004 of true pairs above, 0.0157 of players with a different player above
+  threshold 0.473: 764 test questions have a neighbour above it (322 mutual) | dev: same colour 0.976, other colour 0.501 of true pairs above, 0.8998 of players with a different player above
+top test pairs: question, neighbour, cosine, colours, sizes, mutual
+  priv_q_0268 pub_q_0174 0.942 BB 20 15 mutual
+  pub_q_0174 priv_q_0268 0.942 BB 15 20 mutual
+  priv_q_0088 priv_q_0392 0.940 BB 15 20 mutual
+  priv_q_0392 priv_q_0088 0.940 BB 20 15 mutual
+  pub_q_0021 pub_q_0164 0.934 BB 15 10 mutual
+  pub_q_0164 pub_q_0021 0.934 BB 10 15 mutual
+  pub_q_0393 pub_q_0299 0.931 BB 15 10 mutual
+  pub_q_0299 pub_q_0393 0.931 BB 10 15 mutual
+  pub_q_0320 priv_q_0088 0.929 BB 10 15 
+  pub_q_0258 pub_q_0229 0.927 BB  5  5 mutual
+  pub_q_0229 pub_q_0258 0.927 BB  5  5 mutual
+  pub_q_0148 pub_q_0304 0.902 BB 10 10 mutual
+  pub_q_0304 pub_q_0148 0.902 BB 10 10 mutual
+  priv_q_0043 pub_q_0258 0.894 BB  5  5 
+  pub_q_0101 pub_q_0227 0.882 WW 10 15 mutual
+  pub_q_0227 pub_q_0101 0.882 WW 15 10 mutual
+  priv_q_0255 pub_q_0229 0.868 BB  5  5 
+  pub_q_0082 priv_q_0373 0.861 WW 15 10 mutual
+  priv_q_0373 pub_q_0082 0.861 WW 10 15 mutual
+  pub_q_0198 pub_q_0101 0.851 WW 20 10 
+  pub_q_0235 priv_q_0048 0.847 BB 10  5 mutual
+  priv_q_0048 pub_q_0235 0.847 BB  5 10 mutual
+  priv_q_0130 priv_q_0161 0.841 BB 10  5 mutual
+  priv_q_0161 priv_q_0130 0.841 BB  5 10 mutual
+  priv_q_0336 pub_q_0021 0.839 BB 20 15 
+  priv_q_0316 priv_q_0193 0.831 WW 15  5 mutual
+  priv_q_0193 priv_q_0316 0.831 WW  5 15 mutual
+  priv_q_0250 priv_q_0392 0.831 BB 15 20 
+  priv_q_0090 pub_q_0080 0.829 BB 20  5 mutual
+  pub_q_0080 priv_q_0090 0.829 BB  5 20 mutual

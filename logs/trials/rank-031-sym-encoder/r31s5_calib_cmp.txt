@@ -1,0 +1,8 @@
+calib, draws 0-7 | reference: mean(e2dp, r31s2) | candidate: mean(e2dp, r31s5)
+  in-sample weights: reference 0.7794 (CE 0.7732) | candidate 0.7783 (CE 0.7723) | paired -0.0012 +- 0.0012
+  2-fold by player:  reference 0.7787 | candidate 0.7770 | paired -0.0017 +- 0.0012
+GATE (2-fold paired >= 2 paired SE and in-sample paired > 0): FAIL
+calib, draws 0-7 | reference: mean(r31s2) | candidate: mean(r31s5)
+  in-sample weights: reference 0.7778 (CE 0.7733) | candidate 0.7773 (CE 0.7719) | paired -0.0006 +- 0.0017
+  2-fold by player:  reference 0.7772 | candidate 0.7755 | paired -0.0017 +- 0.0016
+GATE (2-fold paired >= 2 paired SE and in-sample paired > 0): FAIL

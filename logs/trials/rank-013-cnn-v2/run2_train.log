@@ -1,0 +1,285 @@
+[11:55:39] args {"out": "/kaggle/working/run", "data_dir": "/tmp/t2/data", "meta_dir": "/tmp/t2/data", "hd_csv": "data/train_hd.csv", "player_frac": 1.0, "ival_frac": 0.05, "ival_max_games": 20000, "seed": 1, "batch": 256, "lr": 0.001, "wd": 0.05, "smooth": 0.1, "ch": 256, "blocks": 10, "warmup": 600, "measure_at": 300, "max_epochs": 20.0, "budget_h": 5.3, "hard_stop_h": 5.5, "dp": 0, "exclude_csv": "data/calib_players.csv", "split_seed": 2026, "expect_train_gids": "data/ref_train_gids.npy", "init_ckpt": null, "dry_run": false}
+[11:55:39] device Tesla T4 | torch 2.11.0+cu130
+[11:55:42] EXCLUDE: 400 players from data/calib_players.csv join ival (27 overlap with the 350-player 5% ival slice)
+[11:55:43] HD: train_v2 games by hd (0, 1, >=2): {0: 633705, 1: 140750, 2: 29744}; HD>=2 games are left out of training and ival
+[11:55:43] LEAK GUARD: train games 665715, players 6239 | dev+holdout players 1015 | player overlap 0 | move-sequence (h64) overlap 0
+[11:55:45] LEAK GUARD: evalkit.assert_no_leak(train gids, dev) and (.., holdout) passed; train gids are a subset of evalkit.train_gids(): True
+[11:55:45] EXCLUDE GUARD: 0 of the 400 excluded players have games among the 665715 training gids
+[11:55:45] SAME-SET GUARD: training gids identical to data/ref_train_gids.npy (665715 gids): True
+[11:55:45] train: 665715 games, 6239 players | ival: 20000 games of 708 players (723 in the full slice) | HD plane: True
+[11:55:45] train games per level: {'D': 70096, 'C': 68695, 'B': 69697, 'A': 72744, '1D': 62676, '2D': 67819, '3D': 63477, '4D': 63142, '5D': 64067, '6D': 63302}
+[11:55:46] model {'cin': 260, 'ch': 256, 'blocks': 10, 'head': 64, 'hidden': 256, 'drop': 0.3, 'ncls': 10} | params 12.46M | fp16 autocast True | channels_last True | GPUs used 1
+[11:57:11] ep 1 step 200/52000 loss 2.3134 acc 0.119 lr 3.35e-04 scale 65536 | 1.5 min
+[11:57:49] SPEED 2.53 steps/s = 648 games/s | epoch 2600 steps = 17.1 min (+ival 0.2 min) | max_mem 2.21 GB | budget left 5.26 h -> total steps 47786 = 18.38 epochs
+[11:58:29] ep 1 step 400/47786 loss 2.2574 acc 0.142 lr 6.68e-04 scale 65536 | 2.8 min
+[11:59:48] ep 1 step 600/47786 loss 2.2110 acc 0.166 lr 1.00e-03 scale 65536 | 4.1 min
+[12:01:07] ep 1 step 800/47786 loss 2.1815 acc 0.177 lr 1.00e-03 scale 65536 | 5.5 min
+[12:02:26] ep 1 step 1000/47786 loss 2.1691 acc 0.186 lr 1.00e-03 scale 65536 | 6.8 min
+[12:03:45] ep 1 step 1200/47786 loss 2.1592 acc 0.187 lr 1.00e-03 scale 65536 | 8.1 min
+[12:05:04] ep 1 step 1400/47786 loss 2.1493 acc 0.193 lr 9.99e-04 scale 65536 | 9.4 min
+[12:06:23] ep 1 step 1600/47786 loss 2.1398 acc 0.195 lr 9.99e-04 scale 65536 | 10.7 min
+[12:07:41] ep 1 step 1800/47786 loss 2.1338 acc 0.198 lr 9.98e-04 scale 65536 | 12.0 min
+[12:08:59] ep 1 step 2000/47786 loss 2.1325 acc 0.198 lr 9.98e-04 scale 131072 | 13.3 min
+[12:10:19] ep 1 step 2200/47786 loss 2.1201 acc 0.206 lr 9.97e-04 scale 131072 | 14.7 min
+[12:11:38] ep 1 step 2400/47786 loss 2.1177 acc 0.203 lr 9.96e-04 scale 131072 | 16.0 min
+[12:12:57] ep 1 step 2600/47786 loss 2.1136 acc 0.206 lr 9.96e-04 scale 131072 | 17.3 min
+[12:13:08] EPOCH 1 (step 2600 = 1.00 epochs): ival nll 2.1003 acc 0.1777 player_score 0.3312 (1343 groups) | epoch 17.1 min, ival 0.2 min
+[12:13:08]   new best ival nll -> best.pth
+[12:14:26] ep 2 step 2800/47786 loss 2.1107 acc 0.206 lr 9.95e-04 scale 131072 | 18.8 min
+[12:15:46] ep 2 step 3000/47786 loss 2.1015 acc 0.212 lr 9.94e-04 scale 131072 | 20.1 min
+[12:17:04] ep 2 step 3200/47786 loss 2.1046 acc 0.210 lr 9.93e-04 scale 131072 | 21.4 min
+[12:18:23] ep 2 step 3400/47786 loss 2.0997 acc 0.211 lr 9.91e-04 scale 131072 | 22.7 min
+[12:19:41] ep 2 step 3600/47786 loss 2.0956 acc 0.212 lr 9.90e-04 scale 131072 | 24.0 min
+[12:20:59] ep 2 step 3800/47786 loss 2.0858 acc 0.217 lr 9.89e-04 scale 131072 | 25.3 min
+[12:22:18] ep 2 step 4000/47786 loss 2.0891 acc 0.216 lr 9.87e-04 scale 262144 | 26.6 min
+[12:23:37] ep 2 step 4200/47786 loss 2.0854 acc 0.220 lr 9.86e-04 scale 262144 | 28.0 min
+[12:24:56] ep 2 step 4400/47786 loss 2.0798 acc 0.218 lr 9.84e-04 scale 262144 | 29.3 min
+[12:26:15] ep 2 step 4600/47786 loss 2.0813 acc 0.220 lr 9.82e-04 scale 262144 | 30.6 min
+[12:27:34] ep 2 step 4800/47786 loss 2.0810 acc 0.216 lr 9.81e-04 scale 262144 | 31.9 min
+[12:28:53] ep 2 step 5000/47786 loss 2.0745 acc 0.220 lr 9.79e-04 scale 262144 | 33.2 min
+[12:30:11] ep 2 step 5200/47786 loss 2.0698 acc 0.221 lr 9.77e-04 scale 262144 | 34.5 min
+[12:30:22] EPOCH 2 (step 5200 = 2.00 epochs): ival nll 2.0421 acc 0.1968 player_score 0.3963 (1343 groups) | epoch 17.1 min, ival 0.2 min
+[12:30:22]   new best ival nll -> best.pth
+[12:31:41] ep 3 step 5400/47786 loss 2.0672 acc 0.222 lr 9.75e-04 scale 262144 | 36.0 min
+[12:33:00] ep 3 step 5600/47786 loss 2.0648 acc 0.224 lr 9.73e-04 scale 262144 | 37.3 min
+[12:34:18] ep 3 step 5800/47786 loss 2.0665 acc 0.225 lr 9.70e-04 scale 262144 | 38.6 min
+[12:35:36] ep 3 step 6000/47786 loss 2.0639 acc 0.226 lr 9.68e-04 scale 524288 | 40.0 min
+[12:36:55] ep 3 step 6200/47786 loss 2.0627 acc 0.226 lr 9.66e-04 scale 262144 | 41.3 min
+[12:38:13] ep 3 step 6400/47786 loss 2.0611 acc 0.226 lr 9.63e-04 scale 262144 | 42.6 min
+[12:39:32] ep 3 step 6600/47786 loss 2.0592 acc 0.228 lr 9.61e-04 scale 262144 | 43.9 min
+[12:40:50] ep 3 step 6800/47786 loss 2.0541 acc 0.230 lr 9.58e-04 scale 262144 | 45.2 min
+[12:42:09] ep 3 step 7000/47786 loss 2.0562 acc 0.231 lr 9.55e-04 scale 262144 | 46.5 min
+[12:43:27] ep 3 step 7200/47786 loss 2.0475 acc 0.229 lr 9.52e-04 scale 262144 | 47.8 min
+[12:44:46] ep 3 step 7400/47786 loss 2.0515 acc 0.230 lr 9.50e-04 scale 262144 | 49.1 min
+[12:46:04] ep 3 step 7600/47786 loss 2.0467 acc 0.232 lr 9.47e-04 scale 262144 | 50.4 min
+[12:47:22] ep 3 step 7800/47786 loss 2.0466 acc 0.229 lr 9.44e-04 scale 262144 | 51.7 min
+[12:47:33] EPOCH 3 (step 7800 = 3.00 epochs): ival nll 2.0898 acc 0.1824 player_score 0.3528 (1343 groups) | epoch 17.0 min, ival 0.2 min
+[12:48:51] ep 4 step 8000/47786 loss 2.0431 acc 0.235 lr 9.41e-04 scale 262144 | 53.2 min
+[12:50:09] ep 4 step 8200/47786 loss 2.0382 acc 0.237 lr 9.37e-04 scale 262144 | 54.5 min
+[12:51:28] ep 4 step 8400/47786 loss 2.0388 acc 0.237 lr 9.34e-04 scale 262144 | 55.8 min
+[12:52:45] ep 4 step 8600/47786 loss 2.0387 acc 0.236 lr 9.31e-04 scale 262144 | 57.1 min
+[12:54:03] ep 4 step 8800/47786 loss 2.0394 acc 0.235 lr 9.27e-04 scale 262144 | 58.4 min
+[12:55:21] ep 4 step 9000/47786 loss 2.0388 acc 0.235 lr 9.24e-04 scale 262144 | 59.7 min
+[12:56:39] ep 4 step 9200/47786 loss 2.0331 acc 0.237 lr 9.20e-04 scale 262144 | 61.0 min
+[12:57:57] ep 4 step 9400/47786 loss 2.0359 acc 0.238 lr 9.17e-04 scale 262144 | 62.3 min
+[12:59:15] ep 4 step 9600/47786 loss 2.0338 acc 0.239 lr 9.13e-04 scale 262144 | 63.6 min
+[13:00:34] ep 4 step 9800/47786 loss 2.0313 acc 0.241 lr 9.09e-04 scale 262144 | 64.9 min
+[13:01:52] ep 4 step 10000/47786 loss 2.0254 acc 0.236 lr 9.05e-04 scale 262144 | 66.2 min
+[13:03:10] ep 4 step 10200/47786 loss 2.0298 acc 0.240 lr 9.01e-04 scale 262144 | 67.5 min
+[13:04:29] ep 4 step 10400/47786 loss 2.0278 acc 0.238 lr 8.97e-04 scale 262144 | 68.8 min
+[13:04:40] EPOCH 4 (step 10400 = 4.00 epochs): ival nll 1.9793 acc 0.2200 player_score 0.4553 (1343 groups) | epoch 16.9 min, ival 0.2 min
+[13:04:40]   new best ival nll -> best.pth
+[13:05:58] ep 5 step 10600/47786 loss 2.0220 acc 0.240 lr 8.93e-04 scale 262144 | 70.3 min
+[13:07:16] ep 5 step 10800/47786 loss 2.0211 acc 0.243 lr 8.89e-04 scale 262144 | 71.6 min
+[13:08:34] ep 5 step 11000/47786 loss 2.0202 acc 0.242 lr 8.85e-04 scale 262144 | 72.9 min
+[13:09:52] ep 5 step 11200/47786 loss 2.0237 acc 0.242 lr 8.81e-04 scale 262144 | 74.2 min
+[13:11:10] ep 5 step 11400/47786 loss 2.0235 acc 0.244 lr 8.76e-04 scale 262144 | 75.5 min
+[13:12:28] ep 5 step 11600/47786 loss 2.0165 acc 0.246 lr 8.72e-04 scale 262144 | 76.8 min
+[13:13:46] ep 5 step 11800/47786 loss 2.0195 acc 0.243 lr 8.67e-04 scale 262144 | 78.1 min
+[13:15:03] ep 5 step 12000/47786 loss 2.0161 acc 0.247 lr 8.63e-04 scale 262144 | 79.4 min
+[13:16:21] ep 5 step 12200/47786 loss 2.0103 acc 0.248 lr 8.58e-04 scale 262144 | 80.7 min
+[13:17:39] ep 5 step 12400/47786 loss 2.0105 acc 0.247 lr 8.53e-04 scale 262144 | 82.0 min
+[13:18:57] ep 5 step 12600/47786 loss 2.0108 acc 0.245 lr 8.49e-04 scale 262144 | 83.3 min
+[13:20:14] ep 5 step 12800/47786 loss 2.0107 acc 0.247 lr 8.44e-04 scale 262144 | 84.6 min
+[13:21:32] ep 5 step 13000/47786 loss 2.0110 acc 0.245 lr 8.39e-04 scale 262144 | 85.9 min
+[13:21:42] EPOCH 5 (step 13000 = 5.00 epochs): ival nll 2.1457 acc 0.1719 player_score 0.2927 (1343 groups) | epoch 16.9 min, ival 0.2 min
+[13:23:00] ep 6 step 13200/47786 loss 2.0017 acc 0.249 lr 8.34e-04 scale 262144 | 87.3 min
+[13:24:17] ep 6 step 13400/47786 loss 2.0025 acc 0.251 lr 8.29e-04 scale 262144 | 88.6 min
+[13:25:35] ep 6 step 13600/47786 loss 2.0078 acc 0.251 lr 8.24e-04 scale 262144 | 89.9 min
+[13:26:53] ep 6 step 13800/47786 loss 2.0015 acc 0.251 lr 8.19e-04 scale 262144 | 91.2 min
+[13:28:11] ep 6 step 14000/47786 loss 2.0029 acc 0.248 lr 8.14e-04 scale 262144 | 92.5 min
+[13:29:29] ep 6 step 14200/47786 loss 2.0048 acc 0.248 lr 8.09e-04 scale 262144 | 93.8 min
+[13:30:47] ep 6 step 14400/47786 loss 2.0012 acc 0.252 lr 8.03e-04 scale 262144 | 95.1 min
+[13:32:05] ep 6 step 14600/47786 loss 2.0001 acc 0.251 lr 7.98e-04 scale 262144 | 96.4 min
+[13:33:22] ep 6 step 14800/47786 loss 1.9987 acc 0.250 lr 7.93e-04 scale 262144 | 97.7 min
+[13:34:39] ep 6 step 15000/47786 loss 1.9990 acc 0.252 lr 7.87e-04 scale 262144 | 99.0 min
+[13:35:57] ep 6 step 15200/47786 loss 1.9963 acc 0.254 lr 7.82e-04 scale 262144 | 100.3 min
+[13:37:15] ep 6 step 15400/47786 loss 1.9935 acc 0.254 lr 7.76e-04 scale 262144 | 101.6 min
+[13:38:33] ep 6 step 15600/47786 loss 1.9976 acc 0.252 lr 7.71e-04 scale 262144 | 102.9 min
+[13:38:43] EPOCH 6 (step 15600 = 6.00 epochs): ival nll 1.9521 acc 0.2220 player_score 0.4740 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[13:38:44]   new best ival nll -> best.pth
+[13:40:02] ep 7 step 15800/47786 loss 1.9899 acc 0.254 lr 7.65e-04 scale 262144 | 104.4 min
+[13:41:20] ep 7 step 16000/47786 loss 1.9907 acc 0.255 lr 7.59e-04 scale 262144 | 105.7 min
+[13:42:38] ep 7 step 16200/47786 loss 1.9882 acc 0.256 lr 7.54e-04 scale 262144 | 107.0 min
+[13:43:56] ep 7 step 16400/47786 loss 1.9908 acc 0.255 lr 7.48e-04 scale 262144 | 108.3 min
+[13:45:13] ep 7 step 16600/47786 loss 1.9881 acc 0.259 lr 7.42e-04 scale 262144 | 109.6 min
+[13:46:30] ep 7 step 16800/47786 loss 1.9862 acc 0.256 lr 7.36e-04 scale 262144 | 110.9 min
+[13:47:48] ep 7 step 17000/47786 loss 1.9849 acc 0.257 lr 7.30e-04 scale 262144 | 112.1 min
+[13:49:05] ep 7 step 17200/47786 loss 1.9837 acc 0.259 lr 7.24e-04 scale 262144 | 113.4 min
+[13:50:23] ep 7 step 17400/47786 loss 1.9894 acc 0.254 lr 7.19e-04 scale 262144 | 114.7 min
+[13:51:41] ep 7 step 17600/47786 loss 1.9815 acc 0.260 lr 7.12e-04 scale 262144 | 116.0 min
+[13:52:58] ep 7 step 17800/47786 loss 1.9822 acc 0.260 lr 7.06e-04 scale 262144 | 117.3 min
+[13:54:16] ep 7 step 18000/47786 loss 1.9840 acc 0.257 lr 7.00e-04 scale 262144 | 118.6 min
+[13:55:33] ep 7 step 18200/47786 loss 1.9790 acc 0.258 lr 6.94e-04 scale 262144 | 119.9 min
+[13:55:44] EPOCH 7 (step 18200 = 7.00 epochs): ival nll 1.9304 acc 0.2289 player_score 0.5313 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[13:55:44]   new best ival nll -> best.pth
+[13:57:02] ep 8 step 18400/47786 loss 1.9750 acc 0.264 lr 6.88e-04 scale 262144 | 121.4 min
+[13:58:20] ep 8 step 18600/47786 loss 1.9739 acc 0.262 lr 6.82e-04 scale 262144 | 122.7 min
+[13:59:38] ep 8 step 18800/47786 loss 1.9766 acc 0.260 lr 6.76e-04 scale 262144 | 124.0 min
+[14:00:55] ep 8 step 19000/47786 loss 1.9736 acc 0.262 lr 6.69e-04 scale 262144 | 125.3 min
+[14:02:12] ep 8 step 19200/47786 loss 1.9695 acc 0.264 lr 6.63e-04 scale 262144 | 126.5 min
+[14:03:29] ep 8 step 19400/47786 loss 1.9729 acc 0.261 lr 6.57e-04 scale 262144 | 127.8 min
+[14:04:46] ep 8 step 19600/47786 loss 1.9695 acc 0.263 lr 6.51e-04 scale 262144 | 129.1 min
+[14:06:04] ep 8 step 19800/47786 loss 1.9723 acc 0.265 lr 6.44e-04 scale 262144 | 130.4 min
+[14:07:21] ep 8 step 20000/47786 loss 1.9688 acc 0.264 lr 6.38e-04 scale 262144 | 131.7 min
+[14:08:39] ep 8 step 20200/47786 loss 1.9694 acc 0.265 lr 6.31e-04 scale 524288 | 133.0 min
+[14:09:56] ep 8 step 20400/47786 loss 1.9696 acc 0.267 lr 6.25e-04 scale 262144 | 134.3 min
+[14:11:14] ep 8 step 20600/47786 loss 1.9715 acc 0.264 lr 6.18e-04 scale 262144 | 135.6 min
+[14:12:32] ep 8 step 20800/47786 loss 1.9649 acc 0.267 lr 6.12e-04 scale 262144 | 136.9 min
+[14:12:42] EPOCH 8 (step 20800 = 8.00 epochs): ival nll 1.9278 acc 0.2352 player_score 0.5235 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[14:12:42]   new best ival nll -> best.pth
+[14:14:00] ep 9 step 21000/47786 loss 1.9594 acc 0.271 lr 6.05e-04 scale 262144 | 138.3 min
+[14:15:17] ep 9 step 21200/47786 loss 1.9655 acc 0.267 lr 5.99e-04 scale 262144 | 139.6 min
+[14:16:35] ep 9 step 21400/47786 loss 1.9572 acc 0.271 lr 5.92e-04 scale 262144 | 140.9 min
+[14:17:52] ep 9 step 21600/47786 loss 1.9631 acc 0.267 lr 5.86e-04 scale 262144 | 142.2 min
+[14:19:09] ep 9 step 21800/47786 loss 1.9593 acc 0.270 lr 5.79e-04 scale 262144 | 143.5 min
+[14:20:27] ep 9 step 22000/47786 loss 1.9570 acc 0.268 lr 5.73e-04 scale 262144 | 144.8 min
+[14:21:45] ep 9 step 22200/47786 loss 1.9582 acc 0.269 lr 5.66e-04 scale 262144 | 146.1 min
+[14:23:02] ep 9 step 22400/47786 loss 1.9576 acc 0.270 lr 5.60e-04 scale 524288 | 147.4 min
+[14:24:20] ep 9 step 22600/47786 loss 1.9558 acc 0.270 lr 5.53e-04 scale 262144 | 148.7 min
+[14:25:37] ep 9 step 22800/47786 loss 1.9608 acc 0.266 lr 5.46e-04 scale 262144 | 150.0 min
+[14:26:55] ep 9 step 23000/47786 loss 1.9539 acc 0.269 lr 5.40e-04 scale 262144 | 151.3 min
+[14:28:13] ep 9 step 23200/47786 loss 1.9572 acc 0.270 lr 5.33e-04 scale 262144 | 152.6 min
+[14:29:30] ep 9 step 23400/47786 loss 1.9546 acc 0.270 lr 5.26e-04 scale 262144 | 153.9 min
+[14:29:41] EPOCH 9 (step 23400 = 9.00 epochs): ival nll 1.9895 acc 0.2160 player_score 0.4040 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[14:30:58] ep 10 step 23600/47786 loss 1.9454 acc 0.272 lr 5.20e-04 scale 262144 | 155.3 min
+[14:32:16] ep 10 step 23800/47786 loss 1.9487 acc 0.273 lr 5.13e-04 scale 262144 | 156.6 min
+[14:33:34] ep 10 step 24000/47786 loss 1.9447 acc 0.273 lr 5.06e-04 scale 262144 | 157.9 min
+[14:34:51] ep 10 step 24200/47786 loss 1.9483 acc 0.276 lr 5.00e-04 scale 262144 | 159.2 min
+[14:36:08] ep 10 step 24400/47786 loss 1.9490 acc 0.271 lr 4.93e-04 scale 262144 | 160.5 min
+[14:37:26] ep 10 step 24600/47786 loss 1.9475 acc 0.271 lr 4.86e-04 scale 524288 | 161.8 min
+[14:38:43] ep 10 step 24800/47786 loss 1.9454 acc 0.274 lr 4.80e-04 scale 524288 | 163.1 min
+[14:40:01] ep 10 step 25000/47786 loss 1.9460 acc 0.275 lr 4.73e-04 scale 262144 | 164.4 min
+[14:41:19] ep 10 step 25200/47786 loss 1.9448 acc 0.273 lr 4.67e-04 scale 262144 | 165.7 min
+[14:42:36] ep 10 step 25400/47786 loss 1.9426 acc 0.276 lr 4.60e-04 scale 262144 | 166.9 min
+[14:43:53] ep 10 step 25600/47786 loss 1.9432 acc 0.273 lr 4.53e-04 scale 262144 | 168.2 min
+[14:45:11] ep 10 step 25800/47786 loss 1.9405 acc 0.278 lr 4.47e-04 scale 262144 | 169.5 min
+[14:46:28] ep 10 step 26000/47786 loss 1.9434 acc 0.276 lr 4.40e-04 scale 262144 | 170.8 min
+[14:46:39] EPOCH 10 (step 26000 = 10.00 epochs): ival nll 1.8924 acc 0.2450 player_score 0.5457 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[14:46:39]   new best ival nll -> best.pth
+[14:47:57] ep 11 step 26200/47786 loss 1.9333 acc 0.281 lr 4.33e-04 scale 262144 | 172.3 min
+[14:49:14] ep 11 step 26400/47786 loss 1.9345 acc 0.280 lr 4.27e-04 scale 262144 | 173.6 min
+[14:50:32] ep 11 step 26600/47786 loss 1.9319 acc 0.280 lr 4.20e-04 scale 262144 | 174.9 min
+[14:51:49] ep 11 step 26800/47786 loss 1.9318 acc 0.279 lr 4.14e-04 scale 262144 | 176.2 min
+[14:53:06] ep 11 step 27000/47786 loss 1.9329 acc 0.281 lr 4.07e-04 scale 524288 | 177.4 min
+[14:54:23] ep 11 step 27200/47786 loss 1.9326 acc 0.280 lr 4.01e-04 scale 262144 | 178.7 min
+[14:55:40] ep 11 step 27400/47786 loss 1.9333 acc 0.278 lr 3.94e-04 scale 262144 | 180.0 min
+[14:56:58] ep 11 step 27600/47786 loss 1.9326 acc 0.278 lr 3.88e-04 scale 262144 | 181.3 min
+[14:58:15] ep 11 step 27800/47786 loss 1.9311 acc 0.279 lr 3.81e-04 scale 262144 | 182.6 min
+[14:59:32] ep 11 step 28000/47786 loss 1.9260 acc 0.280 lr 3.75e-04 scale 262144 | 183.9 min
+[15:00:50] ep 11 step 28200/47786 loss 1.9304 acc 0.280 lr 3.68e-04 scale 262144 | 185.2 min
+[15:02:07] ep 11 step 28400/47786 loss 1.9267 acc 0.283 lr 3.62e-04 scale 262144 | 186.5 min
+[15:03:25] ep 11 step 28600/47786 loss 1.9286 acc 0.278 lr 3.55e-04 scale 262144 | 187.8 min
+[15:03:35] EPOCH 11 (step 28600 = 11.00 epochs): ival nll 1.8910 acc 0.2469 player_score 0.5174 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[15:03:36]   new best ival nll -> best.pth
+[15:04:53] ep 12 step 28800/47786 loss 1.9159 acc 0.289 lr 3.49e-04 scale 262144 | 189.2 min
+[15:06:11] ep 12 step 29000/47786 loss 1.9214 acc 0.285 lr 3.43e-04 scale 262144 | 190.5 min
+[15:07:28] ep 12 step 29200/47786 loss 1.9188 acc 0.284 lr 3.36e-04 scale 524288 | 191.8 min
+[15:08:46] ep 12 step 29400/47786 loss 1.9226 acc 0.286 lr 3.30e-04 scale 524288 | 193.1 min
+[15:10:04] ep 12 step 29600/47786 loss 1.9209 acc 0.284 lr 3.24e-04 scale 524288 | 194.4 min
+[15:11:22] ep 12 step 29800/47786 loss 1.9211 acc 0.286 lr 3.18e-04 scale 524288 | 195.7 min
+[15:12:40] ep 12 step 30000/47786 loss 1.9161 acc 0.288 lr 3.11e-04 scale 262144 | 197.0 min
+[15:13:57] ep 12 step 30200/47786 loss 1.9137 acc 0.291 lr 3.05e-04 scale 262144 | 198.3 min
+[15:15:15] ep 12 step 30400/47786 loss 1.9183 acc 0.283 lr 2.99e-04 scale 262144 | 199.6 min
+[15:16:32] ep 12 step 30600/47786 loss 1.9187 acc 0.286 lr 2.93e-04 scale 262144 | 200.9 min
+[15:17:50] ep 12 step 30800/47786 loss 1.9229 acc 0.283 lr 2.87e-04 scale 262144 | 202.2 min
+[15:19:07] ep 12 step 31000/47786 loss 1.9202 acc 0.284 lr 2.81e-04 scale 262144 | 203.5 min
+[15:20:25] ep 12 step 31200/47786 loss 1.9118 acc 0.287 lr 2.75e-04 scale 262144 | 204.8 min
+[15:20:35] EPOCH 12 (step 31200 = 12.00 epochs): ival nll 1.8829 acc 0.2443 player_score 0.5208 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[15:20:36]   new best ival nll -> best.pth
+[15:21:53] ep 13 step 31400/47786 loss 1.9066 acc 0.294 lr 2.69e-04 scale 262144 | 206.2 min
+[15:23:11] ep 13 step 31600/47786 loss 1.9105 acc 0.292 lr 2.63e-04 scale 262144 | 207.5 min
+[15:24:28] ep 13 step 31800/47786 loss 1.9047 acc 0.293 lr 2.57e-04 scale 262144 | 208.8 min
+[15:25:46] ep 13 step 32000/47786 loss 1.9068 acc 0.291 lr 2.52e-04 scale 524288 | 210.1 min
+[15:27:04] ep 13 step 32200/47786 loss 1.9053 acc 0.291 lr 2.46e-04 scale 262144 | 211.4 min
+[15:28:21] ep 13 step 32400/47786 loss 1.9060 acc 0.291 lr 2.40e-04 scale 262144 | 212.7 min
+[15:29:38] ep 13 step 32600/47786 loss 1.9019 acc 0.294 lr 2.35e-04 scale 262144 | 214.0 min
+[15:30:56] ep 13 step 32800/47786 loss 1.9134 acc 0.291 lr 2.29e-04 scale 262144 | 215.3 min
+[15:32:13] ep 13 step 33000/47786 loss 1.9020 acc 0.290 lr 2.23e-04 scale 262144 | 216.6 min
+[15:33:31] ep 13 step 33200/47786 loss 1.8975 acc 0.295 lr 2.18e-04 scale 262144 | 217.9 min
+[15:34:48] ep 13 step 33400/47786 loss 1.9045 acc 0.290 lr 2.12e-04 scale 262144 | 219.2 min
+[15:36:06] ep 13 step 33600/47786 loss 1.9045 acc 0.291 lr 2.07e-04 scale 262144 | 220.4 min
+[15:37:23] ep 13 step 33800/47786 loss 1.9036 acc 0.292 lr 2.02e-04 scale 262144 | 221.7 min
+[15:37:34] EPOCH 13 (step 33800 = 13.00 epochs): ival nll 1.8712 acc 0.2505 player_score 0.5292 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[15:37:34]   new best ival nll -> best.pth
+[15:38:52] ep 14 step 34000/47786 loss 1.8922 acc 0.298 lr 1.96e-04 scale 262144 | 223.2 min
+[15:40:10] ep 14 step 34200/47786 loss 1.8938 acc 0.298 lr 1.91e-04 scale 524288 | 224.5 min
+[15:41:27] ep 14 step 34400/47786 loss 1.8980 acc 0.294 lr 1.86e-04 scale 262144 | 225.8 min
+[15:42:45] ep 14 step 34600/47786 loss 1.8921 acc 0.298 lr 1.81e-04 scale 262144 | 227.1 min
+[15:44:03] ep 14 step 34800/47786 loss 1.8948 acc 0.295 lr 1.76e-04 scale 262144 | 228.4 min
+[15:45:20] ep 14 step 35000/47786 loss 1.8970 acc 0.297 lr 1.70e-04 scale 262144 | 229.7 min
+[15:46:38] ep 14 step 35200/47786 loss 1.8921 acc 0.296 lr 1.66e-04 scale 262144 | 231.0 min
+[15:47:56] ep 14 step 35400/47786 loss 1.8892 acc 0.297 lr 1.61e-04 scale 262144 | 232.3 min
+[15:49:14] ep 14 step 35600/47786 loss 1.8910 acc 0.298 lr 1.56e-04 scale 262144 | 233.6 min
+[15:50:31] ep 14 step 35800/47786 loss 1.8899 acc 0.298 lr 1.51e-04 scale 262144 | 234.9 min
+[15:51:49] ep 14 step 36000/47786 loss 1.8956 acc 0.295 lr 1.46e-04 scale 262144 | 236.2 min
+[15:53:07] ep 14 step 36200/47786 loss 1.8920 acc 0.298 lr 1.42e-04 scale 262144 | 237.5 min
+[15:54:24] ep 14 step 36400/47786 loss 1.8871 acc 0.303 lr 1.37e-04 scale 262144 | 238.8 min
+[15:54:35] EPOCH 14 (step 36400 = 14.00 epochs): ival nll 1.8544 acc 0.2586 player_score 0.5716 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[15:54:35]   new best ival nll -> best.pth
+[15:55:53] ep 15 step 36600/47786 loss 1.8822 acc 0.304 lr 1.32e-04 scale 262144 | 240.2 min
+[15:57:11] ep 15 step 36800/47786 loss 1.8824 acc 0.302 lr 1.28e-04 scale 262144 | 241.5 min
+[15:58:28] ep 15 step 37000/47786 loss 1.8824 acc 0.300 lr 1.23e-04 scale 262144 | 242.8 min
+[15:59:46] ep 15 step 37200/47786 loss 1.8839 acc 0.304 lr 1.19e-04 scale 262144 | 244.1 min
+[16:01:03] ep 15 step 37400/47786 loss 1.8802 acc 0.300 lr 1.15e-04 scale 262144 | 245.4 min
+[16:02:20] ep 15 step 37600/47786 loss 1.8804 acc 0.302 lr 1.11e-04 scale 262144 | 246.7 min
+[16:03:38] ep 15 step 37800/47786 loss 1.8817 acc 0.303 lr 1.06e-04 scale 262144 | 248.0 min
+[16:04:55] ep 15 step 38000/47786 loss 1.8795 acc 0.305 lr 1.02e-04 scale 262144 | 249.3 min
+[16:06:13] ep 15 step 38200/47786 loss 1.8774 acc 0.302 lr 9.84e-05 scale 262144 | 250.6 min
+[16:07:30] ep 15 step 38400/47786 loss 1.8836 acc 0.301 lr 9.45e-05 scale 524288 | 251.9 min
+[16:08:48] ep 15 step 38600/47786 loss 1.8800 acc 0.302 lr 9.06e-05 scale 262144 | 253.1 min
+[16:10:06] ep 15 step 38800/47786 loss 1.8833 acc 0.300 lr 8.68e-05 scale 262144 | 254.4 min
+[16:11:23] ep 15 step 39000/47786 loss 1.8726 acc 0.308 lr 8.31e-05 scale 262144 | 255.7 min
+[16:11:34] EPOCH 15 (step 39000 = 15.00 epochs): ival nll 1.8458 acc 0.2585 player_score 0.5669 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[16:11:34]   new best ival nll -> best.pth
+[16:12:52] ep 16 step 39200/47786 loss 1.8727 acc 0.306 lr 7.95e-05 scale 262144 | 257.2 min
+[16:14:09] ep 16 step 39400/47786 loss 1.8700 acc 0.307 lr 7.59e-05 scale 262144 | 258.5 min
+[16:15:27] ep 16 step 39600/47786 loss 1.8744 acc 0.304 lr 7.24e-05 scale 262144 | 259.8 min
+[16:16:45] ep 16 step 39800/47786 loss 1.8721 acc 0.307 lr 6.90e-05 scale 262144 | 261.1 min
+[16:18:02] ep 16 step 40000/47786 loss 1.8732 acc 0.305 lr 6.57e-05 scale 262144 | 262.4 min
+[16:19:20] ep 16 step 40200/47786 loss 1.8729 acc 0.310 lr 6.24e-05 scale 262144 | 263.7 min
+[16:20:38] ep 16 step 40400/47786 loss 1.8692 acc 0.306 lr 5.92e-05 scale 262144 | 265.0 min
+[16:21:55] ep 16 step 40600/47786 loss 1.8711 acc 0.309 lr 5.61e-05 scale 524288 | 266.3 min
+[16:23:13] ep 16 step 40800/47786 loss 1.8710 acc 0.307 lr 5.31e-05 scale 524288 | 267.6 min
+[16:24:30] ep 16 step 41000/47786 loss 1.8737 acc 0.305 lr 5.02e-05 scale 262144 | 268.9 min
+[16:25:48] ep 16 step 41200/47786 loss 1.8718 acc 0.308 lr 4.73e-05 scale 262144 | 270.1 min
+[16:27:05] ep 16 step 41400/47786 loss 1.8697 acc 0.306 lr 4.45e-05 scale 262144 | 271.4 min
+[16:28:22] ep 16 step 41600/47786 loss 1.8720 acc 0.304 lr 4.18e-05 scale 262144 | 272.7 min
+[16:28:33] EPOCH 16 (step 41600 = 16.00 epochs): ival nll 1.8394 acc 0.2607 player_score 0.5706 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[16:28:33]   new best ival nll -> best.pth
+[16:29:50] ep 17 step 41800/47786 loss 1.8668 acc 0.313 lr 3.92e-05 scale 262144 | 274.2 min
+[16:31:08] ep 17 step 42000/47786 loss 1.8706 acc 0.307 lr 3.66e-05 scale 262144 | 275.5 min
+[16:32:25] ep 17 step 42200/47786 loss 1.8637 acc 0.310 lr 3.42e-05 scale 262144 | 276.8 min
+[16:33:43] ep 17 step 42400/47786 loss 1.8630 acc 0.310 lr 3.18e-05 scale 262144 | 278.1 min
+[16:35:01] ep 17 step 42600/47786 loss 1.8613 acc 0.312 lr 2.95e-05 scale 262144 | 279.4 min
+[16:36:18] ep 17 step 42800/47786 loss 1.8681 acc 0.308 lr 2.73e-05 scale 262144 | 280.7 min
+[16:37:36] ep 17 step 43000/47786 loss 1.8630 acc 0.310 lr 2.52e-05 scale 524288 | 281.9 min
+[16:38:53] ep 17 step 43200/47786 loss 1.8653 acc 0.308 lr 2.31e-05 scale 524288 | 283.2 min
+[16:40:11] ep 17 step 43400/47786 loss 1.8623 acc 0.311 lr 2.12e-05 scale 524288 | 284.5 min
+[16:41:28] ep 17 step 43600/47786 loss 1.8667 acc 0.310 lr 1.93e-05 scale 262144 | 285.8 min
+[16:42:46] ep 17 step 43800/47786 loss 1.8629 acc 0.314 lr 1.75e-05 scale 262144 | 287.1 min
+[16:44:04] ep 17 step 44000/47786 loss 1.8647 acc 0.313 lr 1.58e-05 scale 262144 | 288.4 min
+[16:45:22] ep 17 step 44200/47786 loss 1.8645 acc 0.311 lr 1.42e-05 scale 262144 | 289.7 min
+[16:45:33] EPOCH 17 (step 44200 = 17.00 epochs): ival nll 1.8388 acc 0.2605 player_score 0.5753 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[16:45:33]   new best ival nll -> best.pth
+[16:46:50] ep 18 step 44400/47786 loss 1.8641 acc 0.310 lr 1.27e-05 scale 262144 | 291.2 min
+[16:48:08] ep 18 step 44600/47786 loss 1.8597 acc 0.311 lr 1.12e-05 scale 262144 | 292.5 min
+[16:49:25] ep 18 step 44800/47786 loss 1.8641 acc 0.311 lr 9.85e-06 scale 262144 | 293.8 min
+[16:50:43] ep 18 step 45000/47786 loss 1.8654 acc 0.309 lr 8.58e-06 scale 262144 | 295.1 min
+[16:52:01] ep 18 step 45200/47786 loss 1.8621 acc 0.313 lr 7.39e-06 scale 262144 | 296.4 min
+[16:53:19] ep 18 step 45400/47786 loss 1.8624 acc 0.311 lr 6.30e-06 scale 262144 | 297.7 min
+[16:54:36] ep 18 step 45600/47786 loss 1.8637 acc 0.312 lr 5.29e-06 scale 524288 | 299.0 min
+[16:55:55] ep 18 step 45800/47786 loss 1.8631 acc 0.311 lr 4.36e-06 scale 524288 | 300.3 min
+[16:57:12] ep 18 step 46000/47786 loss 1.8604 acc 0.311 lr 3.53e-06 scale 262144 | 301.6 min
+[16:58:30] ep 18 step 46200/47786 loss 1.8581 acc 0.316 lr 2.78e-06 scale 262144 | 302.8 min
+[16:59:47] ep 18 step 46400/47786 loss 1.8589 acc 0.315 lr 2.13e-06 scale 262144 | 304.1 min
+[17:01:05] ep 18 step 46600/47786 loss 1.8628 acc 0.312 lr 1.56e-06 scale 262144 | 305.4 min
+[17:02:22] ep 18 step 46800/47786 loss 1.8569 acc 0.313 lr 1.08e-06 scale 262144 | 306.7 min
+[17:02:33] EPOCH 18 (step 46800 = 18.00 epochs): ival nll 1.8380 acc 0.2604 player_score 0.5731 (1343 groups) | epoch 16.8 min, ival 0.2 min
+[17:02:33]   new best ival nll -> best.pth
+[17:03:50] ep 19 step 47000/47786 loss 1.8628 acc 0.314 lr 6.84e-07 scale 262144 | 308.2 min
+[17:05:07] ep 19 step 47200/47786 loss 1.8593 acc 0.310 lr 3.80e-07 scale 262144 | 309.5 min
+[17:06:25] ep 19 step 47400/47786 loss 1.8649 acc 0.309 lr 1.65e-07 scale 262144 | 310.8 min
+[17:07:42] ep 19 step 47600/47786 loss 1.8640 acc 0.309 lr 3.83e-08 scale 262144 | 312.0 min
+[17:09:04] EPOCH 19 (step 47786 = 18.38 epochs): ival nll 1.8385 acc 0.2604 player_score 0.5736 (1343 groups) | epoch 6.3 min, ival 0.2 min
+[17:09:04] DONE: 47786 steps, 18.38 epochs, best ival nll 1.8380 at epoch 18, train wall 5.22 h, total 5.22 h

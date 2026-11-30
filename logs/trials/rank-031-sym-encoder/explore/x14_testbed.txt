@@ -1,0 +1,23 @@
+questions: 7680
+A alone, uniform prior, 7680 gallery questions: e2dp 0.7262 | r31s2 0.7343 | mean of the two 0.7334 (paired to e2dp +0.0072 +- 0.0016)
+file (max games/colour)      n |    e2dp   r31s2    mean | paired mean-e2dp | level shift r31s2-e2dp | recognised share e2dp r31s2 | small-file share of the recognised e2dp r31s2
+5-9                       947 | 0.6313  0.6469  0.6464 | +0.0151 +- 0.0052 | -0.0736 | 0.250 0.251 | 0.004 0.004
+10-19                    1835 | 0.7268  0.7313  0.7318 | +0.0050 +- 0.0030 | -0.0637 | 0.248 0.255 | 0.011 0.012
+20-39                    1547 | 0.7676  0.7717  0.7725 | +0.0048 +- 0.0032 | -0.0535 | 0.245 0.249 | 0.011 0.012
+40-79                    1233 | 0.7155  0.7306  0.7283 | +0.0127 +- 0.0039 | -0.0601 | 0.207 0.213 | 0.010 0.011
+80-+                     2118 | 0.7440  0.7506  0.7483 | +0.0042 +- 0.0030 | -0.0474 | 0.214 0.215 | 0.007 0.008
+by true level: level shift r31s2 - e2dp and signed error of each
+  level 0 ( 882): shift -0.0420 | mean level error e2dp +0.451 r31s2 +0.409 | score e2dp 0.850 r31s2 0.865 mean 0.862
+  level 1 ( 805): shift -0.0395 | mean level error e2dp +0.242 r31s2 +0.203 | score e2dp 0.769 r31s2 0.760 mean 0.761
+  level 2 (1006): shift -0.0581 | mean level error e2dp +0.349 r31s2 +0.291 | score e2dp 0.729 r31s2 0.758 mean 0.748
+  level 3 (1384): shift -0.0687 | mean level error e2dp +0.593 r31s2 +0.525 | score e2dp 0.583 r31s2 0.597 mean 0.599
+  level 4 ( 423): shift -0.0507 | mean level error e2dp +0.329 r31s2 +0.278 | score e2dp 0.704 r31s2 0.731 mean 0.711
+  level 5 ( 598): shift -0.0600 | mean level error e2dp +0.028 r31s2 -0.032 | score e2dp 0.619 r31s2 0.626 mean 0.630
+  level 6 ( 605): shift -0.0730 | mean level error e2dp -0.145 r31s2 -0.218 | score e2dp 0.683 r31s2 0.691 mean 0.686
+  level 7 ( 635): shift -0.0525 | mean level error e2dp -0.276 r31s2 -0.328 | score e2dp 0.733 r31s2 0.734 mean 0.734
+  level 8 ( 649): shift -0.0617 | mean level error e2dp -0.260 r31s2 -0.321 | score e2dp 0.792 r31s2 0.785 mean 0.794
+  level 9 ( 693): shift -0.0669 | mean level error e2dp -0.506 r31s2 -0.573 | score e2dp 0.877 r31s2 0.865 mean 0.873
+  n= 5 (3028): shift -0.0738 | score e2dp 0.6567 r31s2 0.6644 mean 0.6675
+  n=10 (1958): shift -0.0574 | score e2dp 0.7509 r31s2 0.7533 mean 0.7520
+  n=15 (1453): shift -0.0430 | score e2dp 0.7808 r31s2 0.7978 mean 0.7912
+  n=20 (1241): shift -0.0366 | score e2dp 0.7928 r31s2 0.8003 mean 0.7974

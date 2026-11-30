@@ -1,0 +1,9 @@
+identity queries 28045 (true player among the 50 candidates: 0.801); F_IN = 0.8
+held-out half of the players, true player present: mean log p(truth) -2.0287 | top-1 0.4193 | mean top p 0.385 | share top p > 0.5: 0.305, > 0.9: 0.119
+   reliability (top p bin: share of queries, accuracy): [0.0,0.2) 0.405/0.14  [0.2,0.4) 0.229/0.33  [0.4,0.6) 0.113/0.55  [0.6,0.8) 0.083/0.76  [0.8,0.9) 0.087/0.92  [0.9,1.0) 0.082/0.99
+candidate weights: enc +0.594, nb +0.398, enc - best enc +0.625, nb - best nb +0.540, enc first +0.065, nb first +0.291, both first +0.383, log games +0.009
+nobody weights:    const +2.275, best enc +0.031, best nb +0.142, enc gap 1-2 -0.394, nb gap 1-2 -0.513, agree +0.435
+wrote idc_sim_lab_calib.npz: 11490 sides | mean P(nobody) 0.339 | share top p > 0.5: 0.248, > 0.9: 0.094
+wrote idc_sim_lab_dev.npz: 14085 sides | mean P(nobody) 0.344 | share top p > 0.5: 0.237, > 0.9: 0.085
+wrote idc_simtest_lab_test.npz: 10000 sides | mean P(nobody) 0.360 | share top p > 0.5: 0.210, > 0.9: 0.078
+skip (missing) nnwc_simho_lab_holdout.npz

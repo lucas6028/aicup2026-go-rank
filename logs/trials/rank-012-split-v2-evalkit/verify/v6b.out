@@ -1,0 +1,22 @@
+test questions 800 multi-colour questions 0
+draws_holdout_core_200_0_n15.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 15 15 mean 15.0
+draws_holdout_core_200_0_n20.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 20 20 mean 20.0
+draws_holdout_core_200_0_n5.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 5 5 mean 5.0
+draws_holdout_full_200_0.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 5 20 mean 12.5
+draws_holdout_full_200_0_n10.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 10 10 mean 10.0
+draws_holdout_full_200_0_n15.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 15 15 mean 15.0
+draws_holdout_full_200_0_n20.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 20 20 mean 20.0
+draws_holdout_full_200_0_n5.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 5 5 mean 5.0
+draws_dev_core_200_0.npz TV dist to test 0.0019 mean 12.502 test mean 12.5
+draws_dev_full_200_0.npz TV dist to test 0.0019 mean 12.502 test mean 12.5
+draws_holdout_core_200_0.npz TV dist to test 0.0018 mean 12.502 test mean 12.5
+draws_holdout_full_200_0.npz TV dist to test 0.0018 mean 12.502 test mean 12.5
+test hist [0.25 0.   0.   0.   0.   0.25 0.   0.   0.   0.   0.25 0.   0.   0.
+ 0.   0.25]
+rank008 keys ['qids', 'labels', 'gq', 'logits']
+draw0 pids == first40/level by order True
+draw0 gids equal (ordered) True n equal True
+draw0 set-equal per question True
+rank008 qids == exp question_ids True gq sum 4980
+dev full draw0 pids same True gids same True
+draw1 pid != draw0 True

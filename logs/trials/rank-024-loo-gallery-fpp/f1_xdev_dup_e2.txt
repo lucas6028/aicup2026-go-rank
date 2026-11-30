@@ -1,0 +1,48 @@
+[     7s] config(s) ['xdev'] stage enc | pool B [894359] | tag '_dup' fit '' runs [['xdev_s2026', 'xdev_s2026']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+[    19s] xdev enc: ensemble of 2 encoders (mean of the scores): ['xdev_s2026', 'xdev_s2026']
+GUARD ok: xdev/dev: all 14085 query games belong to part dev, none to a gallery player
+GUARD ok: xdev enc_lab_dev: every candidate is a gallery player
+[    25s] wrote data\oppid\xdev\enc_lab_dev_dup.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+GUARD ok: xdev enc_lab_poolB: every candidate is a gallery player
+GUARD ok: xdev enc_lab_poolB: rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev enc_lab_poolB: no side has its own owner as a candidate
+[   200s] wrote data\oppid\xdev\enc_lab_poolB_dup.npz {'rows': (894359,), 'idx': (894359, 12), 'val': (894359, 12)}
+[   201s] done
+[     7s] config(s) ['xdev'] stage ens | pool B [894359] | tag '_dup' fit '' runs [['xdev_s2026', 'xdev_s2026']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+GUARD ok: xdev ens_lab_dev: every candidate is a gallery player
+[    19s] wrote data\oppid\xdev\ens_lab_dev_dup.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+GUARD ok: xdev ens_lab_poolB: every candidate is a gallery player
+GUARD ok: xdev ens_lab_poolB: rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev ens_lab_poolB: no side has its own owner as a candidate
+[    99s] wrote data\oppid\xdev\ens_lab_poolB_dup.npz {'rows': (894359,), 'idx': (894359, 12), 'val': (894359, 12)}
+[    99s] done
+[     6s] config(s) ['xdev'] stage idc | pool B [894359] | tag '_dup' fit '' runs [['xdev_s2026', 'xdev_s2026']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+GUARD ok: xdev: the encoder trained on gallery players only (826221 games)
+GUARD ok: xdev idc_lab_dev: every candidate is a gallery player
+[     8s] wrote data\oppid\xdev\idc_lab_dev_dup.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+[     8s] xdev idc dev: 14085 sides | mean P(nobody) 0.314 | share top p > 0.5: 0.278, > 0.9: 0.110 (label-free)
+[     8s] done
+[     6s] config(s) ['xdev'] stage evid | pool B [894359] | tag '_dup' fit '' runs [['xdev_s2026', 'xdev_s2026']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+GUARD ok: xdev ens_lab_poolB (as read by evid): every candidate is a gallery player
+GUARD ok: xdev ens_lab_poolB (as read by evid): rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev ens_lab_poolB (as read by evid): no side has its own owner as a candidate
+GUARD ok: xdev idc_lab_dev (as read by evid): every candidate is a gallery player
+GUARD ok: xdev nbq_q_dev: rows are exactly pool B
+[    18s] wrote data\oppid\xdev\LL_dev_dup.npz {'LLa': (8, 380, 10), 'LLb': (8, 380, 10)}
+[    18s] xdev evid dev (label-free): mean P(nobody) 0.727 | share of opponent sides with top p > 0.5: 0.140 | B: expected matched sides per question 0.90, confident 0.04
+[    18s] done
+DUP_END
+[     6s] config(s) ['xdev'] stage enc | pool B [894359] | tag '_e2' fit 'e2' runs [['xdev_s2026', 'sid_xdev_s7crop']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+idpipe: encoder run folder C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\sid\_k3/sid_xdev_s7crop does not exist yet (config xdev). Put the Kaggle output there first.
+FAILED e2 enc
+CHAIN_END

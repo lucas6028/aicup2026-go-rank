@@ -1,0 +1,13 @@
+checkpoint last_ep1_backup.pth epoch 1 tag nnwc_ep1
+[    47s] labelled candidates 6452 variant w
+[    60s] labelled pass test 10000
+[   126s] question pass test 800 profiles
+[   126s] saved
+TRANSFER CHECK (label-free, same gallery and parameters):
+  A calib  opponent sides  11490: mean P(nobody) 0.873  mean top p 0.080  share top p > 0.5: 0.043  > 0.9: 0.009  median top score 8.52
+  A dev    opponent sides  14085: mean P(nobody) 0.883  mean top p 0.071  share top p > 0.5: 0.035  > 0.9: 0.006  median top score 8.48
+  A test   opponent sides  10000: mean P(nobody) 0.883  mean top p 0.072  share top p > 0.5: 0.038  > 0.9: 0.007  median top score 8.45
+  B calib  questions  400: matched sides per question, expected 0.02 (n=5: 0.00, n=20: 0.02)  confident (w > 0.5) 0.00  share of questions with none: 1.000
+  B dev    questions  380: matched sides per question, expected 0.02 (n=5: 0.00, n=20: 0.08)  confident (w > 0.5) 0.00  share of questions with none: 0.997
+  B test   questions  800: matched sides per question, expected 0.03 (n=5: 0.04, n=20: 0.03)  confident (w > 0.5) 0.00  share of questions with none: 0.996
+[   84s] done

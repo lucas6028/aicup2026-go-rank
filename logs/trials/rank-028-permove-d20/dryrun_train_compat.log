@@ -1,0 +1,84 @@
+staged C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\stage\aicup2026-go-permove-src and C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\kernel\aicup2026-go-permove-dryrun.py cfg {'mode': 'train', 'train_min': 1.0, 'guard_h': 1.0, 'infer_min_est': 5.0, 'infer_positions': 20000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '32', '--ch', '32', '--blocks', '2', '--pch', '16', '--eval-every-min', '0.3', '--mon-positions', '256', '--max-train-games', '3000', '--ckpt-every-min', '0.5'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3']}
+cfg {'mode': 'train', 'train_min': 1.0, 'guard_h': 1.0, 'infer_min_est': 5.0, 'infer_positions': 20000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '32', '--ch', '32', '--blocks', '2', '--pch', '16', '--eval-every-min', '0.3', '--mon-positions', '256', '--max-train-games', '3000', '--ckpt-every-min', '0.5'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3']}
+code dataset C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\input\aicup2026-go-permove-src ['bench.py', 'board.py', 'calib.py', 'calib_players.csv', 'calib_pool_gids.txt', 'check_board.py', 'check_outputs.py', 'data.py', 'dataset-metadata.json', 'evalkit.py', 'infer.py', 'model.py', 'players_v2.csv', 'pools_v2.csv', 'profile_step.py', 'train.py', 'train_drop.csv', 'train_hd.csv'] | packed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\input\aicup2026-go-packed
+Mon Nov 16 12:04:40 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.88                 KMD Version: 610.88        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce GTX 1660 Ti   WDDM  |   00000000:01:00.0 Off |                  N/A |
+| N/A   37C    P8             10W /   94W |       0MiB /   6144MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+setup 0.3 min; inference estimate 5.0 min; training budget 1.0 min on 1 GPU(s)
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\proj\src\permove\train.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\proj --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\run --budget-min 1.00 --batch 32 --ch 32 --blocks 2 --pch 16 --eval-every-min 0.3 --mon-positions 256 --max-train-games 3000 --ckpt-every-min 0.5 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\proj\data\train_hd.csv --device cpu --amp 0
+12:05:08 args {"root": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun\\proj", "data_dir": null, "trial_dir": null, "out": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun\\working\\run", "device": "cpu", "budget_min": 1.0, "batch": 32, "ch": 32, "blocks": 2, "pch": 16, "lr": 0.001, "wd": 0.01, "lam": 1.0, "rank_dropout": 0.0, "rank_ls": 0.0, "max_train_games": 3000, "eval_every_min": 0.3, "ckpt_every_min": 0.5, "mon_positions": 256, "seed": 0, "use_hd": 1, "hd_csv": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun\\proj\\data\\train_hd.csv", "channels_last": 0, "amp": 0, "bench": 0, "schedule_min": null, "resume": ""} | world 1
+12:05:17 calib_players.csv sha256 53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c
+12:05:18 leak guard: training games 698408 of 6559 players; calib games 76047 of 400 players; train&dev 0, train&holdout 0, train&calib 0, calib&(dev|holdout) 0
+12:05:26 evalkit.assert_no_leak(train gids, dev/holdout) and (calib gids, dev): OK; train gids subset of evalkit.train_gids()
+12:05:29 pilot subset: 3000 training games
+C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\proj\src\permove\train.py:78: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  self.colour = torch.as_tensor(np.asarray(colour), dtype=torch.long, device=d)
+12:05:29 training positions (own moves) 333735 in 3000 games
+12:05:31 model {"cin": 26, "ch": 32, "blocks": 2, "pch": 16, "khid": 8, "rhid": 256, "gpool_every": 4, "rdrop": 0.0}, 0.15M params
+12:05:39 eval step 0: {"ce_true": 5.4762, "ce_other": 5.4776, "top1": 0.0117, "rce": 2.3016, "racc": 0.1133, "gacc": 0.0938, "adv": 0.0014}
+12:05:42 step 5 seen 0.00M lr 2.00e-05 gen 5.5500 rank 2.3284 | 54 pos/s (train time 0.0 min of 1.0)
+12:05:57 eval: {"ce_true": 3.78, "ce_other": 3.7719, "top1": 0.1836, "rce": 2.3275, "racc": 0.1445, "gacc": 0.0898, "adv": -0.008, "step": 134, "seen": 4288, "train_min": 0.252}
+12:06:05 step 200 seen 0.01M lr 7.20e-04 gen 4.3171 rank 2.2994 | 271 pos/s (train time 0.4 min of 1.0)
+12:06:16 eval: {"ce_true": 3.5715, "ce_other": 3.5474, "top1": 0.1758, "rce": 2.3025, "racc": 0.1055, "gacc": 0.0938, "adv": -0.0241, "step": 290, "seen": 9280, "train_min": 0.5535}
+12:06:29 step 400 seen 0.01M lr 1.48e-04 gen 3.3466 rank 2.2776 | 272 pos/s (train time 0.8 min of 1.0)
+12:06:34 eval: {"ce_true": 3.2347, "ce_other": 3.2093, "top1": 0.2539, "rce": 2.3108, "racc": 0.1289, "gacc": 0.0781, "adv": -0.0254, "step": 446, "seen": 14272, "train_min": 0.8541}
+12:06:43 final eval: {"ce_true": 3.1958, "ce_other": 3.1703, "top1": 0.2695, "rce": 2.3073, "racc": 0.1445, "gacc": 0.0859, "adv": -0.0255, "step": 523, "seen": 16736, "train_min": 1.0014}
+12:06:43 checkpoint choice: model.pt (final rce 2.3073, best 2.3025 at step 290)
+12:06:43 saved model.pt; 523 steps, 0.02M samples, 1.0 train-min
+training exit 0 elapsed 2.1 min
+checkpoint used for inference: C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\run\model.pt {'final_rce': 2.3073372840881348, 'best_rce': 2.3024957180023193, 'best_step': 290, 'use': 'model.pt'}
+inference exit codes [0] 1.4 min
+infer_gpu0.log dev: 40 games, 120 positions, loaded in 7 s
+done: 120 positions in 0 s = 703 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\feats\feat_dev.npz
+test: 40 games, 120 positions, loaded in 0 s
+done: 120 positions in 0 s = 827 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\feats\feat_test.npz
+calib: 40 games, 120 positions, loaded in 10 s
+done: 120 positions in 0 s = 759 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\feats\feat_calib.npz
+holdout: 40 games, 120 positions, loaded in 7 s
+done: 120 positions in 0 s = 776 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\feats\feat_holdout.npz
+feats\feat_calib.npz                            0.0 MB
+feats\feat_dev.npz                              0.0 MB
+feats\feat_holdout.npz                          0.0 MB
+feats\feat_test.npz                             0.0 MB
+infer_gpu0.log                                  0.0 MB
+run\best.pt                                     0.6 MB
+run\choice.json                                 0.0 MB
+run\ckpt.pt                                     0.6 MB
+run\history.json                                0.0 MB
+run\model.pt                                    0.6 MB
+run\train.log                                   0.0 MB
+total 0.06 h
+dry run exit 0
+  feats\feat_calib.npz                         0.01 MB
+  feats\feat_dev.npz                           0.01 MB
+  feats\feat_holdout.npz                       0.01 MB
+  feats\feat_test.npz                          0.01 MB
+  infer_gpu0.log                               0.00 MB
+  run\best.pt                                  0.61 MB
+  run\choice.json                              0.00 MB
+  run\ckpt.pt                                  0.61 MB
+  run\history.json                             0.00 MB
+  run\model.pt                                 0.61 MB
+  run\train.log                                0.00 MB
+train compat exit 0

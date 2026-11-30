@@ -1,0 +1,235 @@
+2026-11-17 23:50:40 start data/t1test2/bench/preds/cnn_v2_test.npz
+ckpt data/preds/cnn_v2/run/best.pth | epoch 12 | use_hd True | fast_settings (False, False)
+  predict 256 / 256
+test: 256 games -> data/t1test2/bench/preds/cnn_v2_test.npz (0.9 min)
+2026-11-17 23:54:41 done data/t1test2/bench/preds/cnn_v2_test.npz
+2026-11-17 23:54:42 start data/t1test2/bench/preds/cnn_v2b_test.npz
+ckpt data/preds/cnn_v2b/run/best.pth | epoch 18 | use_hd True | fast_settings (False, False)
+  predict 256 / 256
+test: 256 games -> data/t1test2/bench/preds/cnn_v2b_test.npz (0.1 min)
+2026-11-17 23:55:49 done data/t1test2/bench/preds/cnn_v2b_test.npz
+2026-11-17 23:55:49 start data/t1test2/bench/permove/full/feat_test.npz
+test: 150 games, 17071 positions, loaded in 2 s
+  1024 / 17071 positions, 27 pos/s
+  2048 / 17071 positions, 53 pos/s
+  3072 / 17071 positions, 77 pos/s
+  4096 / 17071 positions, 99 pos/s
+  5120 / 17071 positions, 121 pos/s
+  6144 / 17071 positions, 141 pos/s
+  7168 / 17071 positions, 161 pos/s
+  8192 / 17071 positions, 180 pos/s
+  9216 / 17071 positions, 197 pos/s
+  10240 / 17071 positions, 214 pos/s
+  11264 / 17071 positions, 230 pos/s
+  12288 / 17071 positions, 245 pos/s
+  13312 / 17071 positions, 258 pos/s
+  14336 / 17071 positions, 273 pos/s
+  15360 / 17071 positions, 285 pos/s
+  16384 / 17071 positions, 298 pos/s
+  17071 / 17071 positions, 274 pos/s
+done: 17071 positions in 62 s = 274 pos/s
+wrote data/t1test2/bench/permove/full/feat_test.npz
+2026-11-17 23:59:58 done data/t1test2/bench/permove/full/feat_test.npz
+2026-11-18 00:00:00 start data/t1test2/bench/permove/full_opp/feat_test.npz
+test: 150 games, 17131 positions, loaded in 0 s
+  1024 / 17131 positions, 249 pos/s
+  2048 / 17131 positions, 486 pos/s
+  3072 / 17131 positions, 647 pos/s
+  4096 / 17131 positions, 777 pos/s
+  5120 / 17131 positions, 894 pos/s
+  6144 / 17131 positions, 991 pos/s
+  7168 / 17131 positions, 1071 pos/s
+  8192 / 17131 positions, 1069 pos/s
+  9216 / 17131 positions, 1114 pos/s
+  10240 / 17131 positions, 1149 pos/s
+  11264 / 17131 positions, 1161 pos/s
+  12288 / 17131 positions, 1197 pos/s
+  13312 / 17131 positions, 1220 pos/s
+  14336 / 17131 positions, 1236 pos/s
+  15360 / 17131 positions, 1252 pos/s
+  16384 / 17131 positions, 1265 pos/s
+  17131 / 17131 positions, 910 pos/s
+done: 17131 positions in 19 s = 909 pos/s
+wrote data/t1test2/bench/permove/full_opp/feat_test.npz
+2026-11-18 00:03:38 done data/t1test2/bench/permove/full_opp/feat_test.npz
+2026-11-18 00:03:39 start data/t1test2/bench/permove/pc/feat_test.npz
+test: 150 games, 17071 positions, loaded in 0 s
+  1024 / 17071 positions, 281 pos/s
+  2048 / 17071 positions, 554 pos/s
+  3072 / 17071 positions, 772 pos/s
+  4096 / 17071 positions, 974 pos/s
+  5120 / 17071 positions, 1157 pos/s
+  6144 / 17071 positions, 1317 pos/s
+  7168 / 17071 positions, 1457 pos/s
+  8192 / 17071 positions, 1588 pos/s
+  9216 / 17071 positions, 1712 pos/s
+  10240 / 17071 positions, 1822 pos/s
+  11264 / 17071 positions, 1917 pos/s
+  12288 / 17071 positions, 2006 pos/s
+  13312 / 17071 positions, 2091 pos/s
+  14336 / 17071 positions, 2165 pos/s
+  15360 / 17071 positions, 2234 pos/s
+  16384 / 17071 positions, 2304 pos/s
+  17071 / 17071 positions, 2009 pos/s
+done: 17071 positions in 9 s = 2007 pos/s
+wrote data/t1test2/bench/permove/pc/feat_test.npz
+2026-11-18 00:04:07 done data/t1test2/bench/permove/pc/feat_test.npz
+2026-11-18 00:04:07 start data/t1test2/bench/permove/pc_opp/feat_test.npz
+test: 150 games, 17131 positions, loaded in 0 s
+  1024 / 17131 positions, 282 pos/s
+  2048 / 17131 positions, 551 pos/s
+  3072 / 17131 positions, 767 pos/s
+  4096 / 17131 positions, 961 pos/s
+  5120 / 17131 positions, 1143 pos/s
+  6144 / 17131 positions, 1303 pos/s
+  7168 / 17131 positions, 1448 pos/s
+  8192 / 17131 positions, 1581 pos/s
+  9216 / 17131 positions, 1703 pos/s
+  10240 / 17131 positions, 1813 pos/s
+  11264 / 17131 positions, 1918 pos/s
+  12288 / 17131 positions, 2009 pos/s
+  13312 / 17131 positions, 2095 pos/s
+  14336 / 17131 positions, 2177 pos/s
+  15360 / 17131 positions, 2254 pos/s
+  16384 / 17131 positions, 2325 pos/s
+  17131 / 17131 positions, 2004 pos/s
+done: 17131 positions in 9 s = 2004 pos/s
+wrote data/t1test2/bench/permove/pc_opp/feat_test.npz
+2026-11-18 00:04:35 done data/t1test2/bench/permove/pc_opp/feat_test.npz
+2026-11-18 00:04:35 start data/t1test2/bench/sid/sid_all_d20/emb_test_opp.npy
+[00:04:53] data/sid/sid_all_d20: checkpoint epoch 11 step 39721 | fast_settings (False, False)
+[00:04:55]   512 / 512  (291 sides/s)
+[00:04:55] wrote data/t1test2/bench/sid/sid_all_d20/emb_test_opp.npy (512 sides)
+2026-11-18 00:04:57 done data/t1test2/bench/sid/sid_all_d20/emb_test_opp.npy
+2026-11-18 00:04:57 start data/t1test2/bench/sid/sid_all_w192/emb_test_opp.npy
+[00:05:15] data/sid/sid_all_w192: checkpoint epoch 11 step 39721 | fast_settings (False, False)
+[00:05:17]   512 / 512  (286 sides/s)
+[00:05:17] wrote data/t1test2/bench/sid/sid_all_w192/emb_test_opp.npy (512 sides)
+2026-11-18 00:05:19 done data/t1test2/bench/sid/sid_all_w192/emb_test_opp.npy
+2026-11-18 00:05:19 start data/t1test2/preds/cnn_v2_test.npz
+ckpt data/preds/cnn_v2/run/best.pth | epoch 12 | use_hd True | fast_settings (False, False)
+  predict 256 / 14200
+  predict 13056 / 14200
+test: 14200 games -> data/t1test2/preds/cnn_v2_test.npz (2.8 min)
+2026-11-18 00:08:32 done data/t1test2/preds/cnn_v2_test.npz
+2026-11-18 00:08:32 start data/t1test2/preds/cnn_v2b_test.npz
+ckpt data/preds/cnn_v2b/run/best.pth | epoch 18 | use_hd True | fast_settings (False, False)
+  predict 256 / 14200
+  predict 13056 / 14200
+test: 14200 games -> data/t1test2/preds/cnn_v2b_test.npz (2.8 min)
+2026-11-18 00:12:09 done data/t1test2/preds/cnn_v2b_test.npz
+2026-11-18 00:12:10 start data/t1test2/permove/full/feat_test.npz
+test: 14200 games, 1554003 positions, loaded in 1 s
+  1024 / 1554003 positions, 211 pos/s
+  77824 / 1554003 positions, 1516 pos/s
+  154624 / 1554003 positions, 1572 pos/s
+  231424 / 1554003 positions, 1592 pos/s
+  308224 / 1554003 positions, 1595 pos/s
+  385024 / 1554003 positions, 1599 pos/s
+  461824 / 1554003 positions, 1597 pos/s
+  538624 / 1554003 positions, 1597 pos/s
+  615424 / 1554003 positions, 1596 pos/s
+  692224 / 1554003 positions, 1598 pos/s
+  769024 / 1554003 positions, 1599 pos/s
+  845824 / 1554003 positions, 1601 pos/s
+  922624 / 1554003 positions, 1602 pos/s
+  999424 / 1554003 positions, 1598 pos/s
+  1076224 / 1554003 positions, 1590 pos/s
+  1153024 / 1554003 positions, 1589 pos/s
+  1229824 / 1554003 positions, 1586 pos/s
+  1306624 / 1554003 positions, 1584 pos/s
+  1383424 / 1554003 positions, 1582 pos/s
+  1460224 / 1554003 positions, 1581 pos/s
+  1537024 / 1554003 positions, 1580 pos/s
+done: 1554003 positions in 988 s = 1573 pos/s
+wrote data/t1test2/permove/full/feat_test.npz
+2026-11-18 00:29:30 done data/t1test2/permove/full/feat_test.npz
+2026-11-18 00:29:31 start data/t1test2/permove/full_opp/feat_test.npz
+test: 14200 games, 1553498 positions, loaded in 1 s
+  1024 / 1553498 positions, 197 pos/s
+  77824 / 1553498 positions, 1461 pos/s
+  154624 / 1553498 positions, 1514 pos/s
+  231424 / 1553498 positions, 1535 pos/s
+  308224 / 1553498 positions, 1544 pos/s
+  385024 / 1553498 positions, 1548 pos/s
+  461824 / 1553498 positions, 1536 pos/s
+  538624 / 1553498 positions, 1529 pos/s
+  615424 / 1553498 positions, 1535 pos/s
+  692224 / 1553498 positions, 1541 pos/s
+  769024 / 1553498 positions, 1545 pos/s
+  845824 / 1553498 positions, 1549 pos/s
+  922624 / 1553498 positions, 1554 pos/s
+  999424 / 1553498 positions, 1559 pos/s
+  1076224 / 1553498 positions, 1564 pos/s
+  1153024 / 1553498 positions, 1568 pos/s
+  1229824 / 1553498 positions, 1572 pos/s
+  1306624 / 1553498 positions, 1574 pos/s
+  1383424 / 1553498 positions, 1577 pos/s
+  1460224 / 1553498 positions, 1580 pos/s
+  1537024 / 1553498 positions, 1577 pos/s
+done: 1553498 positions in 989 s = 1570 pos/s
+wrote data/t1test2/permove/full_opp/feat_test.npz
+2026-11-18 00:46:46 done data/t1test2/permove/full_opp/feat_test.npz
+2026-11-18 00:46:47 start data/t1test2/permove/pc/feat_test.npz
+test: 14200 games, 1554003 positions, loaded in 1 s
+  1024 / 1554003 positions, 273 pos/s
+  77824 / 1554003 positions, 2946 pos/s
+  154624 / 1554003 positions, 2701 pos/s
+  231424 / 1554003 positions, 2654 pos/s
+  308224 / 1554003 positions, 2616 pos/s
+  385024 / 1554003 positions, 2620 pos/s
+  461824 / 1554003 positions, 2639 pos/s
+  538624 / 1554003 positions, 2621 pos/s
+  615424 / 1554003 positions, 2604 pos/s
+  692224 / 1554003 positions, 2610 pos/s
+  769024 / 1554003 positions, 2614 pos/s
+  845824 / 1554003 positions, 2589 pos/s
+  922624 / 1554003 positions, 2562 pos/s
+  999424 / 1554003 positions, 2574 pos/s
+  1076224 / 1554003 positions, 2581 pos/s
+  1153024 / 1554003 positions, 2554 pos/s
+  1229824 / 1554003 positions, 2564 pos/s
+  1306624 / 1554003 positions, 2575 pos/s
+  1383424 / 1554003 positions, 2587 pos/s
+  1460224 / 1554003 positions, 2598 pos/s
+  1537024 / 1554003 positions, 2606 pos/s
+done: 1554003 positions in 599 s = 2595 pos/s
+wrote data/t1test2/permove/pc/feat_test.npz
+2026-11-18 00:57:48 done data/t1test2/permove/pc/feat_test.npz
+2026-11-18 00:57:49 start data/t1test2/permove/pc_opp/feat_test.npz
+test: 14200 games, 1553498 positions, loaded in 1 s
+  1024 / 1553498 positions, 295 pos/s
+  77824 / 1553498 positions, 2847 pos/s
+  154624 / 1553498 positions, 2789 pos/s
+  231424 / 1553498 positions, 2801 pos/s
+  308224 / 1553498 positions, 2787 pos/s
+  385024 / 1553498 positions, 2786 pos/s
+  461824 / 1553498 positions, 2787 pos/s
+  538624 / 1553498 positions, 2780 pos/s
+  615424 / 1553498 positions, 2761 pos/s
+  692224 / 1553498 positions, 2755 pos/s
+  769024 / 1553498 positions, 2754 pos/s
+  845824 / 1553498 positions, 2756 pos/s
+  922624 / 1553498 positions, 2760 pos/s
+  999424 / 1553498 positions, 2761 pos/s
+  1076224 / 1553498 positions, 2759 pos/s
+  1153024 / 1553498 positions, 2757 pos/s
+  1229824 / 1553498 positions, 2753 pos/s
+  1306624 / 1553498 positions, 2754 pos/s
+  1383424 / 1553498 positions, 2753 pos/s
+  1460224 / 1553498 positions, 2754 pos/s
+  1537024 / 1553498 positions, 2752 pos/s
+done: 1553498 positions in 566 s = 2745 pos/s
+wrote data/t1test2/permove/pc_opp/feat_test.npz
+2026-11-18 01:07:56 done data/t1test2/permove/pc_opp/feat_test.npz
+2026-11-18 01:07:57 start data/t1test2/sid/sid_all_d20/emb_test_opp.npy
+[01:08:22] data/sid/sid_all_d20: checkpoint epoch 11 step 39721 | fast_settings (False, False)
+[01:08:24]   512 / 14200  (295 sides/s)
+[01:08:38] wrote data/t1test2/sid/sid_all_d20/emb_test_opp.npy (14200 sides)
+2026-11-18 01:08:50 done data/t1test2/sid/sid_all_d20/emb_test_opp.npy
+2026-11-18 01:08:51 start data/t1test2/sid/sid_all_w192/emb_test_opp.npy
+[01:09:10] data/sid/sid_all_w192: checkpoint epoch 11 step 39721 | fast_settings (False, False)
+[01:09:12]   512 / 14200  (350 sides/s)
+[01:09:22] wrote data/t1test2/sid/sid_all_w192/emb_test_opp.npy (14200 sides)
+2026-11-18 01:09:30 done data/t1test2/sid/sid_all_w192/emb_test_opp.npy
+2026-11-18 01:09:30 TORCH SOURCES DONE

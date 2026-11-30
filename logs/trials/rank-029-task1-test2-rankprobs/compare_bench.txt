@@ -1,0 +1,8 @@
+cnn_v2   256 games | max |dlogp| 0.0017 mean 0.00036 | argmax equal 1.0000 | corr(expected level) 1.00000
+cnn_v2b  256 games | max |dlogp| 0.0013 mean 0.00025 | argmax equal 1.0000 | corr(expected level) 1.00000
+permove full     150 games | n_scored equal True | max |dfeat| 0.5955 (relative to max |feat| 5.07e-04) | corr of gen sums 1.000000
+permove full_opp 150 games | n_scored equal True | max |dfeat| 6.104e-05 (relative to max |feat| 4.83e-08) | corr of gen sums 1.000000
+permove pc       150 games | n_scored equal True | max |dfeat| 6.104e-05 (relative to max |feat| 6.90e-08) | corr of gen sums 1.000000
+permove pc_opp   150 games | n_scored equal True | max |dfeat| 6.104e-05 (relative to max |feat| 6.69e-08) | corr of gen sums 1.000000
+sid sid_all_d20  512 sides | cosine to stored min 1.00000 mean 0.999999
+sid sid_all_w192 512 sides | cosine to stored min 1.00000 mean 1.000000

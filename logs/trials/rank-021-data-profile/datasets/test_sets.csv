@@ -1,0 +1,3 @@
+split,questions,questions_5_games,questions_10_games,questions_15_games,questions_20_games,games,black_questions,white_questions,mixed_colour_questions,hd1_games_pct,moves_mean,white_games_pct
+Public,400,100,100,100,100,5000,189,211,0,23.1,222.6,54.1
+Private,400,100,100,100,100,5000,207,193,0,22.5,221.8,49.5

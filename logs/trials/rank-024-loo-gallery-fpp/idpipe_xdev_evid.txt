@@ -1,0 +1,11 @@
+[     6s] config(s) ['xdev'] stage evid | pool B [894359]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+GUARD ok: xdev ens_lab_poolB (as read by evid): every candidate is a gallery player
+GUARD ok: xdev ens_lab_poolB (as read by evid): rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev ens_lab_poolB (as read by evid): no side has its own owner as a candidate
+GUARD ok: xdev idc_lab_dev (as read by evid): every candidate is a gallery player
+GUARD ok: xdev nbq_q_dev: rows are exactly pool B
+[    16s] wrote data\oppid\xdev\LL_dev.npz {'LLa': (8, 380, 10), 'LLb': (8, 380, 10)}
+[    16s] xdev evid dev (label-free): mean P(nobody) 0.727 | share of opponent sides with top p > 0.5: 0.140 | B: expected matched sides per question 0.90, confident 0.04
+[    16s] done

@@ -1,0 +1,26 @@
+8f5796da1d29dbed4a6136f46276a4960c3823d8c7168757c2cf7744b63e2a3f *train_moves.npy
+6bf638bb7164295c1d82dc93eee32a2c7321e8ca07658f6fb0470555bf0cb5e2 *train_cap.npy
+9245787959b165fecef5c876826a0772e58d1a4e1fde38122b6b90b04ecfe383 *train_games.csv
+abe36572a09a2bcf16b1f48bdb805ed7704f29864c8310828fc460e1f3325118 *test_moves.npy
+8e6c1727d8e6f8e1e842975c9030e1761be9d3cd751774d7272f8693c1f9db0a *test_cap.npy
+534b125cedb3003c8042a9e72a4d51bb5027fc330240fe1b2b89d98dc2b730b9 *test_games.csv
+staged C:\Users\ttsh1\AppData\Local\Temp\kaggle_sszhhig7\aicup2026-go-packed: 8 files, 995.6 MB
+$ uvx --with six kaggle datasets create -p aicup2026-go-packed
+Starting upload for file SHA256SUMS.txt
+Upload successful: SHA256SUMS.txt (491B)
+Starting upload for file test_cap.npy
+Upload successful: test_cap.npy (4MB)
+Starting upload for file test_games.csv
+Upload successful: test_games.csv (777KB)
+Starting upload for file test_moves.npy
+Upload successful: test_moves.npy (4MB)
+Starting upload for file train_cap.npy
+Upload successful: train_cap.npy (423MB)
+Starting upload for file train_games.csv
+Upload successful: train_games.csv (94MB)
+Starting upload for file train_moves.npy
+Upload successful: train_moves.npy (423MB)
+Your private Dataset is being created. Please check progress at https://www.kaggle.com/datasets/haoping6028/aicup2026-go-packed
+took 26.0 min
+EXIT 0
+Mon Nov  9 09:45:18     2026

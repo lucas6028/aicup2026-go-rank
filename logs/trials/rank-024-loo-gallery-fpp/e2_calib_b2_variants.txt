@@ -1,0 +1,13 @@
+base B2 (alpha 1.460 beta -10.949): CE 0.8526 score 0.7594 | sum w 1.05
+  top-8 only (refit): CE 0.8564 score 0.7599
+  top-16 only (refit): CE 0.8505 score 0.7630
+  top-32 only (refit): CE 0.8462 score 0.7640
+  no owner merging: CE 0.8527 score 0.7598
+  beta + kappa * (mean z of the 9th-24th best): alpha 5.528 beta -28.923 kappa -4.073 | CE 0.8421 score 0.7677 | sum w 0.93, > 0.5: 0.38
+  beta + kappa * (z of the 64th best): alpha 5.370 beta -28.277 kappa -4.120 | CE 0.8367 score 0.7694 | sum w 1.08, > 0.5: 0.54
+  beta + kappa * (mean z of the 33rd-64th): alpha 5.342 beta -28.094 kappa -4.058 | CE 0.8381 score 0.7701 | sum w 1.04, > 0.5: 0.49
+  beta + kappa * (log question size): alpha 1.480 beta -11.045 kappa 0.178 | CE 0.8525 score 0.7586 | sum w 1.06, > 0.5: 0.36
+  tail-normalised z: alpha 1.096 beta -5.622 | CE 0.8794 score 0.7538 | sum w 0.42
+  labelled mass x 0.0 (refit): CE 0.8738 score 0.7554
+  labelled mass x 0.3 (refit): CE 0.8577 score 0.7575
+  labelled mass x 3.0 (refit): CE 0.8480 score 0.7609

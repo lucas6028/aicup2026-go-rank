@@ -1,0 +1,10 @@
+=== refit2.sh cv_a VARIANT=v2e [2026-11-22 08:47:46]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 src/stacker.py devcv --sources cnn,humansl,engine8,permove,permove_opp,hand,spread8 --variant ord_tau --member=cnn=data/preds/cnn_v2b/cnn_v2b_{split}.npz --member=permove=data/preds/permove/permove_pc_{split}.npz --member=permove=data/preds/permove/permove_d20_{split}.npz --member=permove_opp=data/preds/permove/permove_opp_{split}.npz --member=permove_opp=data/preds/permove/permove_d20_opp_{split}.npz --curve --out-tag v2e --stage R32 --note rank-032 stack v2e: cnn,humansl,engine8,permove,permove_opp,hand,spread8 --folds 0,1,2
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz', 'data/preds/permove/permove_d20_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz', 'data/preds/permove/permove_d20_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  stored folds [0, 1, 2] in partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8__v2e.npz (63 s); run --combine when all 5 folds are stored
+--- cv_a: exit 0, 65 s [2026-11-22 08:48:51]

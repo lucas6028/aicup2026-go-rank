@@ -1,0 +1,16 @@
+=== refit2.sh combine VARIANT=v2e [2026-11-22 08:49:30]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 src/stacker.py devcv --sources cnn,humansl,engine8,permove,permove_opp,hand,spread8 --variant ord_tau --member=cnn=data/preds/cnn_v2b/cnn_v2b_{split}.npz --member=permove=data/preds/permove/permove_pc_{split}.npz --member=permove=data/preds/permove/permove_d20_{split}.npz --member=permove_opp=data/preds/permove/permove_opp_{split}.npz --member=permove_opp=data/preds/permove/permove_d20_opp_{split}.npz --curve --out-tag v2e --stage R32 --note rank-032 stack v2e: cnn,humansl,engine8,permove,permove_opp,hand,spread8 --combine
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz', 'data/preds/permove/permove_d20_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz', 'data/preds/permove/permove_d20_opp_{split}.npz']
+  combined 5 stored folds from partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8__v2e.npz (features sha a8ca123a8695)
+devcv ord_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6773 +/- 0.0089 (player-bootstrap SE)   draw0 0.6640   exact 0.5253
+  secondary expscore 0.6770 +/- 0.0091 (player-bootstrap SE)   draw0 0.6657   exact 0.5247
+  secondary argmax   0.6768 +/- 0.0091 (player-bootstrap SE)   draw0 0.6633   exact 0.5251
+  per-level (balanced): D 0.831  C 0.679  B 0.690  A 0.626  1D 0.584  2D 0.548  3D 0.609  4D 0.654  5D 0.702  6D 0.849
+  lambda per fold [0.001, 0.0001, 0.01, 0.001, 0.01] | alpha ['0.04', '0.04', '0.04', '0.04', '0.04'] | F=99 | 4 s
+  curve (balanced/expscore): n5=0.6153/0.6134 n10=0.6778/0.6772 n15=0.7027/0.7022 n20=0.7149/0.7138
+--- combine: exit 0, 9 s [2026-11-22 08:49:39]

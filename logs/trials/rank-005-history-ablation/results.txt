@@ -1,0 +1,15 @@
+sanity: same questions as rank-003: True | zero_250 vs rank-003 logits max abs diff 0
+
+variant    game acc   q exact    q score   vs zero_250 (+-1 SE)  retained
+zero_250      23.4%     36.0%     0.5016       +0.0000 +- 0.0000      100%
+          per-game answer counts [3459, 1140, 3043, 1188, 1179, 1769, 2169, 1095, 974, 3851]
+zero_100      13.6%     10.8%     0.1470       -0.3546 +- 0.0098       -8%
+          per-game answer counts [15042, 285, 288, 304, 305, 64, 1252, 403, 139, 1785]
+zero_25       10.2%     10.0%     0.1368       -0.3648 +- 0.0098      -11%
+          per-game answer counts [19276, 0, 0, 0, 0, 0, 58, 0, 0, 533]
+zero_1         9.9%     10.0%     0.1368       -0.3648 +- 0.0102      -11%
+          per-game answer counts [0, 0, 0, 0, 0, 0, 0, 0, 0, 19867]
+repeat_1      14.0%     14.5%     0.2086       -0.2930 +- 0.0111       11%
+          per-game answer counts [3336, 132, 1249, 330, 1449, 360, 2282, 183, 818, 9728]
+
+reference: always answering "A" scores 0.1736 on balanced val (0% retained)

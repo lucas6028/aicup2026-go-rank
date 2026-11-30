@@ -1,0 +1,7 @@
+SET holdout, draws 0-7, 460 questions per draw, 492 players
+  stack alone            expscore 0.6930 +- 0.0115 | balanced 0.6940 | CE 1.0712 | n=5/10/15/20: 0.628 / 0.691 / 0.717 / 0.736
+data/oppid/xho/LL_holdout_e2.npz+data/oppid/xho/LLb2_e2_holdout.npz
+  stack x A              expscore 0.7752 +- 0.0105 | balanced 0.7710 | CE 0.8462 | n=5/10/15/20: 0.708 / 0.770 / 0.806 / 0.813
+  stack x A x B          expscore 0.7976 +- 0.0101 | balanced 0.7948 | CE 0.8299 | n=5/10/15/20: 0.740 / 0.797 / 0.821 / 0.829
+  A alone                expscore 0.7350 +- 0.0108 | balanced 0.7362 | CE 0.9771 | n=5/10/15/20: 0.643 / 0.745 / 0.763 / 0.792
+  B alone                expscore 0.6229 +- 0.0128 | balanced 0.6229 | CE 1.8265 | n=5/10/15/20: 0.578 / 0.625 / 0.637 / 0.656

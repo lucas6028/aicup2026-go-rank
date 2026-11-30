@@ -1,0 +1,23 @@
+summed sid_all_d20_sym
+summed sid_all_w192_sym
+prototypes 14615 (player x colour, >= 5 games)
+nearest other player: cosine 50/90/99/99.9%: [0.761 0.87  0.949 0.98 ] | gap: [0.018 0.063 0.168 0.294] | level equal overall 0.375, within one 0.742
+by gap to the second nearest (all prototypes):
+  gap 0.30-1.00:    11 | mutual 1.000 | level equal 0.818, within one 0.909 | median smaller file 22
+  gap 0.20-0.30:    72 | mutual 1.000 | level equal 0.528, within one 0.861 | median smaller file 29
+  gap 0.15-0.20:   124 | mutual 0.984 | level equal 0.597, within one 0.847 | median smaller file 26
+  gap 0.10-0.15:   366 | mutual 0.883 | level equal 0.546, within one 0.852 | median smaller file 18
+  gap 0.07-0.10:   623 | mutual 0.668 | level equal 0.377, within one 0.762 | median smaller file 21
+  gap 0.05-0.07:  1033 | mutual 0.461 | level equal 0.380, within one 0.746 | median smaller file 22
+  gap 0.03-0.05:  2485 | mutual 0.362 | level equal 0.365, within one 0.736 | median smaller file 21
+  gap 0.00-0.03:  9901 | mutual 0.207 | level equal 0.365, within one 0.735 | median smaller file 21
+pairs with gap >= 0.10, by the smaller file (games of that colour):
+    5-9   :  103 | level equal 0.670, within one 0.932 | mean |difference| 0.46
+   10-19  :  163 | level equal 0.479, within one 0.798 | mean |difference| 0.95
+   20-39  :  144 | level equal 0.528, within one 0.861 | mean |difference| 0.67
+   40-79  :  101 | level equal 0.634, within one 0.901 | mean |difference| 0.58
+   80-+   :   62 | level equal 0.548, within one 0.774 | mean |difference| 0.98
+the same for the QUERY prototype small (its own file 5-19 games), whatever the size of the match:
+  gap >= 0.07:  446 | level equal 0.498, within one 0.825
+  gap >= 0.10:  213 | level equal 0.601, within one 0.878
+  gap >= 0.15:   54 | level equal 0.593, within one 0.852

@@ -1,0 +1,537 @@
+[{"stream_name":"stdout","time":1.754318278,"data":"cfg {'mode': 'chain1', 'train_min': 620.0, 'guard_h': 11.3, 'infer_min_est': 90.0, 'infer_positions': 17000000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '512', '--ch', '128', '--blocks', '20', '--lr', '1e-3', '--eval-every-min', '20', '--ckpt-every-min', '30', '--mon-positions', '32768'], 'infer_args': [], 'schedule_min': 1160.0, 'eval_frac': 0.03, 'train_overhead_min': 5}\n"}
+,{"stream_name":"stdout","time":2.286655264,"data":"code dataset /kaggle/input/datasets/haoping6028/aicup2026-go-permove-src ['bench.py', 'board.py', 'calib.py', 'calib_players.csv', 'calib_pool_gids.txt', 'check_board.py', 'check_outputs.py', 'data.py', 'evalkit.py', 'infer.py', 'model.py', 'players_v2.csv', 'pools_v2.csv', 'profile_step.py', 'train.py', 'train_drop.csv', 'train_hd.csv'] | packed /kaggle/input/datasets/haoping6028/aicup2026-go-packed\n"}
+,{"stream_name":"stdout","time":5.141077834,"data":"8f5796da1d29dbed4a6136f46276a4960c3823d8c7168757c2cf7744b63e2a3f *train_moves.npy\n"}
+,{"stream_name":"stdout","time":5.141102307,"data":"6bf638bb7164295c1d82dc93eee32a2c7321e8ca07658f6fb0470555bf0cb5e2 *train_cap.npy\n"}
+,{"stream_name":"stdout","time":5.141107169,"data":"9245787959b165fecef5c876826a0772e58d1a4e1fde38122b6b90b04ecfe383 *train_games.csv\n"}
+,{"stream_name":"stdout","time":5.141110519,"data":"abe36572a09a2bcf16b1f48bdb805ed7704f29864c8310828fc460e1f3325118 *test_moves.npy\n"}
+,{"stream_name":"stdout","time":5.141113894,"data":"8e6c1727d8e6f8e1e842975c9030e1761be9d3cd751774d7272f8693c1f9db0a *test_cap.npy\n"}
+,{"stream_name":"stdout","time":5.141117915,"data":"534b125cedb3003c8042a9e72a4d51bb5027fc330240fe1b2b89d98dc2b730b9 *test_games.csv\n"}
+,{"stream_name":"stdout","time":5.141121682,"data":"\n"}
+,{"stream_name":"stdout","time":5.173639516,"data":"Sat Nov 21 00:08:54 2026       \n"}
+,{"stream_name":"stdout","time":5.17366362,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":5.173668094,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":5.173671821,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":5.17367702,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":5.173684822,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":5.173687548,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":5.173690917,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":5.249793454,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":5.249817696,"data":"| N/A   51C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":5.249822842,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":5.249827269,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":5.249831396,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":5.249835767,"data":"| N/A   56C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":5.2498528,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":5.249856743,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":5.250364488,"data":"\n"}
+,{"stream_name":"stdout","time":5.250375057,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":5.250378881,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":5.250382537,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":5.250386166,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":5.250390102,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":5.251908376,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":5.25192375,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":264.979814239,"data":"gpu Tesla T4 | torch 2.11.0+cu130 | batch 512\n"}
+,{"stream_name":"stdout","time":264.979852529,"data":"board rebuild only: 1.6 ms / batch of 512 = 322227 pos/s\n"}
+,{"stream_name":"stdout","time":264.979881107,"data":"20x128  fp16 NCHW 6.37M params | train 559 ms/step = 916 pos/s (peak 4.38 GiB) | inference 2885 pos/s\n"}
+,{"stream_name":"stdout","time":264.979886425,"data":"20x128  fp16 NHWC 6.37M params | train 428 ms/step = 1197 pos/s (peak 5.03 GiB) | inference 3539 pos/s\n"}
+,{"stream_name":"stdout","time":264.979890989,"data":"20x128  fp32 NCHW 6.37M params | train 1260 ms/step = 406 pos/s (peak 8.90 GiB) | inference 1235 pos/s\n"}
+,{"stream_name":"stdout","time":264.979896013,"data":"20x128  fp32 NHWC 6.37M params | train 2041 ms/step = 251 pos/s (peak 9.08 GiB) | inference 672 pos/s\n"}
+,{"stream_name":"stdout","time":264.979900897,"data":"BEST_CONFIG 20x128 amp 1 channels_last 1 train 1197 pos/s inference 3539 pos/s\n"}
+,{"stream_name":"stdout","time":264.979905759,"data":" \n"}
+,{"stream_name":"stdout","time":264.980424001,"data":"precision/layout ['--amp', '1', '--channels-last', '1'] | single-GPU inference rate 3539.0\n"}
+,{"stream_name":"stdout","time":266.912828501,"data":"00:13:15 args {\"root\": \"/tmp/proj\", \"data_dir\": null, \"trial_dir\": null, \"out\": \"/kaggle/working/scaling_1gpu\", \"device\": \"cuda\", \"budget_min\": 30, \"batch\": 512, \"ch\": 128, \"blocks\": 20, \"pch\": 64, \"lr\": 0.001, \"wd\": 0.01, \"lam\": 1.0, \"rank_dropout\": 0.0, \"rank_ls\": 0.0, \"max_train_games\": 0, \"eval_every_min\": 20.0, \"ckpt_every_min\": 30.0, \"mon_positions\": 32768, \"seed\": 0, \"use_hd\": 1, \"hd_csv\": \"/tmp/proj/data/train_hd.csv\", \"channels_last\": 1, \"amp\": 1, \"bench\": 300, \"schedule_min\": null, \"resume\": \"\"} | world 1\n"}
+,{"stream_name":"stdout","time":267.099835547,"data":"00:13:15 gpu Tesla T4 x 1, torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":269.664363628,"data":"00:13:18 calib_players.csv sha256 53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c\n"}
+,{"stream_name":"stdout","time":269.848793547,"data":"00:13:18 leak guard: training games 698408 of 6559 players; calib games 76047 of 400 players; train\u0026dev 0, train\u0026holdout 0, train\u0026calib 0, calib\u0026(dev|holdout) 0\n"}
+,{"stream_name":"stdout","time":271.644826635,"data":"00:13:20 evalkit.assert_no_leak(train gids, dev/holdout) and (calib gids, dev): OK; train gids subset of evalkit.train_gids()\n"}
+,{"stream_name":"stdout","time":277.71266682,"data":"00:13:26 training positions (own moves) 77797968 in 698408 games\n"}
+,{"stream_name":"stdout","time":278.19084747,"data":"00:13:27 model {\"cin\": 26, \"ch\": 128, \"blocks\": 20, \"pch\": 64, \"khid\": 8, \"rhid\": 256, \"gpool_every\": 4, \"rdrop\": 0.0}, 6.37M params\n"}
+,{"stream_name":"stdout","time":283.336767202,"data":"00:13:32 step 5 seen 0.00M lr 2.00e-05 gen 5.5449 rank 2.3089 | 603 pos/s (train time 0.0 min of 30.0)\n"}
+,{"stream_name":"stdout","time":369.375504206,"data":"00:14:58 step 200 seen 0.10M lr 9.99e-04 gen 3.3768 rank 2.2809 | 1160 pos/s (train time 1.4 min of 30.0)\n"}
+,{"stream_name":"stdout","time":413.415836051,"data":"00:15:42 step 300 seen 0.15M lr 9.95e-04 gen 2.4953 rank 2.2287 | 1163 pos/s (train time 2.2 min of 30.0)\n"}
+,{"stream_name":"stdout","time":413.415897394,"data":"00:15:42 bench done\n"}
+,{"stream_name":"stdout","time":414.379163769,"data":"scaling bench 1 GPU(s): exit 0, 1163 pos/s\n"}
+,{"stream_name":"stderr","time":416.178725672,"data":"\n"}
+,{"stream_name":"stderr","time":416.178749787,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":416.178755203,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":416.178761943,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":418.940413934,"data":"00:15:47 args {\"root\": \"/tmp/proj\", \"data_dir\": null, \"trial_dir\": null, \"out\": \"/kaggle/working/scaling_2gpu\", \"device\": \"cuda\", \"budget_min\": 30, \"batch\": 512, \"ch\": 128, \"blocks\": 20, \"pch\": 64, \"lr\": 0.001, \"wd\": 0.01, \"lam\": 1.0, \"rank_dropout\": 0.0, \"rank_ls\": 0.0, \"max_train_games\": 0, \"eval_every_min\": 20.0, \"ckpt_every_min\": 30.0, \"mon_positions\": 32768, \"seed\": 0, \"use_hd\": 1, \"hd_csv\": \"/tmp/proj/data/train_hd.csv\", \"channels_last\": 1, \"amp\": 1, \"bench\": 300, \"schedule_min\": null, \"resume\": \"\"} | world 2\n"}
+,{"stream_name":"stdout","time":418.942049698,"data":"00:15:47 gpu Tesla T4 x 2, torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":421.150209846,"data":"00:15:50 calib_players.csv sha256 53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c\n"}
+,{"stream_name":"stdout","time":421.342264181,"data":"00:15:50 leak guard: training games 698408 of 6559 players; calib games 76047 of 400 players; train\u0026dev 0, train\u0026holdout 0, train\u0026calib 0, calib\u0026(dev|holdout) 0\n"}
+,{"stream_name":"stdout","time":422.977214626,"data":"00:15:51 evalkit.assert_no_leak(train gids, dev/holdout) and (calib gids, dev): OK; train gids subset of evalkit.train_gids()\n"}
+,{"stream_name":"stderr","time":422.979752926,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":422.979770054,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":422.981508229,"data":"[rank0]:[W1121 00:15:51.767950413 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stdout","time":426.388701238,"data":"00:15:55 training positions (own moves) 77797968 in 698408 games\n"}
+,{"stream_name":"stdout","time":427.765647277,"data":"00:15:56 model {\"cin\": 26, \"ch\": 128, \"blocks\": 20, \"pch\": 64, \"khid\": 8, \"rhid\": 256, \"gpool_every\": 4, \"rdrop\": 0.0}, 6.37M params\n"}
+,{"stream_name":"stdout","time":432.041678174,"data":"00:16:00 step 5 seen 0.01M lr 2.00e-05 gen 5.5414 rank 2.3088 | 1198 pos/s (train time 0.0 min of 30.0)\n"}
+,{"stream_name":"stdout","time":520.494616135,"data":"00:17:29 step 200 seen 0.20M lr 9.99e-04 gen 3.2367 rank 2.2685 | 2257 pos/s (train time 1.5 min of 30.0)\n"}
+,{"stream_name":"stdout","time":567.770734791,"data":"00:18:16 step 300 seen 0.31M lr 9.95e-04 gen 2.3614 rank 2.2045 | 2166 pos/s (train time 2.3 min of 30.0)\n"}
+,{"stream_name":"stdout","time":567.771084604,"data":"00:18:16 bench done\n"}
+,{"stream_name":"stderr","time":567.771286514,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":567.771305659,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":569.754984746,"data":"scaling bench 2 GPU(s): exit 0, 2166 pos/s\n"}
+,{"stream_name":"stdout","time":569.755012293,"data":"DDP scaling check: 1 GPU 1163 pos/s, 2 GPUs 2166 pos/s, ratio 1.86 -\u003e train on 2 GPU(s)\n"}
+,{"stream_name":"stdout","time":569.755165591,"data":"setup 9.5 min; inference estimate 0.0 min; session 620.0 train-min (guard allows 634.5): cumulative 0.00 -\u003e 620.00 of the 1160.0-min schedule, on 2 GPU(s)\n"}
+,{"stream_name":"stdout","time":569.755444742,"data":"/usr/bin/python3 -m torch.distributed.run --standalone --nproc_per_node=2 /tmp/proj/src/permove/train.py --root /tmp/proj --out /kaggle/working/run --budget-min 620.0000 --schedule-min 1160.0000 --batch 512 --ch 128 --blocks 20 --lr 1e-3 --eval-every-min 20 --ckpt-every-min 30 --mon-positions 32768 --use-hd 1 --hd-csv /tmp/proj/data/train_hd.csv --amp 1 --channels-last 1\n"}
+,{"stream_name":"stderr","time":571.54411804,"data":"\n"}
+,{"stream_name":"stderr","time":571.54415089,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":571.54415717,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":571.544164851,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":574.363159243,"data":"00:18:23 args {\"root\": \"/tmp/proj\", \"data_dir\": null, \"trial_dir\": null, \"out\": \"/kaggle/working/run\", \"device\": \"cuda\", \"budget_min\": 620.0, \"batch\": 512, \"ch\": 128, \"blocks\": 20, \"pch\": 64, \"lr\": 0.001, \"wd\": 0.01, \"lam\": 1.0, \"rank_dropout\": 0.0, \"rank_ls\": 0.0, \"max_train_games\": 0, \"eval_every_min\": 20.0, \"ckpt_every_min\": 30.0, \"mon_positions\": 32768, \"seed\": 0, \"use_hd\": 1, \"hd_csv\": \"/tmp/proj/data/train_hd.csv\", \"channels_last\": 1, \"amp\": 1, \"bench\": 0, \"schedule_min\": 1160.0, \"resume\": \"\"} | world 2\n"}
+,{"stream_name":"stdout","time":574.364489909,"data":"00:18:23 gpu Tesla T4 x 2, torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":576.449383577,"data":"00:18:25 calib_players.csv sha256 53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c\n"}
+,{"stream_name":"stdout","time":576.634801959,"data":"00:18:25 leak guard: training games 698408 of 6559 players; calib games 76047 of 400 players; train\u0026dev 0, train\u0026holdout 0, train\u0026calib 0, calib\u0026(dev|holdout) 0\n"}
+,{"stream_name":"stdout","time":578.354186206,"data":"00:18:27 evalkit.assert_no_leak(train gids, dev/holdout) and (calib gids, dev): OK; train gids subset of evalkit.train_gids()\n"}
+,{"stream_name":"stderr","time":578.354992814,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":578.355031877,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":578.355612533,"data":"[rank0]:[W1121 00:18:27.143257208 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stdout","time":581.14802597,"data":"00:18:30 training positions (own moves) 77797968 in 698408 games\n"}
+,{"stream_name":"stdout","time":582.576674648,"data":"00:18:31 model {\"cin\": 26, \"ch\": 128, \"blocks\": 20, \"pch\": 64, \"khid\": 8, \"rhid\": 256, \"gpool_every\": 4, \"rdrop\": 0.0}, 6.37M params\n"}
+,{"stream_name":"stdout","time":593.035691942,"data":"00:18:41 eval step 0: {\"ce_true\": 5.4755, \"ce_other\": 5.4756, \"top1\": 0.0068, \"rce\": 2.3048, \"racc\": 0.0965, \"gacc\": 0.0999, \"adv\": 0.0}\n"}
+,{"stream_name":"stdout","time":597.423887277,"data":"00:18:46 step 5 seen 0.01M lr 2.00e-05 gen 5.5414 rank 2.3088 | 345 pos/s (train time 0.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":693.318650923,"data":"00:20:22 step 200 seen 0.20M lr 4.57e-05 gen 4.4358 rank 2.2981 | 2082 pos/s (train time 1.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":794.55038143,"data":"00:22:03 step 400 seen 0.41M lr 9.41e-05 gen 3.0531 rank 2.2805 | 2023 pos/s (train time 3.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":896.96383665,"data":"00:23:45 step 600 seen 0.61M lr 1.43e-04 gen 2.4819 rank 2.2449 | 2000 pos/s (train time 5.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1000.920051368,"data":"00:25:29 step 800 seen 0.82M lr 1.93e-04 gen 2.3088 rank 2.1980 | 1970 pos/s (train time 6.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1104.957571332,"data":"00:27:13 step 1000 seen 1.02M lr 2.43e-04 gen 2.2121 rank 2.1706 | 1969 pos/s (train time 8.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1209.173971318,"data":"00:28:58 step 1200 seen 1.23M lr 2.93e-04 gen 2.1612 rank 2.1575 | 1965 pos/s (train time 10.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1313.554113414,"data":"00:30:42 step 1400 seen 1.43M lr 3.43e-04 gen 2.1078 rank 2.1483 | 1962 pos/s (train time 11.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1417.926515074,"data":"00:32:26 step 1600 seen 1.64M lr 3.92e-04 gen 2.0831 rank 2.1382 | 1962 pos/s (train time 13.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1522.236536278,"data":"00:34:11 step 1800 seen 1.84M lr 4.42e-04 gen 2.0443 rank 2.1298 | 1963 pos/s (train time 15.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1626.476012639,"data":"00:35:55 step 2000 seen 2.05M lr 4.92e-04 gen 2.0183 rank 2.1286 | 1965 pos/s (train time 17.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1731.011501358,"data":"00:37:39 step 2200 seen 2.25M lr 5.42e-04 gen 2.0039 rank 2.1243 | 1959 pos/s (train time 18.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1792.570680481,"data":"00:38:41 eval: {\"ce_true\": 1.9806, \"ce_other\": 1.9895, \"top1\": 0.4661, \"rce\": 2.1873, \"racc\": 0.1562, \"gacc\": 0.1222, \"adv\": 0.0089, \"step\": 2300, \"seen\": 2355200, \"train_min\": 19.7467}\n"}
+,{"stream_name":"stdout","time":1844.200665037,"data":"00:39:33 step 2400 seen 2.46M lr 5.92e-04 gen 1.9826 rank 2.1207 | 1809 pos/s (train time 20.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":1947.747703705,"data":"00:41:16 step 2600 seen 2.66M lr 6.41e-04 gen 1.9539 rank 2.1130 | 1978 pos/s (train time 22.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2051.886948981,"data":"00:43:00 step 2800 seen 2.87M lr 6.91e-04 gen 1.9507 rank 2.1122 | 1967 pos/s (train time 24.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2155.655703334,"data":"00:44:44 step 3000 seen 3.07M lr 7.41e-04 gen 1.9255 rank 2.1068 | 1974 pos/s (train time 25.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2259.885577541,"data":"00:46:28 step 3200 seen 3.28M lr 7.91e-04 gen 1.9191 rank 2.1015 | 1965 pos/s (train time 27.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2363.506013778,"data":"00:48:12 step 3400 seen 3.48M lr 8.40e-04 gen 1.9010 rank 2.0984 | 1976 pos/s (train time 29.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2467.643626427,"data":"00:49:56 step 3600 seen 3.69M lr 8.90e-04 gen 1.8828 rank 2.0953 | 1967 pos/s (train time 31.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2571.265151669,"data":"00:51:40 step 3800 seen 3.89M lr 9.40e-04 gen 1.8648 rank 2.0874 | 1976 pos/s (train time 32.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2674.97975863,"data":"00:53:23 step 4000 seen 4.10M lr 9.89e-04 gen 1.8555 rank 2.0867 | 1975 pos/s (train time 34.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2778.181145752,"data":"00:55:07 step 4200 seen 4.30M lr 1.00e-03 gen 1.8420 rank 2.0812 | 1984 pos/s (train time 36.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2882.009755176,"data":"00:56:50 step 4400 seen 4.51M lr 1.00e-03 gen 1.8315 rank 2.0804 | 1972 pos/s (train time 37.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":2985.377817038,"data":"00:58:34 step 4600 seen 4.71M lr 1.00e-03 gen 1.8107 rank 2.0751 | 1981 pos/s (train time 39.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":3002.750762452,"data":"00:58:51 eval: {\"ce_true\": 1.8099, \"ce_other\": 1.8242, \"top1\": 0.4987, \"rce\": 2.1206, \"racc\": 0.174, \"gacc\": 0.1068, \"adv\": 0.0143, \"step\": 4615, \"seen\": 4725760, \"train_min\": 39.7401}\n"}
+,{"stream_name":"stdout","time":3097.845271423,"data":"01:00:26 step 4800 seen 4.92M lr 1.00e-03 gen 1.7975 rank 2.0716 | 1821 pos/s (train time 41.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":3200.543272563,"data":"01:02:09 step 5000 seen 5.12M lr 1.00e-03 gen 1.7939 rank 2.0706 | 1994 pos/s (train time 43.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":3304.020389242,"data":"01:03:52 step 5200 seen 5.32M lr 1.00e-03 gen 1.7898 rank 2.0668 | 1979 pos/s (train time 44.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":3407.260834605,"data":"01:05:36 step 5400 seen 5.53M lr 1.00e-03 gen 1.7681 rank 2.0660 | 1984 pos/s (train time 46.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":3510.641386008,"data":"01:07:19 step 5600 seen 5.73M lr 1.00e-03 gen 1.7611 rank 2.0633 | 1981 pos/s (train time 48.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":3614.216375194,"data":"01:09:03 step 5800 seen 5.94M lr 1.00e-03 gen 1.7603 rank 2.0554 | 1977 pos/s (train time 49.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":3717.360953228,"data":"01:10:46 step 6000 seen 6.14M lr 9.99e-04 gen 1.7512 rank 2.0560 | 1986 pos/s (train time 51.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":3821.100121839,"data":"01:12:29 step 6200 seen 6.35M lr 9.99e-04 gen 1.7384 rank 2.0529 | 1974 pos/s (train time 53.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":3924.034738665,"data":"01:14:12 step 6400 seen 6.55M lr 9.99e-04 gen 1.7453 rank 2.0499 | 1990 pos/s (train time 55.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4027.400263433,"data":"01:15:56 step 6600 seen 6.76M lr 9.99e-04 gen 1.7342 rank 2.0557 | 1981 pos/s (train time 56.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4130.66895068,"data":"01:17:39 step 6800 seen 6.96M lr 9.99e-04 gen 1.7249 rank 2.0516 | 1983 pos/s (train time 58.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4212.6022817,"data":"01:19:01 eval: {\"ce_true\": 1.7306, \"ce_other\": 1.7483, \"top1\": 0.5143, \"rce\": 2.0836, \"racc\": 0.186, \"gacc\": 0.1166, \"adv\": 0.0177, \"step\": 6940, \"seen\": 7106560, \"train_min\": 59.7285}\n"}
+,{"stream_name":"stdout","time":4243.023620554,"data":"01:19:31 step 7000 seen 7.17M lr 9.99e-04 gen 1.7277 rank 2.0470 | 1823 pos/s (train time 60.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4345.689587843,"data":"01:21:14 step 7200 seen 7.37M lr 9.99e-04 gen 1.7059 rank 2.0447 | 1995 pos/s (train time 61.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4448.240200521,"data":"01:22:57 step 7400 seen 7.58M lr 9.98e-04 gen 1.7146 rank 2.0450 | 1997 pos/s (train time 63.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4551.342846839,"data":"01:24:40 step 7600 seen 7.78M lr 9.98e-04 gen 1.7083 rank 2.0434 | 1986 pos/s (train time 65.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4654.004876033,"data":"01:26:22 step 7800 seen 7.99M lr 9.98e-04 gen 1.6997 rank 2.0404 | 1995 pos/s (train time 67.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4757.132033423,"data":"01:28:05 step 8000 seen 8.19M lr 9.98e-04 gen 1.7117 rank 2.0388 | 1986 pos/s (train time 68.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4859.607799174,"data":"01:29:48 step 8200 seen 8.40M lr 9.98e-04 gen 1.7011 rank 2.0378 | 1999 pos/s (train time 70.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":4962.292509334,"data":"01:31:31 step 8400 seen 8.60M lr 9.97e-04 gen 1.6990 rank 2.0376 | 1994 pos/s (train time 72.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5064.995843161,"data":"01:33:13 step 8600 seen 8.81M lr 9.97e-04 gen 1.6925 rank 2.0331 | 1994 pos/s (train time 73.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5167.712884822,"data":"01:34:56 step 8800 seen 9.01M lr 9.97e-04 gen 1.6928 rank 2.0334 | 1994 pos/s (train time 75.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5270.469684167,"data":"01:36:39 step 9000 seen 9.22M lr 9.97e-04 gen 1.6870 rank 2.0300 | 1993 pos/s (train time 77.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5373.572410153,"data":"01:38:22 step 9200 seen 9.42M lr 9.96e-04 gen 1.6868 rank 2.0318 | 1986 pos/s (train time 79.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5422.561662911,"data":"01:39:11 eval: {\"ce_true\": 1.6904, \"ce_other\": 1.7096, \"top1\": 0.5191, \"rce\": 2.0705, \"racc\": 0.1899, \"gacc\": 0.1017, \"adv\": 0.0192, \"step\": 9277, \"seen\": 9499648, \"train_min\": 79.7222}\n"}
+,{"stream_name":"stdout","time":5484.953603878,"data":"01:40:13 step 9400 seen 9.63M lr 9.96e-04 gen 1.6787 rank 2.0240 | 1839 pos/s (train time 80.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5587.208179929,"data":"01:41:56 step 9600 seen 9.83M lr 9.96e-04 gen 1.6841 rank 2.0280 | 2003 pos/s (train time 82.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5689.763987996,"data":"01:43:38 step 9800 seen 10.04M lr 9.95e-04 gen 1.6742 rank 2.0252 | 1997 pos/s (train time 84.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5792.037902116,"data":"01:45:20 step 10000 seen 10.24M lr 9.95e-04 gen 1.6683 rank 2.0269 | 2002 pos/s (train time 85.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5894.753068902,"data":"01:47:03 step 10200 seen 10.44M lr 9.95e-04 gen 1.6674 rank 2.0223 | 1994 pos/s (train time 87.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":5997.870593771,"data":"01:48:46 step 10400 seen 10.65M lr 9.94e-04 gen 1.6678 rank 2.0265 | 1986 pos/s (train time 89.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":6100.247393675,"data":"01:50:29 step 10600 seen 10.85M lr 9.94e-04 gen 1.6603 rank 2.0222 | 2000 pos/s (train time 91.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":6202.081853085,"data":"01:52:10 step 10800 seen 11.06M lr 9.94e-04 gen 1.6643 rank 2.0210 | 2011 pos/s (train time 92.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":6304.077482001,"data":"01:53:52 step 11000 seen 11.26M lr 9.93e-04 gen 1.6543 rank 2.0191 | 2008 pos/s (train time 94.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":6405.505661897,"data":"01:55:34 step 11200 seen 11.47M lr 9.93e-04 gen 1.6548 rank 2.0197 | 2019 pos/s (train time 96.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":6506.853300893,"data":"01:57:15 step 11400 seen 11.67M lr 9.92e-04 gen 1.6479 rank 2.0210 | 2021 pos/s (train time 97.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":6608.187215788,"data":"01:58:57 step 11600 seen 11.88M lr 9.92e-04 gen 1.6492 rank 2.0166 | 2021 pos/s (train time 99.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":6632.397025107,"data":"01:59:21 eval: {\"ce_true\": 1.6642, \"ce_other\": 1.6844, \"top1\": 0.5249, \"rce\": 2.0687, \"racc\": 0.1921, \"gacc\": 0.1036, \"adv\": 0.0202, \"step\": 11629, \"seen\": 11908096, \"train_min\": 99.7107}\n"}
+,{"stream_name":"stdout","time":6718.670997459,"data":"02:00:47 step 11800 seen 12.08M lr 9.92e-04 gen 1.6490 rank 2.0151 | 1854 pos/s (train time 101.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":6819.648517161,"data":"02:02:28 step 12000 seen 12.29M lr 9.91e-04 gen 1.6508 rank 2.0133 | 2028 pos/s (train time 102.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":6920.737956429,"data":"02:04:09 step 12200 seen 12.49M lr 9.91e-04 gen 1.6469 rank 2.0134 | 2026 pos/s (train time 104.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7021.772030292,"data":"02:05:50 step 12400 seen 12.70M lr 9.90e-04 gen 1.6451 rank 2.0140 | 2027 pos/s (train time 106.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7122.986927193,"data":"02:07:31 step 12600 seen 12.90M lr 9.90e-04 gen 1.6417 rank 2.0107 | 2023 pos/s (train time 107.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7224.207687149,"data":"02:09:13 step 12800 seen 13.11M lr 9.89e-04 gen 1.6436 rank 2.0077 | 2023 pos/s (train time 109.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7324.93873145,"data":"02:10:53 step 13000 seen 13.31M lr 9.89e-04 gen 1.6322 rank 2.0078 | 2033 pos/s (train time 111.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7425.119029508,"data":"02:12:33 step 13200 seen 13.52M lr 9.88e-04 gen 1.6393 rank 2.0098 | 2044 pos/s (train time 112.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7525.125796719,"data":"02:14:13 step 13400 seen 13.72M lr 9.88e-04 gen 1.6356 rank 2.0068 | 2048 pos/s (train time 114.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7624.946498357,"data":"02:15:53 step 13600 seen 13.93M lr 9.87e-04 gen 1.6394 rank 2.0032 | 2052 pos/s (train time 116.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7724.743843451,"data":"02:17:33 step 13800 seen 14.13M lr 9.87e-04 gen 1.6324 rank 2.0080 | 2052 pos/s (train time 117.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7824.822363756,"data":"02:19:13 step 14000 seen 14.34M lr 9.86e-04 gen 1.6327 rank 2.0073 | 2046 pos/s (train time 119.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":7842.345525176,"data":"02:19:31 eval: {\"ce_true\": 1.6402, \"ce_other\": 1.6608, \"top1\": 0.5309, \"rce\": 2.0752, \"racc\": 0.1871, \"gacc\": 0.1146, \"adv\": 0.0206, \"step\": 14016, \"seen\": 14352384, \"train_min\": 119.7006}\n"}
+,{"stream_name":"stdout","time":7933.593279538,"data":"02:21:02 step 14200 seen 14.54M lr 9.86e-04 gen 1.6262 rank 2.0078 | 1883 pos/s (train time 121.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8033.299727792,"data":"02:22:42 step 14400 seen 14.75M lr 9.85e-04 gen 1.6349 rank 2.0027 | 2054 pos/s (train time 122.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8133.014331612,"data":"02:24:21 step 14600 seen 14.95M lr 9.85e-04 gen 1.6275 rank 2.0072 | 2054 pos/s (train time 124.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8232.687126575,"data":"02:26:01 step 14800 seen 15.16M lr 9.84e-04 gen 1.6296 rank 2.0022 | 2055 pos/s (train time 126.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8332.506360644,"data":"02:27:41 step 15000 seen 15.36M lr 9.83e-04 gen 1.6232 rank 2.0030 | 2052 pos/s (train time 127.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8432.358322908,"data":"02:29:21 step 15200 seen 15.56M lr 9.83e-04 gen 1.6275 rank 2.0042 | 2051 pos/s (train time 129.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8532.217377409,"data":"02:31:01 step 15400 seen 15.77M lr 9.82e-04 gen 1.6206 rank 1.9989 | 2051 pos/s (train time 131.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8632.190579202,"data":"02:32:41 step 15600 seen 15.97M lr 9.82e-04 gen 1.6191 rank 1.9947 | 2049 pos/s (train time 132.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8731.925118328,"data":"02:34:20 step 15800 seen 16.18M lr 9.81e-04 gen 1.6286 rank 1.9986 | 2053 pos/s (train time 134.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8831.63290966,"data":"02:36:00 step 16000 seen 16.38M lr 9.80e-04 gen 1.6173 rank 1.9988 | 2054 pos/s (train time 136.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":8931.428422255,"data":"02:37:40 step 16200 seen 16.59M lr 9.80e-04 gen 1.6086 rank 1.9945 | 2052 pos/s (train time 137.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9031.223508881,"data":"02:39:20 step 16400 seen 16.79M lr 9.79e-04 gen 1.6123 rank 1.9964 | 2052 pos/s (train time 139.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9052.224036157,"data":"02:39:41 eval: {\"ce_true\": 1.6153, \"ce_other\": 1.6372, \"top1\": 0.5363, \"rce\": 2.0468, \"racc\": 0.1924, \"gacc\": 0.1147, \"adv\": 0.0219, \"step\": 16423, \"seen\": 16817152, \"train_min\": 139.6945}\n"}
+,{"stream_name":"stdout","time":9140.620572608,"data":"02:41:09 step 16600 seen 17.00M lr 9.78e-04 gen 1.6156 rank 2.0002 | 1872 pos/s (train time 141.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9241.541437176,"data":"02:42:50 step 16800 seen 17.20M lr 9.78e-04 gen 1.6080 rank 1.9976 | 2029 pos/s (train time 142.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9342.495447642,"data":"02:44:31 step 17000 seen 17.41M lr 9.77e-04 gen 1.6172 rank 1.9963 | 2029 pos/s (train time 144.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9443.501440118,"data":"02:46:12 step 17200 seen 17.61M lr 9.76e-04 gen 1.6103 rank 1.9942 | 2028 pos/s (train time 146.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9544.333374157,"data":"02:47:53 step 17400 seen 17.82M lr 9.76e-04 gen 1.6135 rank 1.9903 | 2031 pos/s (train time 147.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9645.361806223,"data":"02:49:34 step 17600 seen 18.02M lr 9.75e-04 gen 1.6163 rank 1.9908 | 2027 pos/s (train time 149.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9746.439330272,"data":"02:51:15 step 17800 seen 18.23M lr 9.74e-04 gen 1.6068 rank 1.9876 | 2026 pos/s (train time 151.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9847.326820467,"data":"02:52:56 step 18000 seen 18.43M lr 9.73e-04 gen 1.6070 rank 1.9912 | 2030 pos/s (train time 152.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":9947.494905349,"data":"02:54:36 step 18200 seen 18.64M lr 9.73e-04 gen 1.6113 rank 1.9902 | 2045 pos/s (train time 154.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10047.474461059,"data":"02:56:16 step 18400 seen 18.84M lr 9.72e-04 gen 1.6041 rank 1.9876 | 2048 pos/s (train time 156.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10147.277073084,"data":"02:57:56 step 18600 seen 19.05M lr 9.71e-04 gen 1.6018 rank 1.9874 | 2052 pos/s (train time 157.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10247.203375597,"data":"02:59:36 step 18800 seen 19.25M lr 9.70e-04 gen 1.6082 rank 1.9864 | 2050 pos/s (train time 159.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10262.232160821,"data":"02:59:51 eval: {\"ce_true\": 1.6126, \"ce_other\": 1.6368, \"top1\": 0.5378, \"rce\": 2.0547, \"racc\": 0.1942, \"gacc\": 0.1101, \"adv\": 0.0242, \"step\": 18811, \"seen\": 19262464, \"train_min\": 159.686}\n"}
+,{"stream_name":"stdout","time":10355.836099466,"data":"03:01:24 step 19000 seen 19.46M lr 9.69e-04 gen 1.6083 rank 1.9878 | 1885 pos/s (train time 161.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10455.375549593,"data":"03:03:04 step 19200 seen 19.66M lr 9.69e-04 gen 1.6096 rank 1.9868 | 2057 pos/s (train time 162.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10555.868767581,"data":"03:04:44 step 19400 seen 19.87M lr 9.68e-04 gen 1.5976 rank 1.9879 | 2038 pos/s (train time 164.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10657.010255681,"data":"03:06:25 step 19600 seen 20.07M lr 9.67e-04 gen 1.5992 rank 1.9857 | 2025 pos/s (train time 166.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10758.265042911,"data":"03:08:07 step 19800 seen 20.28M lr 9.66e-04 gen 1.5966 rank 1.9850 | 2023 pos/s (train time 167.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10859.445184612,"data":"03:09:48 step 20000 seen 20.48M lr 9.65e-04 gen 1.5931 rank 1.9866 | 2024 pos/s (train time 169.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":10960.628580274,"data":"03:11:29 step 20200 seen 20.68M lr 9.64e-04 gen 1.5954 rank 1.9834 | 2024 pos/s (train time 171.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11061.825779451,"data":"03:13:10 step 20400 seen 20.89M lr 9.64e-04 gen 1.6083 rank 1.9825 | 2024 pos/s (train time 173.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11163.065414289,"data":"03:14:51 step 20600 seen 21.09M lr 9.63e-04 gen 1.5977 rank 1.9804 | 2023 pos/s (train time 174.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11264.265047115,"data":"03:16:33 step 20800 seen 21.30M lr 9.62e-04 gen 1.5937 rank 1.9825 | 2024 pos/s (train time 176.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11365.507020196,"data":"03:18:14 step 21000 seen 21.50M lr 9.61e-04 gen 1.5946 rank 1.9814 | 2023 pos/s (train time 178.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11471.834845949,"data":"03:20:00 eval: {\"ce_true\": 1.5975, \"ce_other\": 1.6215, \"top1\": 0.5421, \"rce\": 2.031, \"racc\": 0.2018, \"gacc\": 0.1094, \"adv\": 0.0239, \"step\": 21191, \"seen\": 21699584, \"train_min\": 179.6726}\n"}
+,{"stream_name":"stdout","time":11476.376033926,"data":"03:20:05 step 21200 seen 21.71M lr 9.60e-04 gen 1.5964 rank 1.9794 | 1847 pos/s (train time 179.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11577.164011353,"data":"03:21:46 step 21400 seen 21.91M lr 9.59e-04 gen 1.5880 rank 1.9830 | 2032 pos/s (train time 181.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11678.281837295,"data":"03:23:27 step 21600 seen 22.12M lr 9.58e-04 gen 1.5861 rank 1.9776 | 2025 pos/s (train time 183.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11779.417082067,"data":"03:25:08 step 21800 seen 22.32M lr 9.57e-04 gen 1.5811 rank 1.9800 | 2025 pos/s (train time 184.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11880.572774104,"data":"03:26:49 step 22000 seen 22.53M lr 9.56e-04 gen 1.5935 rank 1.9785 | 2025 pos/s (train time 186.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":11981.796867643,"data":"03:28:30 step 22200 seen 22.73M lr 9.55e-04 gen 1.5881 rank 1.9805 | 2023 pos/s (train time 188.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":12082.971138852,"data":"03:30:11 step 22400 seen 22.94M lr 9.54e-04 gen 1.5857 rank 1.9811 | 2024 pos/s (train time 189.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":12184.165560376,"data":"03:31:53 step 22600 seen 23.14M lr 9.53e-04 gen 1.5803 rank 1.9771 | 2024 pos/s (train time 191.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":12285.319106061,"data":"03:33:34 step 22800 seen 23.35M lr 9.52e-04 gen 1.5852 rank 1.9751 | 2025 pos/s (train time 193.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":12386.551964936,"data":"03:35:15 step 23000 seen 23.55M lr 9.51e-04 gen 1.5889 rank 1.9801 | 2023 pos/s (train time 194.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":12487.726429462,"data":"03:36:56 step 23200 seen 23.76M lr 9.50e-04 gen 1.5907 rank 1.9734 | 2024 pos/s (train time 196.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":12588.924291158,"data":"03:38:37 step 23400 seen 23.96M lr 9.49e-04 gen 1.5944 rank 1.9741 | 2024 pos/s (train time 198.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":12681.886620117,"data":"03:40:10 eval: {\"ce_true\": 1.5858, \"ce_other\": 1.6092, \"top1\": 0.5445, \"rce\": 2.0425, \"racc\": 0.1927, \"gacc\": 0.1148, \"adv\": 0.0234, \"step\": 23565, \"seen\": 24130560, \"train_min\": 199.669}\n"}
+,{"stream_name":"stdout","time":12699.425078433,"data":"03:40:28 step 23600 seen 24.17M lr 9.48e-04 gen 1.5811 rank 1.9787 | 1853 pos/s (train time 200.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":12800.453909059,"data":"03:42:09 step 23800 seen 24.37M lr 9.47e-04 gen 1.5826 rank 1.9765 | 2027 pos/s (train time 201.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":12901.573306771,"data":"03:43:50 step 24000 seen 24.58M lr 9.46e-04 gen 1.5775 rank 1.9690 | 2025 pos/s (train time 203.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13002.450410546,"data":"03:45:31 step 24200 seen 24.78M lr 9.45e-04 gen 1.5844 rank 1.9716 | 2030 pos/s (train time 205.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13103.273658786,"data":"03:47:12 step 24400 seen 24.99M lr 9.44e-04 gen 1.5792 rank 1.9723 | 2031 pos/s (train time 206.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13204.188121605,"data":"03:48:53 step 24600 seen 25.19M lr 9.43e-04 gen 1.5808 rank 1.9693 | 2029 pos/s (train time 208.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13304.903423987,"data":"03:50:33 step 24800 seen 25.40M lr 9.42e-04 gen 1.5791 rank 1.9704 | 2033 pos/s (train time 210.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13405.486804153,"data":"03:52:14 step 25000 seen 25.60M lr 9.41e-04 gen 1.5859 rank 1.9731 | 2036 pos/s (train time 211.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13505.59992769,"data":"03:53:54 step 25200 seen 25.80M lr 9.40e-04 gen 1.5738 rank 1.9692 | 2046 pos/s (train time 213.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13605.355151594,"data":"03:55:34 step 25400 seen 26.01M lr 9.39e-04 gen 1.5788 rank 1.9722 | 2053 pos/s (train time 215.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13704.925819185,"data":"03:57:13 step 25600 seen 26.21M lr 9.38e-04 gen 1.5742 rank 1.9701 | 2057 pos/s (train time 216.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13804.505103148,"data":"03:58:53 step 25800 seen 26.42M lr 9.36e-04 gen 1.5719 rank 1.9684 | 2057 pos/s (train time 218.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":13891.578971731,"data":"04:00:20 eval: {\"ce_true\": 1.5825, \"ce_other\": 1.6078, \"top1\": 0.5425, \"rce\": 2.0247, \"racc\": 0.1995, \"gacc\": 0.1133, \"adv\": 0.0253, \"step\": 25956, \"seen\": 26578944, \"train_min\": 219.654}\n"}
+,{"stream_name":"stdout","time":13913.285480479,"data":"04:00:42 step 26000 seen 26.62M lr 9.35e-04 gen 1.5808 rank 1.9676 | 1883 pos/s (train time 220.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14012.227897609,"data":"04:02:21 step 26200 seen 26.83M lr 9.34e-04 gen 1.5714 rank 1.9670 | 2070 pos/s (train time 221.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14111.550519781,"data":"04:04:00 step 26400 seen 27.03M lr 9.33e-04 gen 1.5706 rank 1.9686 | 2062 pos/s (train time 223.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14211.089144453,"data":"04:05:39 step 26600 seen 27.24M lr 9.32e-04 gen 1.5765 rank 1.9639 | 2057 pos/s (train time 225.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14310.566395175,"data":"04:07:19 step 26800 seen 27.44M lr 9.31e-04 gen 1.5719 rank 1.9690 | 2059 pos/s (train time 226.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14409.882476851,"data":"04:08:58 step 27000 seen 27.65M lr 9.30e-04 gen 1.5616 rank 1.9665 | 2062 pos/s (train time 228.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14509.566868671,"data":"04:10:38 step 27200 seen 27.85M lr 9.28e-04 gen 1.5741 rank 1.9632 | 2054 pos/s (train time 229.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14610.027900193,"data":"04:12:18 step 27400 seen 28.06M lr 9.27e-04 gen 1.5770 rank 1.9690 | 2039 pos/s (train time 231.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14710.82628553,"data":"04:13:59 step 27600 seen 28.26M lr 9.26e-04 gen 1.5759 rank 1.9660 | 2032 pos/s (train time 233.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14811.812615019,"data":"04:15:40 step 27800 seen 28.47M lr 9.25e-04 gen 1.5705 rank 1.9626 | 2028 pos/s (train time 235.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":14912.747515385,"data":"04:17:21 step 28000 seen 28.67M lr 9.23e-04 gen 1.5745 rank 1.9702 | 2029 pos/s (train time 236.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15014.008471454,"data":"04:19:02 step 28200 seen 28.88M lr 9.22e-04 gen 1.5779 rank 1.9631 | 2023 pos/s (train time 238.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15101.294466159,"data":"04:20:30 eval: {\"ce_true\": 1.5705, \"ce_other\": 1.5951, \"top1\": 0.5469, \"rce\": 2.0285, \"racc\": 0.1994, \"gacc\": 0.1259, \"adv\": 0.0246, \"step\": 28354, \"seen\": 29034496, \"train_min\": 239.6413}\n"}
+,{"stream_name":"stdout","time":15124.212616898,"data":"04:20:53 step 28400 seen 29.08M lr 9.21e-04 gen 1.5764 rank 1.9668 | 1858 pos/s (train time 240.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15224.605546455,"data":"04:22:33 step 28600 seen 29.29M lr 9.20e-04 gen 1.5718 rank 1.9637 | 2040 pos/s (train time 241.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15325.609649275,"data":"04:24:14 step 28800 seen 29.49M lr 9.18e-04 gen 1.5724 rank 1.9607 | 2028 pos/s (train time 243.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15426.568609557,"data":"04:25:55 step 29000 seen 29.70M lr 9.17e-04 gen 1.5640 rank 1.9610 | 2029 pos/s (train time 245.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15527.609842167,"data":"04:27:36 step 29200 seen 29.90M lr 9.16e-04 gen 1.5627 rank 1.9601 | 2027 pos/s (train time 246.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15628.676838423,"data":"04:29:17 step 29400 seen 30.11M lr 9.15e-04 gen 1.5631 rank 1.9609 | 2026 pos/s (train time 248.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15729.68994041,"data":"04:30:58 step 29600 seen 30.31M lr 9.13e-04 gen 1.5730 rank 1.9574 | 2027 pos/s (train time 250.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15830.609574531,"data":"04:32:39 step 29800 seen 30.52M lr 9.12e-04 gen 1.5642 rank 1.9575 | 2029 pos/s (train time 251.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":15931.639160401,"data":"04:34:20 step 30000 seen 30.72M lr 9.11e-04 gen 1.5671 rank 1.9587 | 2027 pos/s (train time 253.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16032.710531223,"data":"04:36:01 step 30200 seen 30.92M lr 9.09e-04 gen 1.5661 rank 1.9629 | 2026 pos/s (train time 255.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16133.550615861,"data":"04:37:42 step 30400 seen 31.13M lr 9.08e-04 gen 1.5587 rank 1.9598 | 2031 pos/s (train time 256.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16234.76814137,"data":"04:39:23 step 30600 seen 31.33M lr 9.07e-04 gen 1.5639 rank 1.9579 | 2023 pos/s (train time 258.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16311.138155246,"data":"04:40:39 eval: {\"ce_true\": 1.5741, \"ce_other\": 1.5991, \"top1\": 0.5443, \"rce\": 2.0107, \"racc\": 0.2039, \"gacc\": 0.113, \"adv\": 0.0251, \"step\": 30732, \"seen\": 31469568, \"train_min\": 259.6345}\n"}
+,{"stream_name":"stdout","time":16345.540956614,"data":"04:41:14 step 30800 seen 31.54M lr 9.05e-04 gen 1.5707 rank 1.9583 | 1849 pos/s (train time 260.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16446.649592848,"data":"04:42:55 step 31000 seen 31.74M lr 9.04e-04 gen 1.5681 rank 1.9577 | 2026 pos/s (train time 261.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16547.844288841,"data":"04:44:36 step 31200 seen 31.95M lr 9.02e-04 gen 1.5670 rank 1.9553 | 2024 pos/s (train time 263.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16649.090054653,"data":"04:46:17 step 31400 seen 32.15M lr 9.01e-04 gen 1.5648 rank 1.9551 | 2023 pos/s (train time 265.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16750.454754774,"data":"04:47:59 step 31600 seen 32.36M lr 9.00e-04 gen 1.5622 rank 1.9567 | 2020 pos/s (train time 267.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16852.670942079,"data":"04:49:41 step 31800 seen 32.56M lr 8.98e-04 gen 1.5712 rank 1.9548 | 2004 pos/s (train time 268.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":16953.960328487,"data":"04:51:22 step 32000 seen 32.77M lr 8.97e-04 gen 1.5645 rank 1.9528 | 2022 pos/s (train time 270.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17055.256558896,"data":"04:53:04 step 32200 seen 32.97M lr 8.95e-04 gen 1.5573 rank 1.9535 | 2022 pos/s (train time 272.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17156.576429753,"data":"04:54:45 step 32400 seen 33.18M lr 8.94e-04 gen 1.5547 rank 1.9574 | 2021 pos/s (train time 273.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17257.79602882,"data":"04:56:26 step 32600 seen 33.38M lr 8.92e-04 gen 1.5593 rank 1.9526 | 2023 pos/s (train time 275.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17359.303290495,"data":"04:58:08 step 32800 seen 33.59M lr 8.91e-04 gen 1.5534 rank 1.9531 | 2018 pos/s (train time 277.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17461.013021607,"data":"04:59:49 step 33000 seen 33.79M lr 8.90e-04 gen 1.5574 rank 1.9549 | 2014 pos/s (train time 278.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17520.827825468,"data":"05:00:49 eval: {\"ce_true\": 1.5639, \"ce_other\": 1.5903, \"top1\": 0.5463, \"rce\": 2.0638, \"racc\": 0.1991, \"gacc\": 0.1132, \"adv\": 0.0264, \"step\": 33099, \"seen\": 33893376, \"train_min\": 279.6213}\n"}
+,{"stream_name":"stdout","time":17571.527260189,"data":"05:01:40 step 33200 seen 34.00M lr 8.88e-04 gen 1.5530 rank 1.9531 | 1853 pos/s (train time 280.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17672.72071706,"data":"05:03:21 step 33400 seen 34.20M lr 8.87e-04 gen 1.5514 rank 1.9532 | 2024 pos/s (train time 282.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17773.963167641,"data":"05:05:02 step 33600 seen 34.41M lr 8.85e-04 gen 1.5553 rank 1.9526 | 2023 pos/s (train time 283.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17875.719556354,"data":"05:06:44 step 33800 seen 34.61M lr 8.84e-04 gen 1.5645 rank 1.9522 | 2013 pos/s (train time 285.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":17977.320889894,"data":"05:08:26 step 34000 seen 34.82M lr 8.82e-04 gen 1.5592 rank 1.9551 | 2016 pos/s (train time 287.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18078.515549621,"data":"05:10:07 step 34200 seen 35.02M lr 8.81e-04 gen 1.5457 rank 1.9491 | 2024 pos/s (train time 288.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18179.927191497,"data":"05:11:48 step 34400 seen 35.23M lr 8.79e-04 gen 1.5579 rank 1.9467 | 2019 pos/s (train time 290.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18280.884522528,"data":"05:13:29 step 34600 seen 35.43M lr 8.78e-04 gen 1.5566 rank 1.9501 | 2029 pos/s (train time 292.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18381.368605242,"data":"05:15:10 step 34800 seen 35.64M lr 8.76e-04 gen 1.5593 rank 1.9484 | 2038 pos/s (train time 294.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18481.338887856,"data":"05:16:50 step 35000 seen 35.84M lr 8.74e-04 gen 1.5599 rank 1.9473 | 2049 pos/s (train time 295.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18581.00372163,"data":"05:18:29 step 35200 seen 36.04M lr 8.73e-04 gen 1.5598 rank 1.9511 | 2055 pos/s (train time 297.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18680.923174811,"data":"05:20:09 step 35400 seen 36.25M lr 8.71e-04 gen 1.5587 rank 1.9515 | 2050 pos/s (train time 298.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18730.778797916,"data":"05:20:59 eval: {\"ce_true\": 1.5661, \"ce_other\": 1.5952, \"top1\": 0.5483, \"rce\": 2.0237, \"racc\": 0.2009, \"gacc\": 0.1321, \"adv\": 0.0291, \"step\": 35481, \"seen\": 36332544, \"train_min\": 299.6116}\n"}
+,{"stream_name":"stdout","time":18789.463625407,"data":"05:21:58 step 35600 seen 36.45M lr 8.70e-04 gen 1.5465 rank 1.9494 | 1887 pos/s (train time 300.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18888.699768857,"data":"05:23:37 step 35800 seen 36.66M lr 8.68e-04 gen 1.5601 rank 1.9480 | 2064 pos/s (train time 302.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":18988.229768585,"data":"05:25:17 step 36000 seen 36.86M lr 8.67e-04 gen 1.5515 rank 1.9488 | 2058 pos/s (train time 303.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19087.803964697,"data":"05:26:56 step 36200 seen 37.07M lr 8.65e-04 gen 1.5523 rank 1.9494 | 2057 pos/s (train time 305.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19187.386188943,"data":"05:28:36 step 36400 seen 37.27M lr 8.64e-04 gen 1.5554 rank 1.9477 | 2057 pos/s (train time 307.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19286.960965601,"data":"05:30:15 step 36600 seen 37.48M lr 8.62e-04 gen 1.5521 rank 1.9452 | 2057 pos/s (train time 308.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19386.554104024,"data":"05:31:55 step 36800 seen 37.68M lr 8.60e-04 gen 1.5521 rank 1.9442 | 2056 pos/s (train time 310.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19486.191713182,"data":"05:33:35 step 37000 seen 37.89M lr 8.59e-04 gen 1.5449 rank 1.9457 | 2055 pos/s (train time 312.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19585.707512129,"data":"05:35:14 step 37200 seen 38.09M lr 8.57e-04 gen 1.5503 rank 1.9473 | 2058 pos/s (train time 313.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19685.302106885,"data":"05:36:54 step 37400 seen 38.30M lr 8.56e-04 gen 1.5545 rank 1.9455 | 2056 pos/s (train time 315.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19784.906652027,"data":"05:38:33 step 37600 seen 38.50M lr 8.54e-04 gen 1.5399 rank 1.9450 | 2056 pos/s (train time 317.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19884.462458739,"data":"05:40:13 step 37800 seen 38.71M lr 8.52e-04 gen 1.5506 rank 1.9442 | 2057 pos/s (train time 318.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":19940.444652654,"data":"05:41:09 eval: {\"ce_true\": 1.5591, \"ce_other\": 1.5882, \"top1\": 0.5487, \"rce\": 2.0064, \"racc\": 0.2071, \"gacc\": 0.1158, \"adv\": 0.0291, \"step\": 37893, \"seen\": 38802432, \"train_min\": 319.5998}\n"}
+,{"stream_name":"stdout","time":19993.340425474,"data":"05:42:02 step 38000 seen 38.91M lr 8.51e-04 gen 1.5458 rank 1.9413 | 1881 pos/s (train time 320.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20092.569040262,"data":"05:43:41 step 38200 seen 39.12M lr 8.49e-04 gen 1.5513 rank 1.9443 | 2064 pos/s (train time 322.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20192.143108702,"data":"05:45:20 step 38400 seen 39.32M lr 8.47e-04 gen 1.5467 rank 1.9408 | 2057 pos/s (train time 323.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20291.773355097,"data":"05:47:00 step 38600 seen 39.53M lr 8.46e-04 gen 1.5471 rank 1.9440 | 2056 pos/s (train time 325.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20391.545155976,"data":"05:48:40 step 38800 seen 39.73M lr 8.44e-04 gen 1.5567 rank 1.9422 | 2053 pos/s (train time 327.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20491.144903066,"data":"05:50:19 step 39000 seen 39.94M lr 8.42e-04 gen 1.5465 rank 1.9452 | 2056 pos/s (train time 328.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20590.835187315,"data":"05:51:59 step 39200 seen 40.14M lr 8.41e-04 gen 1.5546 rank 1.9407 | 2054 pos/s (train time 330.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20690.405438571,"data":"05:53:39 step 39400 seen 40.35M lr 8.39e-04 gen 1.5517 rank 1.9364 | 2057 pos/s (train time 332.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20789.870382314,"data":"05:55:18 step 39600 seen 40.55M lr 8.37e-04 gen 1.5447 rank 1.9438 | 2059 pos/s (train time 333.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20889.458737904,"data":"05:56:58 step 39800 seen 40.76M lr 8.36e-04 gen 1.5401 rank 1.9399 | 2056 pos/s (train time 335.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":20989.043552666,"data":"05:58:37 step 40000 seen 40.96M lr 8.34e-04 gen 1.5486 rank 1.9393 | 2057 pos/s (train time 337.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21088.497276968,"data":"06:00:17 step 40200 seen 41.16M lr 8.32e-04 gen 1.5505 rank 1.9379 | 2059 pos/s (train time 338.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21150.267521317,"data":"06:01:19 eval: {\"ce_true\": 1.5513, \"ce_other\": 1.5808, \"top1\": 0.5485, \"rce\": 2.0085, \"racc\": 0.2065, \"gacc\": 0.1171, \"adv\": 0.0295, \"step\": 40305, \"seen\": 41272320, \"train_min\": 339.5858}\n"}
+,{"stream_name":"stdout","time":21197.042374803,"data":"06:02:05 step 40400 seen 41.37M lr 8.31e-04 gen 1.5413 rank 1.9422 | 1887 pos/s (train time 340.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21296.096874585,"data":"06:03:44 step 40600 seen 41.57M lr 8.29e-04 gen 1.5416 rank 1.9396 | 2068 pos/s (train time 342.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21395.3391773,"data":"06:05:24 step 40800 seen 41.78M lr 8.27e-04 gen 1.5460 rank 1.9388 | 2064 pos/s (train time 343.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21494.590003279,"data":"06:07:03 step 41000 seen 41.98M lr 8.25e-04 gen 1.5557 rank 1.9399 | 2063 pos/s (train time 345.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21594.201278739,"data":"06:08:43 step 41200 seen 42.19M lr 8.24e-04 gen 1.5499 rank 1.9400 | 2056 pos/s (train time 347.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21693.733308049,"data":"06:10:22 step 41400 seen 42.39M lr 8.22e-04 gen 1.5435 rank 1.9382 | 2058 pos/s (train time 348.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21793.235769157,"data":"06:12:02 step 41600 seen 42.60M lr 8.20e-04 gen 1.5493 rank 1.9388 | 2058 pos/s (train time 350.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21892.692099989,"data":"06:13:41 step 41800 seen 42.80M lr 8.18e-04 gen 1.5408 rank 1.9382 | 2059 pos/s (train time 352.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":21992.139411069,"data":"06:15:20 step 42000 seen 43.01M lr 8.17e-04 gen 1.5411 rank 1.9376 | 2059 pos/s (train time 353.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":22091.680895108,"data":"06:17:00 step 42200 seen 43.21M lr 8.15e-04 gen 1.5430 rank 1.9360 | 2057 pos/s (train time 355.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":22191.454098912,"data":"06:18:40 step 42400 seen 43.42M lr 8.13e-04 gen 1.5381 rank 1.9340 | 2053 pos/s (train time 356.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":22291.075807895,"data":"06:20:19 step 42600 seen 43.62M lr 8.11e-04 gen 1.5451 rank 1.9355 | 2056 pos/s (train time 358.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":22359.901996627,"data":"06:21:28 eval: {\"ce_true\": 1.5467, \"ce_other\": 1.576, \"top1\": 0.549, \"rce\": 1.9962, \"racc\": 0.217, \"gacc\": 0.1112, \"adv\": 0.0293, \"step\": 42719, \"seen\": 43744256, \"train_min\": 359.5709}\n"}
+,{"stream_name":"stdout","time":22400.229325639,"data":"06:22:09 step 42800 seen 43.83M lr 8.09e-04 gen 1.5414 rank 1.9382 | 1876 pos/s (train time 360.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":22500.207793767,"data":"06:23:49 step 43000 seen 44.03M lr 8.08e-04 gen 1.5495 rank 1.9322 | 2048 pos/s (train time 361.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":22599.996881578,"data":"06:25:28 step 43200 seen 44.24M lr 8.06e-04 gen 1.5463 rank 1.9364 | 2052 pos/s (train time 363.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":22699.841169733,"data":"06:27:08 step 43400 seen 44.44M lr 8.04e-04 gen 1.5340 rank 1.9342 | 2051 pos/s (train time 365.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":22799.588894589,"data":"06:28:48 step 43600 seen 44.65M lr 8.02e-04 gen 1.5371 rank 1.9370 | 2053 pos/s (train time 366.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":22900.296176308,"data":"06:30:29 step 43800 seen 44.85M lr 8.00e-04 gen 1.5417 rank 1.9360 | 2034 pos/s (train time 368.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23001.438917841,"data":"06:32:10 step 44000 seen 45.06M lr 7.98e-04 gen 1.5352 rank 1.9288 | 2025 pos/s (train time 370.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23102.675703438,"data":"06:33:51 step 44200 seen 45.26M lr 7.96e-04 gen 1.5447 rank 1.9341 | 2023 pos/s (train time 371.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23204.035793146,"data":"06:35:32 step 44400 seen 45.47M lr 7.95e-04 gen 1.5389 rank 1.9329 | 2021 pos/s (train time 373.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23305.233275769,"data":"06:37:14 step 44600 seen 45.67M lr 7.93e-04 gen 1.5372 rank 1.9365 | 2024 pos/s (train time 375.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23407.456228145,"data":"06:38:56 step 44800 seen 45.88M lr 7.91e-04 gen 1.5420 rank 1.9322 | 2003 pos/s (train time 377.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23508.852966301,"data":"06:40:37 step 45000 seen 46.08M lr 7.89e-04 gen 1.5403 rank 1.9295 | 2020 pos/s (train time 378.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23569.565246759,"data":"06:41:38 eval: {\"ce_true\": 1.5399, \"ce_other\": 1.5695, \"top1\": 0.5515, \"rce\": 2.0015, \"racc\": 0.211, \"gacc\": 0.1133, \"adv\": 0.0296, \"step\": 45101, \"seen\": 46183424, \"train_min\": 379.5602}\n"}
+,{"stream_name":"stdout","time":23619.460334024,"data":"06:42:28 step 45200 seen 46.28M lr 7.87e-04 gen 1.5357 rank 1.9289 | 1852 pos/s (train time 380.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23720.636705901,"data":"06:44:09 step 45400 seen 46.49M lr 7.85e-04 gen 1.5293 rank 1.9316 | 2024 pos/s (train time 382.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23821.876671026,"data":"06:45:50 step 45600 seen 46.69M lr 7.83e-04 gen 1.5435 rank 1.9333 | 2023 pos/s (train time 383.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":23923.166648473,"data":"06:47:32 step 45800 seen 46.90M lr 7.81e-04 gen 1.5453 rank 1.9337 | 2022 pos/s (train time 385.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24024.504021062,"data":"06:49:13 step 46000 seen 47.10M lr 7.79e-04 gen 1.5419 rank 1.9271 | 2021 pos/s (train time 387.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24125.385823737,"data":"06:50:54 step 46200 seen 47.31M lr 7.77e-04 gen 1.5420 rank 1.9318 | 2030 pos/s (train time 388.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24225.984697374,"data":"06:52:34 step 46400 seen 47.51M lr 7.75e-04 gen 1.5459 rank 1.9309 | 2036 pos/s (train time 390.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24326.377242959,"data":"06:54:15 step 46600 seen 47.72M lr 7.73e-04 gen 1.5348 rank 1.9310 | 2040 pos/s (train time 392.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24426.497452463,"data":"06:55:55 step 46800 seen 47.92M lr 7.71e-04 gen 1.5343 rank 1.9276 | 2046 pos/s (train time 393.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24527.049779757,"data":"06:57:35 step 47000 seen 48.13M lr 7.69e-04 gen 1.5350 rank 1.9303 | 2037 pos/s (train time 395.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24627.661356531,"data":"06:59:16 step 47200 seen 48.33M lr 7.68e-04 gen 1.5332 rank 1.9275 | 2036 pos/s (train time 397.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24727.796180444,"data":"07:00:56 step 47400 seen 48.54M lr 7.66e-04 gen 1.5391 rank 1.9310 | 2045 pos/s (train time 398.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24779.186290268,"data":"07:01:48 eval: {\"ce_true\": 1.5387, \"ce_other\": 1.568, \"top1\": 0.5516, \"rce\": 1.9954, \"racc\": 0.214, \"gacc\": 0.11, \"adv\": 0.0293, \"step\": 47484, \"seen\": 48623616, \"train_min\": 399.5466}\n"}
+,{"stream_name":"stdout","time":24836.590323647,"data":"07:02:45 step 47600 seen 48.74M lr 7.64e-04 gen 1.5368 rank 1.9348 | 1882 pos/s (train time 400.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":24935.632372241,"data":"07:04:24 step 47800 seen 48.95M lr 7.62e-04 gen 1.5347 rank 1.9340 | 2068 pos/s (train time 402.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25034.750972128,"data":"07:06:03 step 48000 seen 49.15M lr 7.60e-04 gen 1.5442 rank 1.9281 | 2066 pos/s (train time 403.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25133.865618679,"data":"07:07:42 step 48200 seen 49.36M lr 7.58e-04 gen 1.5307 rank 1.9320 | 2066 pos/s (train time 405.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25232.900342838,"data":"07:09:21 step 48400 seen 49.56M lr 7.56e-04 gen 1.5251 rank 1.9237 | 2068 pos/s (train time 407.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25331.962203146,"data":"07:11:00 step 48600 seen 49.77M lr 7.54e-04 gen 1.5385 rank 1.9269 | 2067 pos/s (train time 408.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25431.051839135,"data":"07:12:39 step 48800 seen 49.97M lr 7.52e-04 gen 1.5269 rank 1.9264 | 2067 pos/s (train time 410.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25530.097350097,"data":"07:14:18 step 49000 seen 50.18M lr 7.50e-04 gen 1.5386 rank 1.9238 | 2068 pos/s (train time 412.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25629.267712402,"data":"07:15:58 step 49200 seen 50.38M lr 7.48e-04 gen 1.5342 rank 1.9271 | 2065 pos/s (train time 413.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25728.420172849,"data":"07:17:37 step 49400 seen 50.59M lr 7.46e-04 gen 1.5303 rank 1.9245 | 2066 pos/s (train time 415.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25827.791987858,"data":"07:19:16 step 49600 seen 50.79M lr 7.44e-04 gen 1.5309 rank 1.9256 | 2061 pos/s (train time 417.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25926.943953342,"data":"07:20:55 step 49800 seen 51.00M lr 7.42e-04 gen 1.5314 rank 1.9253 | 2066 pos/s (train time 418.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":25988.958809371,"data":"07:21:57 eval: {\"ce_true\": 1.5421, \"ce_other\": 1.5727, \"top1\": 0.5507, \"rce\": 2.0007, \"racc\": 0.2095, \"gacc\": 0.112, \"adv\": 0.0306, \"step\": 49906, \"seen\": 51103744, \"train_min\": 419.5344}\n"}
+,{"stream_name":"stdout","time":26034.958917711,"data":"07:22:43 step 50000 seen 51.20M lr 7.40e-04 gen 1.5353 rank 1.9297 | 1896 pos/s (train time 420.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":26133.64328391,"data":"07:24:22 step 50200 seen 51.40M lr 7.38e-04 gen 1.5282 rank 1.9251 | 2075 pos/s (train time 421.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":26232.498642944,"data":"07:26:01 step 50400 seen 51.61M lr 7.36e-04 gen 1.5406 rank 1.9253 | 2072 pos/s (train time 423.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":26331.955478015,"data":"07:27:40 step 50600 seen 51.81M lr 7.34e-04 gen 1.5415 rank 1.9268 | 2059 pos/s (train time 425.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":26432.14672802,"data":"07:29:21 step 50800 seen 52.02M lr 7.32e-04 gen 1.5277 rank 1.9204 | 2044 pos/s (train time 426.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":26532.414286645,"data":"07:31:01 step 51000 seen 52.22M lr 7.30e-04 gen 1.5276 rank 1.9246 | 2043 pos/s (train time 428.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":26632.933649338,"data":"07:32:41 step 51200 seen 52.43M lr 7.28e-04 gen 1.5323 rank 1.9220 | 2037 pos/s (train time 430.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":26733.20818749,"data":"07:34:22 step 51400 seen 52.63M lr 7.26e-04 gen 1.5296 rank 1.9221 | 2042 pos/s (train time 431.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":26833.342543622,"data":"07:36:02 step 51600 seen 52.84M lr 7.24e-04 gen 1.5329 rank 1.9212 | 2045 pos/s (train time 433.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":26934.056938004,"data":"07:37:42 step 51800 seen 53.04M lr 7.22e-04 gen 1.5259 rank 1.9180 | 2033 pos/s (train time 435.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27034.917633743,"data":"07:39:23 step 52000 seen 53.25M lr 7.19e-04 gen 1.5282 rank 1.9195 | 2031 pos/s (train time 437.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27135.114423528,"data":"07:41:03 step 52200 seen 53.45M lr 7.17e-04 gen 1.5285 rank 1.9231 | 2044 pos/s (train time 438.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27198.910831666,"data":"07:42:07 eval: {\"ce_true\": 1.5313, \"ce_other\": 1.5614, \"top1\": 0.5545, \"rce\": 1.9998, \"racc\": 0.2074, \"gacc\": 0.1171, \"adv\": 0.0301, \"step\": 52309, \"seen\": 53564416, \"train_min\": 439.5294}\n"}
+,{"stream_name":"stdout","time":27243.803649112,"data":"07:42:52 step 52400 seen 53.66M lr 7.15e-04 gen 1.5117 rank 1.9205 | 1884 pos/s (train time 440.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27342.795581647,"data":"07:44:31 step 52600 seen 53.86M lr 7.13e-04 gen 1.5409 rank 1.9216 | 2069 pos/s (train time 441.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27442.068875723,"data":"07:46:10 step 52800 seen 54.07M lr 7.11e-04 gen 1.5310 rank 1.9211 | 2063 pos/s (train time 443.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27541.410121073,"data":"07:47:50 step 53000 seen 54.27M lr 7.09e-04 gen 1.5326 rank 1.9188 | 2062 pos/s (train time 445.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27640.85656809,"data":"07:49:29 step 53200 seen 54.48M lr 7.07e-04 gen 1.5353 rank 1.9167 | 2059 pos/s (train time 446.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27740.065552058,"data":"07:51:08 step 53400 seen 54.68M lr 7.05e-04 gen 1.5320 rank 1.9212 | 2064 pos/s (train time 448.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27839.257828503,"data":"07:52:48 step 53600 seen 54.89M lr 7.03e-04 gen 1.5268 rank 1.9203 | 2065 pos/s (train time 450.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":27938.479855672,"data":"07:54:27 step 53800 seen 55.09M lr 7.01e-04 gen 1.5339 rank 1.9200 | 2064 pos/s (train time 451.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28037.677313077,"data":"07:56:06 step 54000 seen 55.30M lr 6.99e-04 gen 1.5247 rank 1.9181 | 2065 pos/s (train time 453.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28136.938060738,"data":"07:57:45 step 54200 seen 55.50M lr 6.96e-04 gen 1.5239 rank 1.9209 | 2063 pos/s (train time 455.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28236.117863614,"data":"07:59:24 step 54400 seen 55.71M lr 6.94e-04 gen 1.5265 rank 1.9168 | 2065 pos/s (train time 456.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28335.182628377,"data":"08:01:04 step 54600 seen 55.91M lr 6.92e-04 gen 1.5179 rank 1.9207 | 2067 pos/s (train time 458.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28408.675458496,"data":"08:02:17 eval: {\"ce_true\": 1.5292, \"ce_other\": 1.5588, \"top1\": 0.554, \"rce\": 2.0028, \"racc\": 0.2069, \"gacc\": 0.1204, \"adv\": 0.0296, \"step\": 54729, \"seen\": 56042496, \"train_min\": 459.518}\n"}
+,{"stream_name":"stdout","time":28443.336019286,"data":"08:02:52 step 54800 seen 56.12M lr 6.90e-04 gen 1.5247 rank 1.9176 | 1894 pos/s (train time 460.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28542.000287119,"data":"08:04:30 step 55000 seen 56.32M lr 6.88e-04 gen 1.5245 rank 1.9148 | 2076 pos/s (train time 461.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28641.038091921,"data":"08:06:09 step 55200 seen 56.52M lr 6.86e-04 gen 1.5267 rank 1.9156 | 2068 pos/s (train time 463.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28740.183019667,"data":"08:07:49 step 55400 seen 56.73M lr 6.84e-04 gen 1.5325 rank 1.9163 | 2066 pos/s (train time 465.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28839.756731452,"data":"08:09:28 step 55600 seen 56.93M lr 6.82e-04 gen 1.5326 rank 1.9164 | 2057 pos/s (train time 466.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":28940.175354385,"data":"08:11:09 step 55800 seen 57.14M lr 6.80e-04 gen 1.5298 rank 1.9139 | 2039 pos/s (train time 468.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29039.998659492,"data":"08:12:48 step 56000 seen 57.34M lr 6.77e-04 gen 1.5304 rank 1.9184 | 2052 pos/s (train time 470.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29139.356536411,"data":"08:14:28 step 56200 seen 57.55M lr 6.75e-04 gen 1.5191 rank 1.9178 | 2061 pos/s (train time 471.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29238.717648449,"data":"08:16:07 step 56400 seen 57.75M lr 6.73e-04 gen 1.5289 rank 1.9126 | 2061 pos/s (train time 473.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29338.394348774,"data":"08:17:47 step 56600 seen 57.96M lr 6.71e-04 gen 1.5196 rank 1.9152 | 2055 pos/s (train time 475.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29437.990450657,"data":"08:19:26 step 56800 seen 58.16M lr 6.69e-04 gen 1.5232 rank 1.9158 | 2056 pos/s (train time 476.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29537.239397913,"data":"08:21:06 step 57000 seen 58.37M lr 6.67e-04 gen 1.5265 rank 1.9204 | 2064 pos/s (train time 478.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29618.276857857,"data":"08:22:27 eval: {\"ce_true\": 1.5266, \"ce_other\": 1.5582, \"top1\": 0.5555, \"rce\": 2.0135, \"racc\": 0.2089, \"gacc\": 0.1165, \"adv\": 0.0315, \"step\": 57144, \"seen\": 58515456, \"train_min\": 479.5044}\n"}
+,{"stream_name":"stdout","time":29645.70995904,"data":"08:22:54 step 57200 seen 58.57M lr 6.64e-04 gen 1.5220 rank 1.9145 | 1888 pos/s (train time 480.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29744.396314013,"data":"08:24:33 step 57400 seen 58.78M lr 6.62e-04 gen 1.5205 rank 1.9115 | 2075 pos/s (train time 481.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29843.632111698,"data":"08:26:12 step 57600 seen 58.98M lr 6.60e-04 gen 1.5143 rank 1.9130 | 2064 pos/s (train time 483.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":29942.720650247,"data":"08:27:51 step 57800 seen 59.19M lr 6.58e-04 gen 1.5265 rank 1.9109 | 2067 pos/s (train time 484.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30041.945148856,"data":"08:29:30 step 58000 seen 59.39M lr 6.56e-04 gen 1.5238 rank 1.9125 | 2064 pos/s (train time 486.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30141.034528582,"data":"08:31:09 step 58200 seen 59.60M lr 6.54e-04 gen 1.5155 rank 1.9152 | 2067 pos/s (train time 488.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30240.045896455,"data":"08:32:48 step 58400 seen 59.80M lr 6.51e-04 gen 1.5232 rank 1.9120 | 2068 pos/s (train time 489.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30339.136347603,"data":"08:34:27 step 58600 seen 60.01M lr 6.49e-04 gen 1.5218 rank 1.9133 | 2067 pos/s (train time 491.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30438.221792467,"data":"08:36:07 step 58800 seen 60.21M lr 6.47e-04 gen 1.5222 rank 1.9103 | 2067 pos/s (train time 493.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30537.281608179,"data":"08:37:46 step 59000 seen 60.42M lr 6.45e-04 gen 1.5239 rank 1.9137 | 2067 pos/s (train time 494.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30636.701837318,"data":"08:39:25 step 59200 seen 60.62M lr 6.43e-04 gen 1.5272 rank 1.9108 | 2060 pos/s (train time 496.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30736.849982989,"data":"08:41:05 step 59400 seen 60.83M lr 6.40e-04 gen 1.5218 rank 1.9088 | 2045 pos/s (train time 498.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30828.176863184,"data":"08:42:37 eval: {\"ce_true\": 1.5246, \"ce_other\": 1.5543, \"top1\": 0.5586, \"rce\": 2.01, \"racc\": 0.212, \"gacc\": 0.1286, \"adv\": 0.0297, \"step\": 59563, \"seen\": 60992512, \"train_min\": 499.4992}\n"}
+,{"stream_name":"stdout","time":30846.538958382,"data":"08:42:55 step 59600 seen 61.03M lr 6.38e-04 gen 1.5248 rank 1.9077 | 1867 pos/s (train time 499.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":30946.384292661,"data":"08:44:35 step 59800 seen 61.24M lr 6.36e-04 gen 1.5296 rank 1.9065 | 2051 pos/s (train time 501.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31046.989260663,"data":"08:46:15 step 60000 seen 61.44M lr 6.34e-04 gen 1.5215 rank 1.9077 | 2036 pos/s (train time 503.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31147.580334825,"data":"08:47:56 step 60200 seen 61.64M lr 6.32e-04 gen 1.5102 rank 1.9102 | 2036 pos/s (train time 504.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31248.60404775,"data":"08:49:37 step 60400 seen 61.85M lr 6.29e-04 gen 1.5128 rank 1.9095 | 2027 pos/s (train time 506.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31349.279245403,"data":"08:51:18 step 60600 seen 62.05M lr 6.27e-04 gen 1.5136 rank 1.9071 | 2034 pos/s (train time 508.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31449.949431143,"data":"08:52:58 step 60800 seen 62.26M lr 6.25e-04 gen 1.5163 rank 1.9082 | 2034 pos/s (train time 509.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31550.92302118,"data":"08:54:39 step 61000 seen 62.46M lr 6.23e-04 gen 1.5260 rank 1.9067 | 2028 pos/s (train time 511.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31651.77895996,"data":"08:56:20 step 61200 seen 62.67M lr 6.20e-04 gen 1.5226 rank 1.9109 | 2031 pos/s (train time 513.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31752.421880908,"data":"08:58:01 step 61400 seen 62.87M lr 6.18e-04 gen 1.5198 rank 1.9098 | 2035 pos/s (train time 514.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31853.231550723,"data":"08:59:42 step 61600 seen 63.08M lr 6.16e-04 gen 1.5140 rank 1.9069 | 2032 pos/s (train time 516.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":31953.880651824,"data":"09:01:22 step 61800 seen 63.28M lr 6.14e-04 gen 1.5221 rank 1.9021 | 2035 pos/s (train time 518.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32037.882905046,"data":"09:02:46 eval: {\"ce_true\": 1.5236, \"ce_other\": 1.5537, \"top1\": 0.5551, \"rce\": 1.994, \"racc\": 0.213, \"gacc\": 0.1167, \"adv\": 0.0301, \"step\": 61948, \"seen\": 63434752, \"train_min\": 519.4884}\n"}
+,{"stream_name":"stdout","time":32063.728291163,"data":"09:03:12 step 62000 seen 63.49M lr 6.11e-04 gen 1.5193 rank 1.9069 | 1864 pos/s (train time 519.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32163.570077048,"data":"09:04:52 step 62200 seen 63.69M lr 6.09e-04 gen 1.5180 rank 1.9065 | 2051 pos/s (train time 521.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32263.912879224,"data":"09:06:32 step 62400 seen 63.90M lr 6.07e-04 gen 1.5168 rank 1.9068 | 2041 pos/s (train time 523.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32364.048083472,"data":"09:08:12 step 62600 seen 64.10M lr 6.05e-04 gen 1.5242 rank 1.9079 | 2045 pos/s (train time 524.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32464.116045944,"data":"09:09:52 step 62800 seen 64.31M lr 6.02e-04 gen 1.4995 rank 1.9092 | 2047 pos/s (train time 526.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32564.21657153,"data":"09:11:33 step 63000 seen 64.51M lr 6.00e-04 gen 1.5128 rank 1.9075 | 2046 pos/s (train time 528.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32664.265473329,"data":"09:13:13 step 63200 seen 64.72M lr 5.98e-04 gen 1.5167 rank 1.9071 | 2047 pos/s (train time 529.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32764.845335766,"data":"09:14:53 step 63400 seen 64.92M lr 5.95e-04 gen 1.5226 rank 1.9021 | 2036 pos/s (train time 531.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32865.065418636,"data":"09:16:33 step 63600 seen 65.13M lr 5.93e-04 gen 1.5190 rank 1.9045 | 2044 pos/s (train time 533.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":32964.633620202,"data":"09:18:13 step 63800 seen 65.33M lr 5.91e-04 gen 1.5068 rank 1.8994 | 2057 pos/s (train time 534.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33064.138524515,"data":"09:19:52 step 64000 seen 65.54M lr 5.89e-04 gen 1.5207 rank 1.9025 | 2058 pos/s (train time 536.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33163.482131174,"data":"09:21:32 step 64200 seen 65.74M lr 5.86e-04 gen 1.5232 rank 1.9046 | 2062 pos/s (train time 538.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33247.455275214,"data":"09:22:56 eval: {\"ce_true\": 1.5205, \"ce_other\": 1.5525, \"top1\": 0.5568, \"rce\": 1.9914, \"racc\": 0.2152, \"gacc\": 0.1296, \"adv\": 0.032, \"step\": 64350, \"seen\": 65894400, \"train_min\": 539.4729}\n"}
+,{"stream_name":"stdout","time":33272.087313288,"data":"09:23:20 step 64400 seen 65.95M lr 5.84e-04 gen 1.5108 rank 1.9043 | 1886 pos/s (train time 539.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33370.497227291,"data":"09:24:59 step 64600 seen 66.15M lr 5.82e-04 gen 1.5177 rank 1.9035 | 2081 pos/s (train time 541.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33469.827179165,"data":"09:26:38 step 64800 seen 66.36M lr 5.80e-04 gen 1.5169 rank 1.9029 | 2062 pos/s (train time 543.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33569.814559383,"data":"09:28:18 step 65000 seen 66.56M lr 5.77e-04 gen 1.5092 rank 1.9001 | 2048 pos/s (train time 544.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33670.201737673,"data":"09:29:59 step 65200 seen 66.76M lr 5.75e-04 gen 1.5153 rank 1.9027 | 2040 pos/s (train time 546.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33770.822951823,"data":"09:31:39 step 65400 seen 66.97M lr 5.73e-04 gen 1.5128 rank 1.9053 | 2035 pos/s (train time 548.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33871.45207265,"data":"09:33:20 step 65600 seen 67.17M lr 5.71e-04 gen 1.5176 rank 1.8995 | 2035 pos/s (train time 549.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":33972.199552243,"data":"09:35:01 step 65800 seen 67.38M lr 5.68e-04 gen 1.5146 rank 1.9028 | 2033 pos/s (train time 551.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34073.127296909,"data":"09:36:41 step 66000 seen 67.58M lr 5.66e-04 gen 1.5137 rank 1.9030 | 2029 pos/s (train time 553.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34174.213028893,"data":"09:38:23 step 66200 seen 67.79M lr 5.64e-04 gen 1.5150 rank 1.9003 | 2026 pos/s (train time 554.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34275.352092713,"data":"09:40:04 step 66400 seen 67.99M lr 5.61e-04 gen 1.5127 rank 1.8975 | 2025 pos/s (train time 556.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34376.503516139,"data":"09:41:45 step 66600 seen 68.20M lr 5.59e-04 gen 1.5215 rank 1.9039 | 2025 pos/s (train time 558.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34457.282306292,"data":"09:43:06 eval: {\"ce_true\": 1.5154, \"ce_other\": 1.5465, \"top1\": 0.5586, \"rce\": 1.9838, \"racc\": 0.2158, \"gacc\": 0.1167, \"adv\": 0.0311, \"step\": 66741, \"seen\": 68342784, \"train_min\": 559.4652}\n"}
+,{"stream_name":"stdout","time":34486.761558938,"data":"09:43:35 step 66800 seen 68.40M lr 5.57e-04 gen 1.5117 rank 1.8983 | 1857 pos/s (train time 560.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34587.010378748,"data":"09:45:15 step 67000 seen 68.61M lr 5.54e-04 gen 1.5066 rank 1.8997 | 2043 pos/s (train time 561.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34687.825107251,"data":"09:46:56 step 67200 seen 68.81M lr 5.52e-04 gen 1.5091 rank 1.9007 | 2031 pos/s (train time 563.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34788.690214205,"data":"09:48:37 step 67400 seen 69.02M lr 5.50e-04 gen 1.5160 rank 1.8953 | 2030 pos/s (train time 565.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34889.905774976,"data":"09:50:18 step 67600 seen 69.22M lr 5.47e-04 gen 1.5074 rank 1.9009 | 2023 pos/s (train time 566.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":34990.802904901,"data":"09:51:59 step 67800 seen 69.43M lr 5.45e-04 gen 1.5141 rank 1.9024 | 2030 pos/s (train time 568.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":35091.574211844,"data":"09:53:40 step 68000 seen 69.63M lr 5.43e-04 gen 1.5112 rank 1.8995 | 2032 pos/s (train time 570.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":35192.45534605,"data":"09:55:21 step 68200 seen 69.84M lr 5.40e-04 gen 1.5200 rank 1.8981 | 2030 pos/s (train time 571.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":35293.374335422,"data":"09:57:02 step 68400 seen 70.04M lr 5.38e-04 gen 1.5130 rank 1.8971 | 2029 pos/s (train time 573.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":35394.171585666,"data":"09:58:43 step 68600 seen 70.25M lr 5.36e-04 gen 1.5137 rank 1.8976 | 2032 pos/s (train time 575.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":35495.056449291,"data":"10:00:23 step 68800 seen 70.45M lr 5.34e-04 gen 1.5119 rank 1.8934 | 2030 pos/s (train time 576.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":35595.974983692,"data":"10:02:04 step 69000 seen 70.66M lr 5.31e-04 gen 1.5101 rank 1.8966 | 2029 pos/s (train time 578.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":35667.03362951,"data":"10:03:15 eval: {\"ce_true\": 1.5178, \"ce_other\": 1.5491, \"top1\": 0.5547, \"rce\": 1.9856, \"racc\": 0.2135, \"gacc\": 0.117, \"adv\": 0.0313, \"step\": 69122, \"seen\": 70780928, \"train_min\": 579.4539}\n"}
+,{"stream_name":"stdout","time":35705.926290713,"data":"10:03:54 step 69200 seen 70.86M lr 5.29e-04 gen 1.5047 rank 1.8940 | 1863 pos/s (train time 580.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":35805.982152762,"data":"10:05:34 step 69400 seen 71.07M lr 5.27e-04 gen 1.5038 rank 1.8976 | 2047 pos/s (train time 581.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":35906.411855506,"data":"10:07:15 step 69600 seen 71.27M lr 5.24e-04 gen 1.5059 rank 1.8962 | 2039 pos/s (train time 583.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36007.267699735,"data":"10:08:56 step 69800 seen 71.48M lr 5.22e-04 gen 1.5141 rank 1.8948 | 2031 pos/s (train time 585.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36108.137697896,"data":"10:10:36 step 70000 seen 71.68M lr 5.20e-04 gen 1.5092 rank 1.8957 | 2030 pos/s (train time 586.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36209.016246259,"data":"10:12:17 step 70200 seen 71.88M lr 5.17e-04 gen 1.5135 rank 1.8981 | 2030 pos/s (train time 588.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36309.960651363,"data":"10:13:58 step 70400 seen 72.09M lr 5.15e-04 gen 1.5115 rank 1.8966 | 2029 pos/s (train time 590.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36410.832156587,"data":"10:15:39 step 70600 seen 72.29M lr 5.13e-04 gen 1.5165 rank 1.8895 | 2030 pos/s (train time 591.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36511.789950439,"data":"10:17:20 step 70800 seen 72.50M lr 5.10e-04 gen 1.5130 rank 1.8924 | 2029 pos/s (train time 593.5 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36613.0390778,"data":"10:19:01 step 71000 seen 72.70M lr 5.08e-04 gen 1.5131 rank 1.8940 | 2023 pos/s (train time 595.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36714.097365399,"data":"10:20:42 step 71200 seen 72.91M lr 5.06e-04 gen 1.5090 rank 1.8957 | 2027 pos/s (train time 596.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36815.142351359,"data":"10:22:23 step 71400 seen 73.11M lr 5.03e-04 gen 1.5067 rank 1.8976 | 2027 pos/s (train time 598.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":36876.680243106,"data":"10:23:25 eval: {\"ce_true\": 1.5138, \"ce_other\": 1.5458, \"top1\": 0.5576, \"rce\": 2.001, \"racc\": 0.2133, \"gacc\": 0.1214, \"adv\": 0.0321, \"step\": 71503, \"seen\": 73219072, \"train_min\": 599.4415}\n"}
+,{"stream_name":"stdout","time":36925.154186073,"data":"10:24:14 step 71600 seen 73.32M lr 5.01e-04 gen 1.5141 rank 1.8933 | 1862 pos/s (train time 600.2 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37025.877676639,"data":"10:25:54 step 71800 seen 73.52M lr 4.99e-04 gen 1.5056 rank 1.8937 | 2033 pos/s (train time 601.9 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37126.867845124,"data":"10:27:35 step 72000 seen 73.73M lr 4.96e-04 gen 1.5125 rank 1.8968 | 2028 pos/s (train time 603.6 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37227.984702542,"data":"10:29:16 step 72200 seen 73.93M lr 4.94e-04 gen 1.5066 rank 1.8890 | 2025 pos/s (train time 605.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37329.08191025,"data":"10:30:57 step 72400 seen 74.14M lr 4.92e-04 gen 1.5064 rank 1.8955 | 2026 pos/s (train time 607.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37430.210863119,"data":"10:32:39 step 72600 seen 74.34M lr 4.89e-04 gen 1.5109 rank 1.8938 | 2025 pos/s (train time 608.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37531.35050626,"data":"10:34:20 step 72800 seen 74.55M lr 4.87e-04 gen 1.5064 rank 1.8890 | 2025 pos/s (train time 610.3 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37632.425339891,"data":"10:36:01 step 73000 seen 74.75M lr 4.85e-04 gen 1.5115 rank 1.8888 | 2026 pos/s (train time 612.0 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37733.373709364,"data":"10:37:42 step 73200 seen 74.96M lr 4.82e-04 gen 1.5119 rank 1.8944 | 2029 pos/s (train time 613.7 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37834.38694814,"data":"10:39:23 step 73400 seen 75.16M lr 4.80e-04 gen 1.5110 rank 1.8903 | 2027 pos/s (train time 615.4 min of 620.0)\n"}
+,{"stream_name":"stdout","time":37935.482264735,"data":"10:41:04 step 73600 seen 75.37M lr 4.78e-04 gen 1.5046 rank 1.8927 | 2026 pos/s (train time 617.1 min of 620.0)\n"}
+,{"stream_name":"stdout","time":38036.606591127,"data":"10:42:45 step 73800 seen 75.57M lr 4.76e-04 gen 1.5103 rank 1.8910 | 2025 pos/s (train time 618.8 min of 620.0)\n"}
+,{"stream_name":"stdout","time":38086.561394397,"data":"10:43:35 eval: {\"ce_true\": 1.5133, \"ce_other\": 1.5442, \"top1\": 0.5574, \"rce\": 1.9903, \"racc\": 0.2121, \"gacc\": 0.117, \"adv\": 0.0309, \"step\": 73880, \"seen\": 75653120, \"train_min\": 619.436}\n"}
+,{"stream_name":"stdout","time":38129.93957577,"data":"10:44:18 session-stop eval (schedule not complete): {\"ce_true\": 1.5102, \"ce_other\": 1.5408, \"top1\": 0.5586, \"rce\": 1.9827, \"racc\": 0.218, \"gacc\": 0.1229, \"adv\": 0.0306, \"step\": 73948, \"seen\": 75722752, \"train_min\": 620.0006}\n"}
+,{"stream_name":"stdout","time":38130.181409415,"data":"10:44:19 session stop: {\"complete\": false, \"step\": 73948, \"seen\": 75722752, \"train_min\": 620.0005701382955, \"budget_min\": 620.0, \"schedule_min\": 1160.0, \"lr_last\": 0.0004737969088294799, \"lr_next\": 0.0004737854920784337, \"lr_peak\": 0.001, \"sessions\": 1, \"world\": 2, \"amp\": 1, \"channels_last\": 1, \"best_rce\": 1.9826586041599512, \"best_step\": 73948, \"time\": \"2026-11-21 10:44:19\"}\n"}
+,{"stream_name":"stdout","time":38130.181453697,"data":"10:44:19 saved model.pt; 73948 steps, 75.72M samples, 620.0 train-min\n"}
+,{"stream_name":"stderr","time":38130.181813487,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":38130.18183106,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":38132.367577209,"data":"training exit 0 elapsed 635.5 min\n"}
+,{"stream_name":"stdout","time":38132.368053185,"data":"session state: {\n"}
+,{"stream_name":"stdout","time":38132.368066993,"data":" \"complete\": false,\n"}
+,{"stream_name":"stdout","time":38132.36807156,"data":" \"step\": 73948,\n"}
+,{"stream_name":"stdout","time":38132.368075228,"data":" \"seen\": 75722752,\n"}
+,{"stream_name":"stdout","time":38132.368078805,"data":" \"train_min\": 620.0005701382955,\n"}
+,{"stream_name":"stdout","time":38132.368082415,"data":" \"budget_min\": 620.0,\n"}
+,{"stream_name":"stdout","time":38132.368085856,"data":" \"schedule_min\": 1160.0,\n"}
+,{"stream_name":"stdout","time":38132.368088951,"data":" \"lr_last\": 0.0004737969088294799,\n"}
+,{"stream_name":"stdout","time":38132.368092325,"data":" \"lr_next\": 0.0004737854920784337,\n"}
+,{"stream_name":"stdout","time":38132.368096011,"data":" \"lr_peak\": 0.001,\n"}
+,{"stream_name":"stdout","time":38132.3680995,"data":" \"sessions\": 1,\n"}
+,{"stream_name":"stdout","time":38132.368103438,"data":" \"world\": 2,\n"}
+,{"stream_name":"stdout","time":38132.368106817,"data":" \"amp\": 1,\n"}
+,{"stream_name":"stdout","time":38132.368109988,"data":" \"channels_last\": 1,\n"}
+,{"stream_name":"stdout","time":38132.368113611,"data":" \"best_rce\": 1.9826586041599512,\n"}
+,{"stream_name":"stdout","time":38132.368117033,"data":" \"best_step\": 73948,\n"}
+,{"stream_name":"stdout","time":38132.368120468,"data":" \"time\": \"2026-11-21 10:44:19\"\n"}
+,{"stream_name":"stdout","time":38132.368124153,"data":"}\n"}
+,{"stream_name":"stdout","time":38132.368818852,"data":"bench.log                                       0.0 MB\n"}
+,{"stream_name":"stdout","time":38132.368846996,"data":"run/best.pt                                    25.6 MB\n"}
+,{"stream_name":"stdout","time":38132.368986926,"data":"run/ckpt.pt                                    25.6 MB\n"}
+,{"stream_name":"stdout","time":38132.369047863,"data":"run/history.json                                0.0 MB\n"}
+,{"stream_name":"stdout","time":38132.369065832,"data":"run/model.pt                                   25.6 MB\n"}
+,{"stream_name":"stdout","time":38132.369171365,"data":"run/session.json                                0.0 MB\n"}
+,{"stream_name":"stdout","time":38132.369231476,"data":"run/state.pt                                   76.7 MB\n"}
+,{"stream_name":"stdout","time":38132.36937914,"data":"run/train.log                                   0.0 MB\n"}
+,{"stream_name":"stdout","time":38132.369472407,"data":"scaling_1gpu/train.log                          0.0 MB\n"}
+,{"stream_name":"stdout","time":38132.369479195,"data":"scaling_2gpu/train.log                          0.0 MB\n"}
+,{"stream_name":"stdout","time":38132.369548673,"data":"scaling_decision.txt                            0.0 MB\n"}
+,{"stream_name":"stdout","time":38132.369555511,"data":"total 10.59 h\n"}
+,{"stream_name":"stderr","time":38135.353653407,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":38135.353710562,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":38135.848701155,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":38135.848740425,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":38137.000678925,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":38138.518688734,"data":"[NbConvertApp] Writing 354293 bytes to __results__.html\n"}
+]

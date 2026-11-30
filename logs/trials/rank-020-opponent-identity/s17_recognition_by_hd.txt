@@ -1,0 +1,24 @@
+﻿
+share of opponent sides recognised (top p > 0.5)   [n games]
+by HD:
+  HD0: calib 0.151 [8837]   dev 0.142 [11496]   test 0.121 [7720]
+  HD1: calib 0.213 [2653]   dev 0.201 [2589]   test 0.173 [2280]
+by HD x target colour:
+  HD0 target black: calib 0.103 [4131]   dev 0.110 [5438]   test 0.077 [3747]
+  HD0 target white: calib 0.193 [4706]   dev 0.171 [6058]   test 0.162 [3973]
+  HD1 target black: calib 0.124 [1147]   dev 0.137 [1098]   test 0.113 [1073]
+  HD1 target white: calib 0.281 [1506]   dev 0.249 [1491]   test 0.226 [1207]
+by quadrant of black's first move:
+  upper-right : calib 0.151 [9663, share 0.841]   dev 0.140 [12140, share 0.862]   test 0.129 [7919, share 0.792]
+  lower-right : calib 0.247 [982, share 0.085]   dev 0.228 [1124, share 0.080]   test 0.163 [963, share 0.096]
+  upper-left  : calib 0.351 [208, share 0.018]   dev 0.302 [248, share 0.018]   test 0.157 [344, share 0.034]
+  lower-left  : calib 0.189 [549, share 0.048]   dev 0.226 [483, share 0.034]   test 0.126 [691, share 0.069]
+  centre      : calib 0.216 [88, share 0.008]   dev 0.156 [90, share 0.006]   test 0.108 [83, share 0.008]
+quadrant shares within HD1:
+  upper-right : calib 0.794   dev 0.798   test 0.699
+  lower-right : calib 0.116   dev 0.122   test 0.133
+  upper-left  : calib 0.019   dev 0.019   test 0.047
+  lower-left  : calib 0.062   dev 0.052   test 0.110
+HD1 share: calib 0.231   dev 0.184   test 0.228
+
+

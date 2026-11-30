@@ -1,0 +1,24 @@
+C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/pc_opp/calib_pool_gids.txt: 11490 games, 1275782 positions, loaded in 7 s
+  1024 / 1275782 positions, 250 pos/s
+  64512 / 1275782 positions, 1597 pos/s
+  128000 / 1275782 positions, 1638 pos/s
+  191488 / 1275782 positions, 1658 pos/s
+  254976 / 1275782 positions, 1669 pos/s
+  318464 / 1275782 positions, 1670 pos/s
+  381952 / 1275782 positions, 1675 pos/s
+  445440 / 1275782 positions, 1673 pos/s
+  508928 / 1275782 positions, 1669 pos/s
+  572416 / 1275782 positions, 1660 pos/s
+  635904 / 1275782 positions, 1659 pos/s
+  699392 / 1275782 positions, 1658 pos/s
+  762880 / 1275782 positions, 1657 pos/s
+  826368 / 1275782 positions, 1657 pos/s
+  889856 / 1275782 positions, 1655 pos/s
+  953344 / 1275782 positions, 1656 pos/s
+  1016832 / 1275782 positions, 1656 pos/s
+  1080320 / 1275782 positions, 1656 pos/s
+  1143808 / 1275782 positions, 1656 pos/s
+  1207296 / 1275782 positions, 1657 pos/s
+  1270784 / 1275782 positions, 1657 pos/s
+done: 1275782 positions in 775 s = 1647 pos/s
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/full_opp/feat_calib.npz

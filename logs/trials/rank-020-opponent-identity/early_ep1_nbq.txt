@@ -1,0 +1,176 @@
+[    3s] direction-B question files: nbq_sim | draws 8 | pool-B prefix nnwc_ep1_sim
+[    4s] stack alone on calib: CE 1.0853 | top labelled score on calib: median 8.52 sd 1.47
+  A: a*sd 1.0 nobody at median + 0 sd: mean p_none 0.178 share top p > 0.5 0.039 | A alone CE 1.6900 | stack x A CE 1.1566
+  A: a*sd 1.0 nobody at median + 1 sd: mean p_none 0.353 share top p > 0.5 0.030 | A alone CE 1.6533 | stack x A CE 1.1207
+  A: a*sd 1.0 nobody at median + 2 sd: mean p_none 0.574 share top p > 0.5 0.018 | A alone CE 1.6322 | stack x A CE 1.0786
+  A: a*sd 1.0 nobody at median + 3 sd: mean p_none 0.769 share top p > 0.5 0.006 | A alone CE 1.6758 | stack x A CE 1.0473
+  A: a*sd 1.0 nobody at median + 4 sd: mean p_none 0.893 share top p > 0.5 0.001 | A alone CE 1.8197 | stack x A CE 1.0382
+  A: a*sd 1.5 nobody at median + 0 sd: mean p_none 0.244 share top p > 0.5 0.112 | A alone CE 1.6545 | stack x A CE 1.1338
+  A: a*sd 1.5 nobody at median + 1 sd: mean p_none 0.525 share top p > 0.5 0.071 | A alone CE 1.6081 | stack x A CE 1.0779
+  A: a*sd 1.5 nobody at median + 2 sd: mean p_none 0.783 share top p > 0.5 0.035 | A alone CE 1.6439 | stack x A CE 1.0344
+  A: a*sd 1.5 nobody at median + 3 sd: mean p_none 0.924 share top p > 0.5 0.012 | A alone CE 1.8230 | stack x A CE 1.0266
+  A: a*sd 1.5 nobody at median + 4 sd: mean p_none 0.978 share top p > 0.5 0.002 | A alone CE 2.0631 | stack x A CE 1.0468
+  A: a*sd 2.0 nobody at median + 0 sd: mean p_none 0.306 share top p > 0.5 0.189 | A alone CE 1.6472 | stack x A CE 1.1157
+  A: a*sd 2.0 nobody at median + 1 sd: mean p_none 0.644 share top p > 0.5 0.103 | A alone CE 1.6140 | stack x A CE 1.0537
+  A: a*sd 2.0 nobody at median + 2 sd: mean p_none 0.873 share top p > 0.5 0.043 | A alone CE 1.7150 | stack x A CE 1.0235
+  A: a*sd 2.0 nobody at median + 3 sd: mean p_none 0.964 share top p > 0.5 0.013 | A alone CE 1.9479 | stack x A CE 1.0331
+  A: a*sd 2.0 nobody at median + 4 sd: mean p_none 0.992 share top p > 0.5 0.002 | A alone CE 2.1688 | stack x A CE 1.0609
+  A: a*sd 3.0 nobody at median + 0 sd: mean p_none 0.393 share top p > 0.5 0.320 | A alone CE 1.6663 | stack x A CE 1.0913
+  A: a*sd 3.0 nobody at median + 1 sd: mean p_none 0.752 share top p > 0.5 0.140 | A alone CE 1.6806 | stack x A CE 1.0385
+  A: a*sd 3.0 nobody at median + 2 sd: mean p_none 0.925 share top p > 0.5 0.050 | A alone CE 1.8179 | stack x A CE 1.0264
+  A: a*sd 3.0 nobody at median + 3 sd: mean p_none 0.980 share top p > 0.5 0.014 | A alone CE 2.0481 | stack x A CE 1.0462
+  A: a*sd 3.0 nobody at median + 4 sd: mean p_none 0.996 share top p > 0.5 0.002 | A alone CE 2.2349 | stack x A CE 1.0734
+  A: a*sd 4.5 nobody at median + 0 sd: mean p_none 0.452 share top p > 0.5 0.411 | A alone CE 1.6974 | stack x A CE 1.0760
+  A: a*sd 4.5 nobody at median + 1 sd: mean p_none 0.799 share top p > 0.5 0.157 | A alone CE 1.7520 | stack x A CE 1.0363
+  A: a*sd 4.5 nobody at median + 2 sd: mean p_none 0.940 share top p > 0.5 0.051 | A alone CE 1.8785 | stack x A CE 1.0338
+  A: a*sd 4.5 nobody at median + 3 sd: mean p_none 0.984 share top p > 0.5 0.014 | A alone CE 2.0932 | stack x A CE 1.0537
+  A: a*sd 4.5 nobody at median + 4 sd: mean p_none 0.997 share top p > 0.5 0.002 | A alone CE 2.2628 | stack x A CE 1.0802
+  A: a*sd 7.0 nobody at median + 0 sd: mean p_none 0.482 share top p > 0.5 0.462 | A alone CE 1.7306 | stack x A CE 1.0703
+  A: a*sd 7.0 nobody at median + 1 sd: mean p_none 0.818 share top p > 0.5 0.166 | A alone CE 1.7980 | stack x A CE 1.0368
+  A: a*sd 7.0 nobody at median + 2 sd: mean p_none 0.945 share top p > 0.5 0.052 | A alone CE 1.9183 | stack x A CE 1.0419
+  A: a*sd 7.0 nobody at median + 3 sd: mean p_none 0.985 share top p > 0.5 0.014 | A alone CE 2.1171 | stack x A CE 1.0576
+  A: a*sd 7.0 nobody at median + 4 sd: mean p_none 0.998 share top p > 0.5 0.002 | A alone CE 2.2755 | stack x A CE 1.0834
+[   11s] A chosen a 1.361655489445419 c0 15.59683050094999 | stack x A CE 1.0235
+rho HD0 (rows target level, cols opponent level):
+ [[ 4.29  1.5   0.02  0.    0.    0.    0.    0.    0.    0.  ]
+ [ 1.88  3.39  0.86  0.    0.    0.    0.    0.    0.    0.  ]
+ [ 0.61  2.13  5.1   0.51  0.01  0.01  0.    0.    0.    0.  ]
+ [ 0.24  0.47  2.6   4.83  1.67  0.34  0.08  0.    0.01  0.01]
+ [ 0.02  0.07  0.17  3.86  3.98  2.63  0.58  0.01  0.01  0.01]
+ [ 0.    0.01  0.02  1.32  3.58  4.19  2.71  0.04  0.01  0.01]
+ [ 0.    0.01  0.01  0.18  1.52  3.59  4.78  1.72  0.07  0.01]
+ [ 0.    0.    0.01  0.03  0.19  0.68  2.84  6.29  1.39  0.13]
+ [ 0.    0.    0.01  0.01  0.13  0.04  0.48  3.4   8.26  2.6 ]
+ [ 0.    0.    0.01  0.01  0.32  0.02  0.09  0.43  2.89 11.32]]
+rho HD1, target black:
+ [[ 2.38  0.96  0.02  0.02  0.01  0.01  0.03  0.01  0.01  0.01]
+ [ 0.91  2.74  0.96  0.04  0.03  0.02  0.05  0.02  0.02  0.01]
+ [ 0.52  1.08  5.07  0.86  0.1   0.08  0.14  0.04  0.04  0.02]
+ [ 0.21  0.29  1.43  6.32  4.55  3.14  0.27  0.07  0.09  0.02]
+ [ 0.05  0.04  0.51  2.78  6.11  7.17  0.55  0.12  0.17  0.04]
+ [ 0.12  0.35  0.41  2.95  3.95  4.89  5.37  1.58  0.24  0.05]
+ [ 0.06  0.07  0.55  0.38  1.37  0.69  6.65 11.71  2.76  0.07]
+ [ 0.03  0.05  0.12  0.7   0.45  0.32  1.7   7.29 11.9   1.11]
+ [ 0.04  0.04  0.24  0.26  0.3   0.46  2.24  0.83  6.38  6.66]
+ [ 0.01  0.02  0.04  0.12  0.23  0.88  3.29  2.54  1.    8.01]]
+rho HD1, target white:
+ [[ 2.99  0.98  0.01  0.    0.01  0.01  0.01  0.01  0.    0.01]
+ [ 1.56  2.42  0.67  0.    0.02  0.01  0.02  0.01  0.01  0.01]
+ [ 0.35  2.23  3.97  0.04  0.04  0.01  0.03  0.01  0.01  0.01]
+ [ 0.15  0.78  3.41  2.91  1.21  0.05  0.08  0.02  0.03  0.02]
+ [ 0.05  0.26  0.64  5.66  2.1   0.65  0.22  0.06  0.08  0.03]
+ [ 0.08  0.11  0.32  3.39  5.61  3.22  1.07  0.07  0.55  0.04]
+ [ 0.01  0.07  0.11  0.84  3.14  7.9   4.41  0.17  1.58  0.2 ]
+ [ 0.01  0.04  0.14  0.05  1.64  4.73 11.03  4.97  0.88  0.31]
+ [ 0.01  0.02  0.15  0.02  1.04  1.27  3.76 10.86  2.92  0.71]
+ [ 0.    0.01  0.02  0.01  0.19  0.6   0.11  1.77  6.66  9.12]]
+[   11s] question-profile top score: median 5.284 sd 8.557
+[   11s] stack x A CE on the 8 fit draws: 1.0205
+    B: aq*sd 1.000 thr +2.00 sd -> stack x (A + B) CE 26.6608   (B alone CE 30.0321)
+    B: aq*sd 1.000 thr +3.00 sd -> stack x (A + B) CE 14.9978   (B alone CE 18.1903)
+    B: aq*sd 1.000 thr +4.00 sd -> stack x (A + B) CE 7.7320   (B alone CE 10.5495)
+    B: aq*sd 1.000 thr +5.50 sd -> stack x (A + B) CE 2.6421   (B alone CE 4.4993)
+    B: aq*sd 2.000 thr +2.00 sd -> stack x (A + B) CE 20.1664   (B alone CE 23.0753)
+    B: aq*sd 2.000 thr +3.00 sd -> stack x (A + B) CE 7.5551   (B alone CE 9.8021)
+    B: aq*sd 2.000 thr +4.00 sd -> stack x (A + B) CE 3.1250   (B alone CE 4.6297)
+    B: aq*sd 2.000 thr +5.50 sd -> stack x (A + B) CE 1.3742   (B alone CE 2.4325)
+    B: aq*sd 4.000 thr +2.00 sd -> stack x (A + B) CE 20.2329   (B alone CE 22.8552)
+    B: aq*sd 4.000 thr +3.00 sd -> stack x (A + B) CE 6.9810   (B alone CE 8.9185)
+    B: aq*sd 4.000 thr +4.00 sd -> stack x (A + B) CE 2.8969   (B alone CE 4.3806)
+    B: aq*sd 4.000 thr +5.50 sd -> stack x (A + B) CE 1.3844   (B alone CE 2.5224)
+    B: aq*sd 8.000 thr +2.00 sd -> stack x (A + B) CE 25.3917   (B alone CE 28.1603)
+    B: aq*sd 8.000 thr +3.00 sd -> stack x (A + B) CE 8.2993   (B alone CE 10.3948)
+    B: aq*sd 8.000 thr +4.00 sd -> stack x (A + B) CE 3.3160   (B alone CE 4.9339)
+    B: aq*sd 8.000 thr +5.50 sd -> stack x (A + B) CE 1.4607   (B alone CE 2.6668)
+    B: aq*sd 2.000 thr +5.50 sd -> stack x (A + B) CE 1.3742   (B alone CE 2.4325)
+    B: aq*sd 2.100 thr +5.50 sd -> stack x (A + B) CE 1.3660   (B alone CE 2.4279)
+    B: aq*sd 2.000 thr +5.78 sd -> stack x (A + B) CE 1.2707   (B alone CE 2.3099)
+    B: aq*sd 2.100 thr +5.78 sd -> stack x (A + B) CE 1.2656   (B alone CE 2.3101)
+    B: aq*sd 2.150 thr +5.91 sd -> stack x (A + B) CE 1.2249   (B alone CE 2.2671)
+    B: aq*sd 2.050 thr +6.19 sd -> stack x (A + B) CE 1.1648   (B alone CE 2.1977)
+    B: aq*sd 2.025 thr +6.53 sd -> stack x (A + B) CE 1.1081   (B alone CE 2.1469)
+    B: aq*sd 2.175 thr +6.67 sd -> stack x (A + B) CE 1.0882   (B alone CE 2.1422)
+    B: aq*sd 2.262 thr +7.12 sd -> stack x (A + B) CE 1.0462   (B alone CE 2.1313)
+    B: aq*sd 2.137 thr +7.73 sd -> stack x (A + B) CE 1.0194   (B alone CE 2.1438)
+    B: aq*sd 2.131 thr +8.65 sd -> stack x (A + B) CE 1.0105   (B alone CE 2.1952)
+    B: aq*sd 2.369 thr +9.23 sd -> stack x (A + B) CE 1.0136   (B alone CE 2.2316)
+    B: aq*sd 2.237 thr +10.76 sd -> stack x (A + B) CE 1.0179   (B alone CE 2.2721)
+    B: aq*sd 2.244 thr +9.85 sd -> stack x (A + B) CE 1.0152   (B alone CE 2.2517)
+    B: aq*sd 2.256 thr +8.03 sd -> stack x (A + B) CE 1.0142   (B alone CE 2.1644)
+    B: aq*sd 2.253 thr +8.48 sd -> stack x (A + B) CE 1.0111   (B alone CE 2.1903)
+    B: aq*sd 2.016 thr +7.90 sd -> stack x (A + B) CE 1.0159   (B alone CE 2.1462)
+    B: aq*sd 2.280 thr +8.90 sd -> stack x (A + B) CE 1.0118   (B alone CE 2.2138)
+    B: aq*sd 2.104 thr +8.23 sd -> stack x (A + B) CE 1.0118   (B alone CE 2.1698)
+    B: aq*sd 2.148 thr +8.40 sd -> stack x (A + B) CE 1.0110   (B alone CE 2.1815)
+    B: aq*sd 2.026 thr +8.56 sd -> stack x (A + B) CE 1.0100   (B alone CE 2.1858)
+    B: aq*sd 1.913 thr +8.60 sd -> stack x (A + B) CE 1.0094   (B alone CE 2.1825)
+    B: aq*sd 1.896 thr +8.85 sd -> stack x (A + B) CE 1.0094   (B alone CE 2.1963)
+    B: aq*sd 1.770 thr +9.07 sd -> stack x (A + B) CE 1.0090   (B alone CE 2.2021)
+    B: aq*sd 1.551 thr +9.03 sd -> stack x (A + B) CE 1.0070   (B alone CE 2.1831)
+    B: aq*sd 1.261 thr +9.22 sd -> stack x (A + B) CE 1.0045   (B alone CE 2.1574)
+    B: aq*sd 1.118 thr +9.69 sd -> stack x (A + B) CE 1.0036   (B alone CE 2.1586)
+    B: aq*sd 0.721 thr +10.24 sd -> stack x (A + B) CE 1.0320   (B alone CE 2.0955)
+    B: aq*sd 0.610 thr +9.84 sd -> stack x (A + B) CE 1.2543   (B alone CE 2.5917)
+    B: aq*sd 1.480 thr +9.26 sd -> stack x (A + B) CE 1.0067   (B alone CE 2.1905)
+    B: aq*sd 0.900 thr +9.65 sd -> stack x (A + B) CE 1.0085   (B alone CE 2.0792)
+    B: aq*sd 1.335 thr +9.36 sd -> stack x (A + B) CE 1.0054   (B alone CE 2.1789)
+    B: aq*sd 1.045 thr +9.55 sd -> stack x (A + B) CE 1.0034   (B alone CE 2.1245)
+    B: aq*sd 0.900 thr +9.65 sd -> stack x (A + B) CE 1.0085   (B alone CE 2.0792)
+    B: aq*sd 0.902 thr +10.02 sd -> stack x (A + B) CE 1.0043   (B alone CE 2.1020)
+    B: aq*sd 0.992 thr +9.82 sd -> stack x (A + B) CE 1.0031   (B alone CE 2.1248)
+    B: aq*sd 0.918 thr +9.68 sd -> stack x (A + B) CE 1.0065   (B alone CE 2.0868)
+    B: aq*sd 1.068 thr +9.69 sd -> stack x (A + B) CE 1.0032   (B alone CE 2.1434)
+    B: aq*sd 1.015 thr +9.96 sd -> stack x (A + B) CE 1.0030   (B alone CE 2.1452)
+    B: aq*sd 1.001 thr +10.17 sd -> stack x (A + B) CE 1.0033   (B alone CE 2.1550)
+    B: aq*sd 0.939 thr +10.09 sd -> stack x (A + B) CE 1.0032   (B alone CE 2.1226)
+    B: aq*sd 1.036 thr +9.79 sd -> stack x (A + B) CE 1.0030   (B alone CE 2.1399)
+    B: aq*sd 1.059 thr +9.93 sd -> stack x (A + B) CE 1.0034   (B alone CE 2.1584)
+    B: aq*sd 1.009 thr +9.85 sd -> stack x (A + B) CE 1.0030   (B alone CE 2.1340)
+    B: aq*sd 0.988 thr +10.02 sd -> stack x (A + B) CE 1.0030   (B alone CE 2.1388)
+    B: aq*sd 0.964 thr +10.13 sd -> stack x (A + B) CE 1.0030   (B alone CE 2.1371)
+    B: aq*sd 0.958 thr +10.02 sd -> stack x (A + B) CE 1.0031   (B alone CE 2.1254)
+    B: aq*sd 1.001 thr +9.98 sd -> stack x (A + B) CE 1.0030   (B alone CE 2.1407)
+[   52s] B chosen aq 0.11267007703018604 bq 5.230175280398289 | stack x (A + B) CE 1.003 | B kept: True
+B kept in the pipeline: True
+CALIB report, 8 draws (the 4 match parameters were a, c0 on all 20 draws, aq, thr on draws 0-7; every draw holds all 400 calib players):
+CALIB stack (fitted on dev) alone split=calib  R=8 draws x 400 questions, mean games/question 12.48
+  PRIMARY   balanced 0.6722 +/- 0.0113 (player-bootstrap SE)   draw0 0.6520   exact 0.5209
+  secondary expscore 0.6749 +/- 0.0113 (player-bootstrap SE)   draw0 0.6520   exact 0.5244
+  secondary argmax   0.6744 +/- 0.0113 (player-bootstrap SE)   draw0 0.6520   exact 0.5247
+  per-level (balanced): D 0.825  C 0.692  B 0.724  A 0.678  1D 0.570  2D 0.517  3D 0.571  4D 0.626  5D 0.691  6D 0.829
+  question CE 1.0853 (uniform 2.3026)
+CALIB A alone split=calib  R=8 draws x 400 questions, mean games/question 12.48
+  PRIMARY   balanced 0.4948 +/- 0.0129 (player-bootstrap SE)   draw0 0.5030   exact 0.3653
+  secondary expscore 0.4843 +/- 0.0131 (player-bootstrap SE)   draw0 0.4776   exact 0.3566
+  secondary argmax   0.4765 +/- 0.0133 (player-bootstrap SE)   draw0 0.4777   exact 0.3559
+  per-level (balanced): D 0.643  C 0.579  B 0.459  A 0.373  1D 0.450  2D 0.455  3D 0.486  4D 0.436  5D 0.513  6D 0.555
+  question CE 1.7058 (uniform 2.3026)
+CALIB B alone split=calib  R=8 draws x 400 questions, mean games/question 12.48
+  PRIMARY   balanced 0.4258 +/- 0.0149 (player-bootstrap SE)   draw0 0.4164   exact 0.3044
+  secondary expscore 0.3809 +/- 0.0127 (player-bootstrap SE)   draw0 0.3896   exact 0.2647
+  secondary argmax   0.3785 +/- 0.0129 (player-bootstrap SE)   draw0 0.3926   exact 0.2759
+  per-level (balanced): D 0.366  C 0.543  B 0.476  A 0.380  1D 0.423  2D 0.316  3D 0.368  4D 0.412  5D 0.483  6D 0.492
+  question CE 2.1371 (uniform 2.3026)
+CALIB stack x A split=calib  R=8 draws x 400 questions, mean games/question 12.48
+  PRIMARY   balanced 0.7013 +/- 0.0107 (player-bootstrap SE)   draw0 0.6857   exact 0.5584
+  secondary expscore 0.7005 +/- 0.0108 (player-bootstrap SE)   draw0 0.7005   exact 0.5563
+  secondary argmax   0.7018 +/- 0.0107 (player-bootstrap SE)   draw0 0.7027   exact 0.5597
+  per-level (balanced): D 0.837  C 0.688  B 0.727  A 0.667  1D 0.629  2D 0.573  3D 0.661  4D 0.683  5D 0.708  6D 0.840
+  question CE 1.0205 (uniform 2.3026)
+CALIB stack x B split=calib  R=8 draws x 400 questions, mean games/question 12.48
+  PRIMARY   balanced 0.6904 +/- 0.0116 (player-bootstrap SE)   draw0 0.6736   exact 0.5459
+  secondary expscore 0.6880 +/- 0.0114 (player-bootstrap SE)   draw0 0.6781   exact 0.5422
+  secondary argmax   0.6878 +/- 0.0115 (player-bootstrap SE)   draw0 0.6787   exact 0.5434
+  per-level (balanced): D 0.829  C 0.690  B 0.739  A 0.699  1D 0.586  2D 0.531  3D 0.582  4D 0.668  5D 0.728  6D 0.853
+  question CE 1.0573 (uniform 2.3026)
+CALIB stack x (A + B) split=calib  R=8 draws x 400 questions, mean games/question 12.48
+  PRIMARY   balanced 0.7111 +/- 0.0107 (player-bootstrap SE)   draw0 0.7007   exact 0.5725
+  secondary expscore 0.7097 +/- 0.0106 (player-bootstrap SE)   draw0 0.7118   exact 0.5700
+  secondary argmax   0.7105 +/- 0.0108 (player-bootstrap SE)   draw0 0.7131   exact 0.5725
+  per-level (balanced): D 0.839  C 0.688  B 0.730  A 0.685  1D 0.639  2D 0.572  3D 0.657  4D 0.710  5D 0.735  6D 0.856
+  question CE 1.0030 (uniform 2.3026)
+   n= 5: argmax score  stack 0.6138   stack x A 0.6410   stack x (A + B) 0.6497
+   n=10: argmax score  stack 0.6656   stack x A 0.7000   stack x (A + B) 0.7019
+   n=15: argmax score  stack 0.6979   stack x A 0.7193   stack x (A + B) 0.7326
+   n=20: argmax score  stack 0.7197   stack x A 0.7463   stack x (A + B) 0.7573
+[   53s] done

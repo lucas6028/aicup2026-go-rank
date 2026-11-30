@@ -1,0 +1,39 @@
+REFERENCE (never-seen players, 505; pool = their 505 candidates of 10 games): the true candidate has a same-colour game for 0.984
+  true candidate is the nearest: 0.733 (of those with a same-colour game 0.744) | by same-colour games in the candidate 1-2 / 3-4 / 5-6 / 7+: 0.442 / 0.683 / 0.818 / 0.835
+  cosine to the true candidate [0.314 0.425 0.593 0.696 0.784 0.877 0.93 ]
+  best cosine [0.454 0.519 0.623 0.706 0.783 0.876 0.929] | gap best-second [0.001 0.005 0.03  0.092 0.175 0.301 0.405]
+  best cosine when the best is NOT the true candidate [0.436 0.47  0.563 0.624 0.697 0.773 0.783] | gap then [0.001 0.002 0.009 0.023 0.043 0.115 0.125]
+  gap when the best IS the true candidate [0.003 0.014 0.07  0.131 0.201 0.326 0.415]
+TASK 2 questions (800) -> Task 1 candidates (1,200): best cosine [0.452 0.499 0.577 0.639 0.703 0.798 0.892] | gap [0.    0.002 0.011 0.027 0.051 0.113 0.177]
+  gap above 0.115: Task 2 questions 0.048 | reference: true-nearest 0.576, wrong-nearest 0.052
+  gap above 0.125: Task 2 questions 0.037 | reference: true-nearest 0.524, wrong-nearest 0.015
+  best cosine above 0.773: Task 2 questions 0.077 | reference: true-nearest 0.370, wrong-nearest 0.052
+  best cosine above 0.783: Task 2 questions 0.062 | reference: true-nearest 0.335, wrong-nearest 0.015
+Task 1 questions (800, 1-5 games) -> Task 1 candidates (their own task): best cosine [0.398 0.43  0.523 0.595 0.68  0.812 0.882] | gap [0.001 0.002 0.014 0.038 0.08  0.206 0.305]
+  nearest candidate is in the question's own set (pub2 / priv2): 0.689 (chance 0.5)
+largest gaps: Task 2 question, Task 1 candidate, cosine, gap, question games, same-colour games in the candidate
+  pub_q_0314 priv2_p_0171 0.808 0.262 15 5
+  priv_q_0358 pub2_p_0450 0.839 0.239 10 8
+  priv_q_0112 priv2_p_0074 0.665 0.225  5 4
+  pub_q_0196 priv2_p_0580 0.794 0.220 20 3
+  priv_q_0231 pub2_p_0312 0.705 0.208  5 6
+  priv_q_0249 pub2_p_0004 0.792 0.195 15 7
+  pub_q_0279 priv2_p_0055 0.775 0.188 10 6
+  pub_q_0020 pub2_p_0270 0.822 0.179  5 5
+  priv_q_0243 priv2_p_0373 0.853 0.177  5 6
+  pub_q_0244 priv2_p_0412 0.708 0.169 10 5
+  pub_q_0298 pub2_p_0353 0.876 0.165 15 4
+  priv_q_0238 priv2_p_0105 0.752 0.158 15 4
+  priv_q_0050 priv2_p_0122 0.674 0.157 20 5
+  pub_q_0366 pub2_p_0143 0.635 0.156  5 3
+  priv_q_0331 priv2_p_0221 0.749 0.154 20 5
+  priv_q_0100 pub2_p_0166 0.679 0.152 15 3
+  pub_q_0113 pub2_p_0308 0.712 0.145  5 5
+  pub_q_0335 pub2_p_0456 0.759 0.143 10 7
+  priv_q_0357 pub2_p_0590 0.705 0.143 15 6
+  priv_q_0182 pub2_p_0403 0.710 0.137 20 6
+  pub_q_0213 pub2_p_0157 0.688 0.135 10 5
+  pub_q_0155 pub2_p_0335 0.756 0.135 15 8
+  pub_q_0107 pub2_p_0023 0.711 0.133 20 8
+  priv_q_0273 priv2_p_0484 0.689 0.133  5 8
+  priv_q_0184 pub2_p_0389 0.676 0.132 15 5

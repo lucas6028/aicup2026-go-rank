@@ -1,0 +1,14 @@
+=== refit2.sh combine VARIANT=v2d [2026-11-21 10:06:57]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 src/stacker.py devcv --sources cnn,humansl,humansl_opp,engine8,permove,permove_opp,hand,spread8 --variant ord_tau --member=cnn=data/preds/cnn_v2b/cnn_v2b_{split}.npz --member=permove=data/preds/permove/permove_pc_{split}.npz --member=permove_opp=data/preds/permove/permove_opp_{split}.npz --curve --out-tag v2d --stage R32 --note rank-032 stack v2d: cnn,humansl,humansl_opp,engine8,permove,permove_opp,hand,spread8 --combine
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  combined 5 stored folds from partial_ord_tau__cnn-humansl-humansl_opp-engine8-permove-permove_opp-hand-spread8__v2d.npz (features sha 0ede035dcdb4)
+devcv ord_tau|cnn+humansl+humansl_opp+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6888 +/- 0.0091 (player-bootstrap SE)   draw0 0.6962   exact 0.5409
+  secondary expscore 0.6886 +/- 0.0093 (player-bootstrap SE)   draw0 0.7031   exact 0.5401
+  secondary argmax   0.6884 +/- 0.0092 (player-bootstrap SE)   draw0 0.7014   exact 0.5406
+  per-level (balanced): D 0.844  C 0.693  B 0.706  A 0.639  1D 0.602  2D 0.545  3D 0.624  4D 0.653  5D 0.721  6D 0.860
+  lambda per fold [0.01, 0.01, 0.01, 0.01, 0.01] | alpha ['0.04', '0.04', '0.03', '0.04', '0.04'] | F=111 | 7 s
+  curve (balanced/expscore): n5=0.6228/0.6217 n10=0.6865/0.6864 n15=0.7117/0.7118 n20=0.7277/0.7293
+--- combine: exit 0, 12 s [2026-11-21 10:07:09]

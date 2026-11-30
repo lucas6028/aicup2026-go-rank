@@ -1,0 +1,11 @@
+{
+ "alpha": 1.4604084968566962,
+ "beta": -10.949364709854127,
+ "ce_fit": 0.8525768382706899,
+ "ce_stack_A": 0.8888625598847868,
+ "runs": [
+  "run1"
+ ],
+ "k_top": 64,
+ "fit": "calib draws 0-7, CE of stack(dev-fitted) + A + B2"
+}

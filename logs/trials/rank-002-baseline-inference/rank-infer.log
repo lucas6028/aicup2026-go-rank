@@ -1,0 +1,41 @@
+[run_cells] AICup-2026-Tutorial/rank-prediction.ipynb cells 1,2,20,21 -> runs/rank-infer.ipynb
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+torch 2.6.0+cu124 | cuda 12.4 | webdataset 1.0.2
+[run_cells] cell 1/5 done, 0.2 min elapsed
+device cuda
+{'D': 0,
+ 'C': 1,
+ 'B': 2,
+ 'A': 3,
+ '1D': 4,
+ '2D': 5,
+ '3D': 6,
+ '4D': 7,
+ '5D': 8,
+ '6D': 9}
+[run_cells] cell 2/5 done, 0.2 min elapsed
+override: ["TEST_DIR = '../data/aicup2026-go-dataset/test_2/tests'", 'NPROC = 3']
+[run_cells] cell 3/5 done, 0.2 min elapsed
+[run_cells] cell 4/5 done, 0.2 min elapsed
+  public 100/400  19 秒
+  public 200/400  36 秒
+  public 300/400  54 秒
+  public 400/400  71 秒
+  public 完成 400 題
+  private 100/400  18 秒
+  private 200/400  37 秒
+  private 300/400  56 秒
+  private 400/400  75 秒
+  private 完成 400 題
+寫出 ./submission_rank.csv（800 列）
+預測分布: {'D': 209, '6D': 187, 'B': 119, '2D': 66, '3D': 65, 'C': 43, 'A': 38, '5D': 30, '4D': 22, '1D': 21}
+  question_id pred_rank
+0  pub_q_0001        5D
+1  pub_q_0002         D
+2  pub_q_0003        1D
+3  pub_q_0004        2D
+4  pub_q_0005         B
+[run_cells] cell 5/5 done, 2.6 min elapsed
+[run_cells] finished in 2.6 min

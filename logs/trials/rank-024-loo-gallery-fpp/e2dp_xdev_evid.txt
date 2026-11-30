@@ -1,0 +1,16 @@
+[     6s] config(s) ['xdev'] stage evid | pool B [894359] | tag '_e2dp' fit 'e2dp' runs [['sid_xdev_d20', 'sid_xdev_w192']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+GUARD ok: xdev ens_lab_poolB (as read by evid): every candidate is a gallery player
+GUARD ok: xdev ens_lab_poolB (as read by evid): rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev ens_lab_poolB (as read by evid): no side has its own owner as a candidate
+GUARD ok: xdev idc_lab_dev (as read by evid): every candidate is a gallery player
+GUARD ok: xdev nbq_q_dev: rows are exactly pool B
+GUARD ok: xdev ens_lab_poolB (as read by the personal profiles): every candidate is a gallery player
+GUARD ok: xdev ens_lab_poolB (as read by the personal profiles): rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev ens_lab_poolB (as read by the personal profiles): no side has its own owner as a candidate
+GUARD ok: xdev personal profiles: counts come from gallery files and gallery players only, never a player against himself
+[     9s] xdev evid dev: personal profiles, kappa 30, from 102834 confident pool-B sides
+[    18s] wrote data\oppid\xdev\LL_dev_e2dp.npz {'LLa': (8, 380, 10), 'LLb': (8, 380, 10)}
+[    18s] xdev evid dev (label-free): mean P(nobody) 0.709 | share of opponent sides with top p > 0.5: 0.157 | B: expected matched sides per question 0.92, confident 0.03
+[    18s] done

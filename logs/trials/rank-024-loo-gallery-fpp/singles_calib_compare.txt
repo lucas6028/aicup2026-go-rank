@@ -1,0 +1,8 @@
+data/oppid/val/LL_calib_r_d20.npz
+  stack x A              expscore 0.7545 +- 0.0103 | balanced 0.7569 | CE 0.8704 | n=5/10/15/20: 0.674 / 0.755 / 0.774 / 0.814
+data/oppid/val/LL_calib_r_w192.npz
+  stack x A              expscore 0.7556 +- 0.0103 | balanced 0.7574 | CE 0.8649 | n=5/10/15/20: 0.675 / 0.752 / 0.784 / 0.811
+data/oppid/val/LL_calib_r_s7c.npz
+  stack x A              expscore 0.7468 +- 0.0103 | balanced 0.7513 | CE 0.8836 | n=5/10/15/20: 0.668 / 0.753 / 0.761 / 0.804
+data/oppid/val/LL_calib_e3x.npz
+  stack x A              expscore 0.7579 +- 0.0102 | balanced 0.7617 | CE 0.8651 | n=5/10/15/20: 0.677 / 0.758 / 0.779 / 0.817

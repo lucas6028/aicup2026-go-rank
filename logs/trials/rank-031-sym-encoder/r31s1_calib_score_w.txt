@@ -1,0 +1,5 @@
+calib, draws 0-7, weights (stack, A) fitted in-sample on calib for each file
+  LL_calib_e2dp.npz (reference)                w (0.588, 0.845) CE 0.7801 score 0.7750 +- 0.0101 | n=5/10/15/20: 0.690 / 0.776 / 0.797 / 0.837
+  LL_calib_r31s1.npz                           w (0.582, 0.849) CE 0.7736 score 0.7801 +- 0.0100 | n=5/10/15/20: 0.697 / 0.783 / 0.799 / 0.841 | paired +0.0051 +- 0.0023 (better 0.024, worse 0.016)
+  LL_calib_r25g2.npz                           w (0.586, 0.834) CE 0.7772 score 0.7751 +- 0.0102 | n=5/10/15/20: 0.698 / 0.774 / 0.791 / 0.836 | paired +0.0001 +- 0.0023 (better 0.018, worse 0.018)
+  LL_calib_e2dx.npz                            w (0.600, 0.829) CE 0.8121 score 0.7692 +- 0.0102 | n=5/10/15/20: 0.687 / 0.769 / 0.791 / 0.829 | paired -0.0058 +- 0.0038 (better 0.034, worse 0.045)

@@ -1,0 +1,11 @@
+val 2000 q, true dist [200, 200, 200, 200, 200, 200, 200, 200, 200, 200]
+  logprob-argmax (S002 rule)  score 0.5016  dist [299, 135, 327, 173, 80, 253, 249, 85, 136, 263]
+  balanced cap x1.0         score 0.5363  (+0.0347 +- 0.0072)  changed 707
+  balanced cap x1.1         score 0.5122  (+0.0106 +- 0.0073)  changed 725
+  balanced cap x1.25        score 0.5113  (+0.0097 +- 0.0072)  changed 692
+  skewed truth [166, 166, 110, 110, 55, 55, 55, 28, 28, 28]: argmax 0.5404  balanced 0.3716
+  skewed truth [166, 166, 110, 110, 55, 55, 55, 28, 28, 28]: argmax 0.5376  balanced 0.3592
+  skewed truth [166, 166, 110, 110, 55, 55, 55, 28, 28, 28]: argmax 0.5641  balanced 0.3786
+  player-proportional truth [44, 41, 52, 79, 22, 30, 31, 32, 33, 36], 200 draws of 400 q, cap 40: balanced - argmax mean +0.0084, 10/50/90 pct [-0.0131, 0.0074, 0.03]
+test pub_  S002 dist [56, 33, 76, 47, 14, 46, 42, 22, 21, 43]  -> balanced changes 190 / 400
+test priv_ S002 dist [53, 38, 59, 42, 16, 42, 52, 23, 33, 42]  -> balanced changes 130 / 400

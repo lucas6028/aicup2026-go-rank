@@ -1,0 +1,10 @@
+TEST (label-free): weights (0.5512, 0.7912) | lambda-hat 1.00 | log-likelihood minus lam=0 over the grid [0.0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0]: [0.0, 3.61, 6.14, 7.5, 7.62, 6.43, 3.86, -0.13, -5.59]
+   public half alone: lambda-hat 1.00, profile [0.0, 2.0, 3.5, 4.45, 4.82, 4.57, 3.65, 2.03, -0.32]
+   private half alone: lambda-hat 0.75, profile [0.0, 1.62, 2.64, 3.04, 2.79, 1.86, 0.21, -2.16, -5.27]
+   weights (1, 1) and no prior reproduce S018: 800 / 800
+   wrote logs\trials\rank-030-prior-shift\candidates\candidate_20261119_c6_weights_prior.csv | sha256 f64bc4a248f6274c
+      answers per level D..6D [84, 84, 96, 115, 52, 77, 79, 74, 69, 70] | differs from S018 on 30 public / 22 private questions (0 by more than one level)
+      by size n=5/10/15/20: changed [24, 10, 9, 9]
+   wrote logs\trials\rank-030-prior-shift\candidates\candidate_20261119_c6w_weights_only.csv | sha256 caa817cb34c747dc
+      answers per level D..6D [81, 91, 96, 96, 68, 78, 78, 75, 67, 70] | differs from S018 on 24 public / 20 private questions (2 by more than one level)
+      by size n=5/10/15/20: changed [18, 10, 9, 7]

@@ -1,0 +1,9 @@
+games: HD[1] 2280, HD[0] 7720
+mean expected level per game: HD[1] 3.721 | HD[0] 4.339
+within mixed questions (510): HD[1] minus HD[0] = -0.089 levels (SE 0.055)
+questions with no HD[1]          n=272  mean answer 5.10  answers [11, 12, 38, 30, 13, 38, 45, 20, 29, 36]
+questions with up to half HD[1]  n=413  mean answer 3.66  answers [65, 42, 82, 45, 16, 45, 41, 18, 23, 36]
+questions with over half HD[1]   n=115  mean answer 3.03  answers [33, 17, 15, 14, 1, 5, 8, 7, 2, 13]
+Spearman(question HD[1] share, S002 answer level) = -0.300
+target B: HD[1] share 0.223
+target W: HD[1] share 0.233

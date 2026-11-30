@@ -1,0 +1,59 @@
+=== 12:13:02 s9 FINAL
+=== 11-11 13:23:03 s9 FINAL
+[   914s] profiles B 458893 games
+[  1047s] scored test B 5180
+[  1884s] profiles W 465738 games
+[  1976s] scored test W 4820
+[  1982s] saved
+=== 11-11 13:57:06 s11 FINAL
+[   142s] profiles 800 question games 10000
+[   763s] tokens + profiles B 4820 games
+[   765s]   scored 1000 / 500000
+[   839s]   scored 51000 / 500000
+[   917s]   scored 101000 / 500000
+[   996s]   scored 151000 / 500000
+[  1081s]   scored 201000 / 500000
+[  1158s]   scored 251000 / 500000
+[  1241s]   scored 301000 / 500000
+[  1317s]   scored 351000 / 500000
+[  1386s]   scored 401000 / 500000
+[  1453s]   scored 451000 / 500000
+[  2125s] tokens + profiles W 5180 games
+[  2126s]   scored 1000 / 500000
+[  2192s]   scored 51000 / 500000
+[  2260s]   scored 101000 / 500000
+[  2335s]   scored 151000 / 500000
+[  2406s]   scored 201000 / 500000
+[  2474s]   scored 251000 / 500000
+[  2539s]   scored 301000 / 500000
+[  2606s]   scored 351000 / 500000
+[  2673s]   scored 401000 / 500000
+[  2741s]   scored 451000 / 500000
+[  2813s] saved
+=== 11-11 14:44:50 s13 FINAL
+[   771s] profiles B
+[   791s]   scored 1000 / 500000
+[  2154s]   scored 51000 / 500000
+[  3145s]   scored 101000 / 500000
+[  4141s]   scored 151000 / 500000
+[  5173s]   scored 201000 / 500000
+[  6253s]   scored 251000 / 500000
+[  7384s]   scored 301000 / 500000
+[  8331s]   scored 351000 / 500000
+[  9279s]   scored 401000 / 500000
+[ 10225s]   scored 451000 / 500000
+[ 11944s] profiles W
+[ 11966s]   scored 1000 / 500000
+[ 13155s]   scored 51000 / 500000
+[ 14140s]   scored 101000 / 500000
+[ 15106s]   scored 151000 / 500000
+[ 16018s]   scored 201000 / 500000
+[ 16924s]   scored 251000 / 500000
+[ 17827s]   scored 301000 / 500000
+[ 18758s]   scored 351000 / 500000
+[ 19468s]   scored 401000 / 500000
+[ 19499s]   scored 451000 / 500000
+[ 19530s] saved
+=== 11-11 20:10:58 NB files ready; waiting for the encoder
+=== 11-11 20:39:02 run_final_gallery.sh
+=== 11-11 20:48:32 all done

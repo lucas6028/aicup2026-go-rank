@@ -1,0 +1,5 @@
+pub_  est. true counts [16, 78, 0, 126, 28, 0, 23, 84, 0, 42] (sum 396), residual 9.6
+       predicted-if-uniform [60, 27, 65, 35, 16, 51, 50, 17, 27, 53]  observed [56, 33, 76, 47, 14, 46, 42, 22, 21, 43]  L2 gap 23.6
+priv_ est. true counts [0, 101, 0, 84, 0, 46, 0, 98, 55, 9] (sum 393), residual 12.0
+       predicted-if-uniform [60, 27, 65, 35, 16, 51, 50, 17, 27, 53]  observed [53, 38, 59, 42, 16, 42, 52, 23, 33, 42]  L2 gap 22.9
+L2 gap of truly balanced 400-question val subsets: 50/90/99 pct [14.2, 19.5, 25.0]

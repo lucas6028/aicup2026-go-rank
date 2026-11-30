@@ -1,0 +1,50 @@
+staged C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-infer\stage\aicup2026-go-permove-src and C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-infer\kernel\aicup2026-go-permove-dryrun-infer.py cfg {'mode': 'infer', 'train_min': 480, 'guard_h': 9.4, 'infer_min_est': 60, 'infer_positions': 17000000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '512', '--ch', '128', '--blocks', '10', '--lr', '1e-3', '--eval-every-min', '20', '--ckpt-every-min', '30', '--mon-positions', '32768'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3']}
+cfg {'mode': 'infer', 'train_min': 480, 'guard_h': 9.4, 'infer_min_est': 60, 'infer_positions': 17000000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '512', '--ch', '128', '--blocks', '10', '--lr', '1e-3', '--eval-every-min', '20', '--ckpt-every-min', '30', '--mon-positions', '32768'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3']}
+code dataset C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-infer\input\aicup2026-go-permove-src ['bench.py', 'board.py', 'calib.py', 'calib_players.csv', 'calib_pool_gids.txt', 'check_board.py', 'check_outputs.py', 'data.py', 'dataset-metadata.json', 'evalkit.py', 'infer.py', 'model.py', 'players_v2.csv', 'pools_v2.csv', 'profile_step.py', 'train.py', 'train_drop.csv', 'train_hd.csv'] | packed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-infer\input\aicup2026-go-packed
+Mon Nov 16 12:08:17 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.88                 KMD Version: 610.88        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce GTX 1660 Ti   WDDM  |   00000000:01:00.0 Off |                  N/A |
+| N/A   38C    P8              8W /   94W |       0MiB /   6144MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+checkpoint used for inference: C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-infer\input\aicup2026-go-permove-train\run\model.pt {'final_rce': 2.3073372840881348, 'best_rce': 2.3024957180023193, 'best_step': 290, 'use': 'model.pt'}
+inference exit codes [0] 1.4 min
+infer_gpu0.log dev: 40 games, 120 positions, loaded in 7 s
+done: 120 positions in 0 s = 840 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-infer\working\feats\feat_dev.npz
+test: 40 games, 120 positions, loaded in 0 s
+done: 120 positions in 0 s = 702 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-infer\working\feats\feat_test.npz
+calib: 40 games, 120 positions, loaded in 10 s
+done: 120 positions in 0 s = 840 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-infer\working\feats\feat_calib.npz
+holdout: 40 games, 120 positions, loaded in 7 s
+done: 120 positions in 0 s = 795 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun-infer\working\feats\feat_holdout.npz
+feats\feat_calib.npz                            0.0 MB
+feats\feat_dev.npz                              0.0 MB
+feats\feat_holdout.npz                          0.0 MB
+feats\feat_test.npz                             0.0 MB
+infer_gpu0.log                                  0.0 MB
+total 0.03 h
+infer dry run exit 0
+  feats\feat_calib.npz                         0.01 MB
+  feats\feat_dev.npz                           0.01 MB
+  feats\feat_holdout.npz                       0.01 MB
+  feats\feat_test.npz                          0.01 MB
+  infer_gpu0.log                               0.00 MB
+infer compat exit 0

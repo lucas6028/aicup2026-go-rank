@@ -1,0 +1,3 @@
+[    5s] exemplars: 670044 games of 6452 players, 2 members
+[  132s] calib, s15 + (nothing)   : stack x A CE 0.8593 score 0.7589 at a 1.00 c0 2.0 | mean P(nobody) 0.732, top p > 0.5: 0.131
+[  143s] calib, s15 + max+kde16   : stack x A CE 0.8515 score 0.7647 at a 1.00 c0 2.0 | mean P(nobody) 0.729, top p > 0.5: 0.142

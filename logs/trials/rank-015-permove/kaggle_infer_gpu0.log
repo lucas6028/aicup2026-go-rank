@@ -1,0 +1,48 @@
+dev: 52748 games, 5866837 positions, loaded in 2 s
+  1024 / 5866837 positions, 796 pos/s
+  293888 / 5866837 positions, 6580 pos/s
+  586752 / 5866837 positions, 6691 pos/s
+  879616 / 5866837 positions, 6721 pos/s
+  1172480 / 5866837 positions, 6737 pos/s
+  1465344 / 5866837 positions, 6746 pos/s
+  1758208 / 5866837 positions, 6751 pos/s
+  2051072 / 5866837 positions, 6754 pos/s
+  2343936 / 5866837 positions, 6758 pos/s
+  2636800 / 5866837 positions, 6761 pos/s
+  2929664 / 5866837 positions, 6764 pos/s
+  3222528 / 5866837 positions, 6766 pos/s
+  3515392 / 5866837 positions, 6767 pos/s
+  3808256 / 5866837 positions, 6767 pos/s
+  4101120 / 5866837 positions, 6768 pos/s
+  4393984 / 5866837 positions, 6769 pos/s
+  4686848 / 5866837 positions, 6769 pos/s
+  4979712 / 5866837 positions, 6769 pos/s
+  5272576 / 5866837 positions, 6770 pos/s
+  5565440 / 5866837 positions, 6770 pos/s
+  5858304 / 5866837 positions, 6770 pos/s
+done: 5866837 positions in 867 s = 6767 pos/s
+wrote /kaggle/working/feats/feat_dev.npz
+test: 10000 games, 1111124 positions, loaded in 1 s
+  1024 / 1111124 positions, 829 pos/s
+  56320 / 1111124 positions, 5876 pos/s
+  111616 / 1111124 positions, 6156 pos/s
+  166912 / 1111124 positions, 6246 pos/s
+  222208 / 1111124 positions, 6289 pos/s
+  277504 / 1111124 positions, 6316 pos/s
+  332800 / 1111124 positions, 6336 pos/s
+  388096 / 1111124 positions, 6354 pos/s
+  443392 / 1111124 positions, 6368 pos/s
+  498688 / 1111124 positions, 6381 pos/s
+  553984 / 1111124 positions, 6392 pos/s
+  609280 / 1111124 positions, 6401 pos/s
+  664576 / 1111124 positions, 6408 pos/s
+  719872 / 1111124 positions, 6413 pos/s
+  775168 / 1111124 positions, 6416 pos/s
+  830464 / 1111124 positions, 6419 pos/s
+  885760 / 1111124 positions, 6421 pos/s
+  941056 / 1111124 positions, 6422 pos/s
+  996352 / 1111124 positions, 6424 pos/s
+  1051648 / 1111124 positions, 6425 pos/s
+  1106944 / 1111124 positions, 6426 pos/s
+done: 1111124 positions in 173 s = 6412 pos/s
+wrote /kaggle/working/feats/feat_test.npz

@@ -1,0 +1,7 @@
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val b2 calib: every question game belongs to part calib
+[   119s] val b2 calib: statistics of 726607 pool sides against 3200 question prototypes, encoder run1
+GUARD ok: val b2 calib: every kept side is a game of a gallery player
+GUARD ok: val b2 calib: every kept side has the colour of its question
+[   466s] wrote data\oppid\val\b2_top_calib.npz {'rows': (8, 400, 64), 'z': (8, 400, 64), 'pid': (8, 400), 'n': (8, 400), 'black': (8, 400)}
+[   467s] done

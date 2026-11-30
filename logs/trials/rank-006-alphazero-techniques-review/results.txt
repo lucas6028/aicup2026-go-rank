@@ -1,0 +1,17 @@
+questions 800 games 10000 games/question mean 12.500 median 12
+moves/game mean 222.2 median 229 min 100 max 367
+own moves/game mean 111.1 median 115
+own moves/question mean 1389 median 1378 min 374 max 2819
+total own moves 1111124 (non-pass 1111124); total moves 2222151
+own moves/question pctl 10/50/90: [ 538. 1378. 2286.]
+colour counts per game: {'W': 5180, 'B': 4820}
+HD[1] games: 2280
+
+players 8007 | players with any val game 7463
+players with ALL games in val: 0 | of them with >=5 games: 0
+val games whose player has no training game: 0
+
+HD values {'0': 7720, '1': 2280}
+first mover by HD {('0', 'B'): 7720, ('1', 'B'): 2280}
+target colour by HD {('0', 'W'): 3973, ('1', 'W'): 1207, ('0', 'B'): 3747, ('1', 'B'): 1073}
+questions {'mixed': 510, 'all0': 272, 'all1': 18}

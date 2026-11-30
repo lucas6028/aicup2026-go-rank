@@ -1,0 +1,9 @@
+=== 09:16:30 embeddings (best.pth)
+=== 09:27:31 encoder scores, sim
+=== 09:31:38 encoder scores, simtest
+=== 09:35:31 J1: joint fit, B = encoder prototypes
+=== 10:05:44 J2: joint fit, B = NB profiles
+=== 10:48:03 waiting for the NB pool-B scores (s13) if still running
+=== 10:48:46 ensemble candidates (beta on held-out identity), incl. pool B
+=== 11:09:56 J3: joint fit, encoder + NB everywhere, B = NB profiles
+=== 11:52:38 part 1 done

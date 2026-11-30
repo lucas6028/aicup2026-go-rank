@@ -1,0 +1,10 @@
+[     1s] config(s) ['val'] stage idc | pool B [726607] | tag '_r_s7c' fit 'r_s7c' runs [['sid_val_s7_crop']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val: the encoder trained on gallery players only (670044 games)
+GUARD ok: val idc_lab_dev: every candidate is a gallery player
+[     2s] wrote data\oppid\val\idc_lab_dev_r_s7c.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+[     2s] val idc dev: 14085 sides | mean P(nobody) 0.344 | share top p > 0.5: 0.239, > 0.9: 0.084 (label-free)
+GUARD ok: val idc_lab_calib: every candidate is a gallery player
+[     2s] wrote data\oppid\val\idc_lab_calib_r_s7c.npz {'rows': (11490,), 'idx': (11490, 50), 'val': (11490, 50)}
+[     2s] val idc calib: 11490 sides | mean P(nobody) 0.339 | share top p > 0.5: 0.246, > 0.9: 0.094 (label-free)
+[     2s] done

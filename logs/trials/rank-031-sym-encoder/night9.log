@@ -1,0 +1,44 @@
+11-21 15:10:25 sid_val_s7c_sym: training ( --ch 128 --blocks 10 )
+[11-21 15:58:30] EPOCH 1 (step 2617): held-out games top-1 0.3691 nll 3.6667 (uniform 8.77) | s = 0 | epoch 47.4 min
+[11-21 16:36:41] EPOCH 2 (step 5234): held-out games top-1 0.3837 nll 3.5793 (uniform 8.77) | s = 0 | epoch 38.1 min
+[11-21 16:58:16] EPOCH 3 (step 7851): held-out games top-1 0.3949 nll 3.5078 (uniform 8.77) | s = 0 | epoch 21.6 min
+[11-21 17:22:47] EPOCH 4 (step 10468): held-out games top-1 0.3987 nll 3.4651 (uniform 8.77) | s = 0 | epoch 24.5 min
+[11-21 17:59:10] EPOCH 5 (step 13085): held-out games top-1 0.4012 nll 3.4605 (uniform 8.77) | s = 0 | epoch 36.3 min
+[11-21 18:01:13] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4012 / 3.4605 | mean embedding over 8 symmetries: 0.4079 / 3.3918
+[11-21 18:01:13] DONE: 13085 steps, best held-out nll 3.4605, wall 2.84 h
+11-21 18:01:28 sid_val_s7c_sym: embeddings (train_own,train_opp)
+11-21 18:26:31 member sid_val_s7c_sym done
+11-21 18:26:44 sid_val_s2026_sym: training ( --ch 128 --blocks 10 )
+[11-21 19:03:40] EPOCH 1 (step 2617): held-out games top-1 0.3643 nll 3.7041 (uniform 8.77) | s = 0 | epoch 36.4 min
+[11-21 19:40:35] EPOCH 2 (step 5234): held-out games top-1 0.3723 nll 3.6470 (uniform 8.77) | s = 0 | epoch 36.9 min
+[11-21 20:18:22] EPOCH 3 (step 7851): held-out games top-1 0.3944 nll 3.5197 (uniform 8.77) | s = 0 | epoch 37.7 min
+[11-21 20:55:02] EPOCH 4 (step 10468): held-out games top-1 0.3955 nll 3.4858 (uniform 8.77) | s = 0 | epoch 36.6 min
+[11-21 21:22:14] EPOCH 5 (step 13085): held-out games top-1 0.4002 nll 3.4754 (uniform 8.77) | s = 0 | epoch 27.1 min
+[11-21 21:23:08] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4002 / 3.4754 | mean embedding over 8 symmetries: 0.4063 / 3.4126
+[11-21 21:23:08] DONE: 13085 steps, best held-out nll 3.4754, wall 2.94 h
+11-21 21:23:09 sid_val_s2026_sym: embeddings (train_own,train_opp)
+11-21 21:41:27 member sid_val_s2026_sym done
+21:42:02 r31s3 enc: 10 GUARD ok lines
+21:51:25 r31s3 ex: 5 GUARD ok lines
+21:51:29 r31s3 fit_beta: 1 GUARD ok lines
+21:51:51 r31s3 fit_idc: 1 GUARD ok lines
+21:52:05 r31s3 ens: 6 GUARD ok lines
+21:52:08 r31s3 idc: 4 GUARD ok lines
+21:52:15 r31s3 fit_a: 2 GUARD ok lines
+21:52:19 r31s3 fit_pp: 6 GUARD ok lines
+21:52:27 r31s3 evid: 16 GUARD ok lines
+SET calib, draws 0-7, 400 questions per draw, 400 players
+  stack alone            expscore 0.6749 +- 0.0111 | balanced 0.6722 | CE 1.0853 | n=5/10/15/20: 0.614 / 0.669 / 0.698 / 0.718
+reference data/oppid/val/LL_calib_e2dp.npz: expscore 0.7757
+data/oppid/val/LL_calib_r31s3.npz
+  stack x A              expscore 0.7654 +- 0.0102 | balanced 0.7718 | CE 0.8247 | n=5/10/15/20: 0.681 / 0.763 / 0.784 / 0.833
+  stack x A x B          expscore 0.7704 +- 0.0102 | balanced 0.7742 | CE 0.8196 | n=5/10/15/20: 0.695 / 0.769 / 0.781 / 0.836
+  A alone                expscore 0.7350 +- 0.0112 | balanced 0.7394 | CE 0.9579 | n=5/10/15/20: 0.647 / 0.722 / 0.756 / 0.815
+  B alone                expscore 0.4101 +- 0.0151 | balanced 0.4540 | CE 2.0558 | n=5/10/15/20: 0.359 / 0.410 / 0.445 / 0.424
+  paired difference to the reference: -0.0053 +- 0.0034 (player bootstrap); better on 0.033 of questions, worse on 0.043
+21:52:33 gate r31s3 done
+calib, draws 0-7 | in use: ['LL_calib_e2dp.npz', 'LL_calib_r31s2.npz'] | new: LL_calib_r31s3.npz
+  in-sample weights: mean in use 0.7794 (CE 0.7732) | with the new file 0.7780 (CE 0.7748) | paired -0.0014 +- 0.0018 | new file alone 0.7721 (CE 0.7884)
+  2-fold by player:  mean in use 0.7787 | with the new file 0.7777 | paired -0.0010 +- 0.0019
+GATE (2-fold paired >= 1 paired SE and in-sample paired > 0): FAIL
+11-21 21:52:37 calib gate of the third set: FAIL or missing. Stopping (C7 stays).

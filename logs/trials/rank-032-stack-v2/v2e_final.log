@@ -1,0 +1,16 @@
+=== refit2.sh final VARIANT=v2e [2026-11-22 08:49:39]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-032-stack-v2/build_final2.py v2e
+sources ['cnn', 'humansl', 'engine8', 'permove', 'permove_opp', 'hand', 'spread8']
+members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz', 'data/preds/permove/permove_d20_{split}.npz']
+members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz', 'data/preds/permove/permove_d20_opp_{split}.npz']
+members of spread8: ['data/humansl/humansl_{split}.npz', 'data/engine8/engine8_{split}_moves.npz', 'data/preds/cnn_v2/cnn_v2_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+final l1_ord_tau_full_v2e: lambda 0.0001 alpha 0.03 F=99, fitted on 156000 rows of 909 players -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\stack\final_l1_ord_tau_full_v2e.npz
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-032-stack-v2\candidates\candidate_l1_ord_tau_full_v2e.csv (800 rows, sample order; 40 per level per split). Test-vs-dev feature shift |z|>0.2: [('engine8:own_n_scored', -0.21), ('engine8:opp_n_scored', -0.2)]
+manifest check OK: every frozen file record unchanged; sources added: []
+lambda 0.0001 alpha 0.0342 (frozen: lambda 1e-04 alpha 0.0352) | F = 99 | 91 s
+OUT   data\stack\final_l1_ord_tau_full_v2e.npz sha256 6b177db1089ca621a62a0d7a9ddb8cccad428db24c19a2b2c2b5c91dabbfc620
+OUT   data\stack\test_qlogp_v2e.npz sha256 136f98caf478206e7908e89174de37f02db37ceb32f29d0bd6fe0cd815b7fbb8
+OUT   logs\trials\rank-032-stack-v2\candidates\candidate_l1_ord_tau_full_v2e.csv sha256 928941a7c91df53c3d0b0862d94ebee0a1828223eb38151a579113318317499a
+--- final: exit 0, 92 s [2026-11-22 08:51:11]

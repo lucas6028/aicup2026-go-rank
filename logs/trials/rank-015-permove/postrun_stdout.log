@@ -1,0 +1,32 @@
+calibration pool: 400 players, games per player min 20 / median 30 (HD<=1, <= 30)
+calib fit gen  a=0.1101 c=0 ce=1.4824 | in-sample calib questions: balanced 0.5601 expscore 0.5588 argmax 0.5445
+calib fit disc a=0 c=0.004317 ce=1.2990 | in-sample calib questions: balanced 0.6055 expscore 0.6052 argmax 0.5953
+calib fit both a=0.03182 c=0.003697 ce=1.2867 | in-sample calib questions: balanced 0.6139 expscore 0.6154 argmax 0.6018
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove\permove_dev.npz 52748 games
+[permove gen, agg=sumlogp] split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5552 +/- 0.0128 (player-bootstrap SE)   draw0 0.5496   exact 0.4037
+  secondary expscore 0.5524 +/- 0.0129 (player-bootstrap SE)   draw0 0.5467   exact 0.3959
+  secondary argmax   0.5509 +/- 0.0132 (player-bootstrap SE)   draw0 0.5642   exact 0.4019
+  per-level (balanced): D 0.818  C 0.614  B 0.591  A 0.510  1D 0.432  2D 0.362  3D 0.502  4D 0.439  5D 0.578  6D 0.704
+[permove disc, agg=sumlogp] split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5856 +/- 0.0117 (player-bootstrap SE)   draw0 0.5922   exact 0.4321
+  secondary expscore 0.5829 +/- 0.0120 (player-bootstrap SE)   draw0 0.5952   exact 0.4245
+  secondary argmax   0.5765 +/- 0.0122 (player-bootstrap SE)   draw0 0.5772   exact 0.4206
+  per-level (balanced): D 0.795  C 0.657  B 0.647  A 0.542  1D 0.477  2D 0.408  3D 0.507  4D 0.494  5D 0.616  6D 0.713
+[permove both, agg=sumlogp] split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5928 +/- 0.0121 (player-bootstrap SE)   draw0 0.6053   exact 0.4395
+  secondary expscore 0.5895 +/- 0.0124 (player-bootstrap SE)   draw0 0.6031   exact 0.4301
+  secondary argmax   0.5848 +/- 0.0126 (player-bootstrap SE)   draw0 0.5784   exact 0.4307
+  per-level (balanced): D 0.808  C 0.670  B 0.652  A 0.550  1D 0.482  2D 0.407  3D 0.517  4D 0.493  5D 0.625  6D 0.724
+curve permove gen (balanced / expscore): n=5 0.5324/0.5263  n=10 0.5579/0.5544  n=15 0.5658/0.5651  n=20 0.5721/0.5699
+curve permove disc (balanced / expscore): n=5 0.5452/0.5413  n=10 0.5868/0.5815  n=15 0.6013/0.5965  n=20 0.6080/0.6040
+curve permove both (balanced / expscore): n=5 0.5618/0.5574  n=10 0.5956/0.5911  n=15 0.6063/0.6011  n=20 0.6095/0.6045
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove\permove_holdout.npz 44062 games
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove\permove_test.npz 10000 games
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove\permove_calib.npz 43337 games
+dev      permove_dev.npz   52748 games  needed  52748  missing 0  n_moves=own moves: True  finite: True  -> OK
+holdout  permove_holdout.npz   44062 games  needed  44062  missing 0  n_moves=own moves: True  finite: True  -> OK
+test     permove_test.npz   10000 games  needed  10000  missing 0  n_moves=own moves: True  finite: True  -> OK
+calib    permove_calib.npz   43337 games  needed  43337  missing 0  n_moves=own moves: True  finite: True  -> OK
+canonical calib pool (C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\humansl\calib_pool.csv): 11490 gids
+ALL OK

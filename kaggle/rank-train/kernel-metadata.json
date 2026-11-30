@@ -1,0 +1,21 @@
+{
+  "id": "haoping6028/aicup2026-go-rank-train",
+  "title": "aicup2026-go-rank-train",
+  "code_file": "aicup2026-go-rank-train.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "haoping6028/aicup2026-go-src"
+  ],
+  "kernel_sources": [
+    "haoping6028/aicup2026-go-rank-extract"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

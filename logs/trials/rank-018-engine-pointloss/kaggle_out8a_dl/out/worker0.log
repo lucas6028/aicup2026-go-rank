@@ -1,0 +1,36 @@
+train/calib: 5745 games, 467029 evals
+ESTIMATE: 467029 positions left, 12 chunks, at 70 evals/s = 1.85 h wall
+chunk 1/12: 40060 evals in 439 s = 91 evals/s; total 439 s
+GATE calib {"n_games": 491, "own_loss": 2.3607120513916016, "opp_loss": 2.368257522583008, "own_top1": 0.33343705534935, "opp_top1": 0.3342231512069702, "own_n": 39.80040740966797, "mean_black_view_change_black_moves": -2.4762895107269287, "mean_black_view_change_white_moves": 2.5179269313812256}
+chunk 2/12: 40029 evals in 438 s = 91 evals/s; total 878 s
+chunk 3/12: 40045 evals in 436 s = 92 evals/s; total 1314 s
+chunk 4/12: 40057 evals in 437 s = 92 evals/s; total 1751 s
+chunk 5/12: 40051 evals in 441 s = 91 evals/s; total 2193 s
+chunk 6/12: 40013 evals in 436 s = 92 evals/s; total 2629 s
+chunk 7/12: 40057 evals in 437 s = 92 evals/s; total 3066 s
+chunk 8/12: 40029 evals in 440 s = 91 evals/s; total 3506 s
+chunk 9/12: 40016 evals in 440 s = 91 evals/s; total 3946 s
+chunk 10/12: 40043 evals in 438 s = 91 evals/s; total 4384 s
+chunk 11/12: 40053 evals in 439 s = 91 evals/s; total 4824 s
+chunk 12/12: 26576 evals in 294 s = 90 evals/s; total 5118 s
+GATE calib-final {"n_games": 5745, "own_loss": 2.353604793548584, "opp_loss": 2.3386783599853516, "own_top1": 0.33718791604042053, "opp_top1": 0.34089764952659607, "own_n": 39.65309143066406, "mean_black_view_change_black_moves": -3.1251220703125, "mean_black_view_change_white_moves": 3.094682216644287}
+wrote /kaggle/working/out/engine8_calib_s0of2.npz warnings 0
+train/dev: 7046 games, 573993 evals
+ESTIMATE: 573993 positions left, 15 chunks, at 70 evals/s = 2.28 h wall
+chunk 1/15: 40057 evals in 442 s = 91 evals/s; total 442 s
+chunk 2/15: 40025 evals in 440 s = 91 evals/s; total 882 s
+chunk 3/15: 40016 evals in 439 s = 91 evals/s; total 1321 s
+chunk 4/15: 40057 evals in 439 s = 91 evals/s; total 1760 s
+chunk 5/15: 40063 evals in 438 s = 91 evals/s; total 2198 s
+chunk 6/15: 40057 evals in 439 s = 91 evals/s; total 2637 s
+chunk 7/15: 40016 evals in 438 s = 91 evals/s; total 3076 s
+chunk 8/15: 40019 evals in 438 s = 91 evals/s; total 3514 s
+chunk 9/15: 40061 evals in 440 s = 91 evals/s; total 3954 s
+chunk 10/15: 40067 evals in 442 s = 91 evals/s; total 4397 s
+chunk 11/15: 40059 evals in 440 s = 91 evals/s; total 4837 s
+chunk 12/15: 40068 evals in 441 s = 91 evals/s; total 5278 s
+chunk 13/15: 40057 evals in 441 s = 91 evals/s; total 5719 s
+chunk 14/15: 40028 evals in 441 s = 91 evals/s; total 6161 s
+chunk 15/15: 13343 evals in 152 s = 88 evals/s; total 6313 s
+GATE dev-final {"n_games": 7046, "own_loss": 2.3518526554107666, "opp_loss": 2.3517003059387207, "own_top1": 0.33608898520469666, "opp_top1": 0.3363893926143646, "own_n": 39.7381477355957, "mean_black_view_change_black_moves": -3.075979709625244, "mean_black_view_change_white_moves": 2.9744696617126465}
+wrote /kaggle/working/out/engine8_dev_s0of2.npz warnings 0

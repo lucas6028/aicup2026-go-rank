@@ -1,0 +1,8 @@
+[    9s] k1 model                           log p(truth) -1.9474 | top-1 0.4515 | top p > 0.5: 0.341 (right 0.851), > 0.9: 0.138 (right 0.982) | truth removed: log p(nobody) -0.7529, top p >
+K = 12 reproduces nb_val.npz: max |difference| 0.7887
+K = 12 alone inside the candidate list: top-1 0.2722
+[   92s] k1 model + NB over 12 own moves    log p(truth) -1.9474 | top-1 0.4516 | top p > 0.5: 0.341 (right 0.851), > 0.9: 0.138 (right 0.982) | truth removed: log p(nobody) -0.7529, top p >
+K = 20 alone inside the candidate list: top-1 0.2251
+[  233s] k1 model + NB over 20 own moves    log p(truth) -1.9436 | top-1 0.4537 | top p > 0.5: 0.340 (right 0.854), > 0.9: 0.140 (right 0.979) | truth removed: log p(nobody) -0.7519, top p >
+K = 30 alone inside the candidate list: top-1 0.1583
+[  452s] k1 model + NB over 30 own moves    log p(truth) -1.9417 | top-1 0.4537 | top p > 0.5: 0.342 (right 0.853), > 0.9: 0.140 (right 0.980) | truth removed: log p(nobody) -0.7513, top p >

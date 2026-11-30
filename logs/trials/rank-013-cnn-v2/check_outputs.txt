@@ -1,0 +1,18 @@
+cnn_v2_dev.npz         N= 52748  arrays ['gid', 'label', 'logp', 'logp_sym0', 'n_moves']  OK
+  dev: == full pool (52748 gids, core 14091 inside), all HD<=1, all dev players
+  dev: covers every gid of evalkit draws (core + full, standard and n=5/10/15/20)
+  sha256 9b0c8c1dcc085c0efb2e9411883230604fb8529ab2853b317843fda6f48aaa87
+cnn_v2_holdout.npz     N= 44062  arrays ['gid', 'label', 'logp', 'logp_sym0', 'n_moves']  OK
+  holdout: == full pool (44062 gids, core 13471 inside), all HD<=1, all holdout players
+  holdout: covers every gid of evalkit draws (core + full, standard and n=5/10/15/20)
+  sha256 f2ade28a35a1c7b7f1379dd478ee499f62870601073a8c04dbb437d0637a2d14
+cnn_v2_test.npz        N= 10000  arrays ['gid', 'label', 'logp', 'logp_sym0', 'n_moves']  OK
+  test: == the 10,000 test gids
+cnn_v2_calib.npz       N= 43337  arrays ['gid', 'label', 'logp', 'logp_sym0', 'n_moves']  OK
+  calib: 400 players, listed colour only, HD<=1, complete; overlap with train_gids.npy: 0
+  calib per-game: acc 0.2537 nll(T=1) 1.8429 | NLL-optimal temperature T=0.83 (nll 1.8342) [info only]
+dev per-game (8-sym TTA): acc 0.2675 nll 1.8216 | identity only: acc 0.2601 nll 1.8378
+dev Spearman(expected level, n_moves) -0.082 vs label -0.074
+dev per-level per-game acc: D 0.555  C 0.248  B 0.256  A 0.310  1D 0.004  2D 0.231  3D 0.150  4D 0.202  5D 0.224  6D 0.581
+dev predicted-level share:  D 0.105  C 0.078  B 0.108  A 0.162  1D 0.002  2D 0.132  3D 0.076  4D 0.100  5D 0.096  6D 0.143
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\preds\cnn_v2\cnn_v2_sym0_dev.npz

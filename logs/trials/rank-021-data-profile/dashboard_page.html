@@ -1,0 +1,698 @@
+<meta name="dash-one-writer">
+<style>
+/* Layout: one reading column, findings as section headings, each chart under the sentence it supports. */
+.gp-page { max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px; color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); line-height: 1.55; }
+.gp-head { display: flex; flex-direction: column; gap: 10px; }
+.gp-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.15; margin: 0; text-wrap: balance; }
+.gp-lede { margin: 0; max-width: 68ch; font-size: var(--cds-font-size-heading); line-height: 1.45; }
+.gp-sec { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.gp-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); line-height: 1.3; margin: 0; text-wrap: balance; max-width: 60ch; }
+.gp-h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.gp-p { margin: 0; max-width: 68ch; }
+.gp-note { margin: 0; max-width: 68ch; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.gp-b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.gp-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.gp-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.gp-tile-l { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.gp-tile-v { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 30px; line-height: 1.15; }
+.gp-tile-s { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.gp-chart { position: relative; min-height: 200px; min-width: 0; }
+.gp-chart-tall { min-height: 420px; }
+.gp-chart-mini { min-height: 150px; }
+.gp-svg { display: block; height: auto; overflow: visible; }
+.gp-minis { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px 28px; }
+.gp-mini { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.gp-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px 32px; }
+.gp-col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.gp-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.gp-key { display: inline-flex; align-items: center; gap: 6px; }
+.gp-sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; flex: none; }
+.gp-sw-line { height: 3px; width: 14px; border-radius: 2px; }
+.gp-tick { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); font-family: var(--font-anthropic-sans); font-variant-numeric: tabular-nums; }
+.gp-val { font-size: var(--cds-font-size-caption); fill: var(--color-fg); font-family: var(--font-anthropic-sans); font-variant-numeric: tabular-nums; }
+.gp-lab { font-size: var(--cds-font-size-caption); fill: var(--color-fg); font-family: var(--font-anthropic-sans); }
+.gp-grid { stroke: var(--cds-chart-grid); stroke-width: 1; fill: none; }
+.gp-axis { stroke: var(--cds-chart-axis); stroke-width: 1; fill: none; }
+.gp-ref { stroke: var(--cds-chart-reference); stroke-width: 1.5; fill: none; }
+.gp-cross { stroke: var(--cds-chart-axis); stroke-width: 1; fill: none; }
+.gp-tip { position: absolute; z-index: 2; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); line-height: 1.4; max-width: 260px; display: flex; flex-direction: column; gap: 2px; }
+.gp-tip[hidden] { display: none; }
+.gp-fold summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.gp-fold .gp-scroll { padding-top: 8px; }
+.gp-tip-h { color: var(--cds-text-secondary); }
+.gp-tip-r { display: flex; align-items: baseline; gap: 6px; }
+.gp-tip-r b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.gp-tip-r span { color: var(--cds-text-secondary); }
+.gp-tip-k { width: 10px; height: 3px; border-radius: 2px; flex: none; align-self: center; }
+.gp-scroll { overflow-x: auto; min-width: 0; }
+.gp-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.gp-table th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--color-border-line); vertical-align: bottom; }
+.gp-table td { padding: 6px 10px 6px 0; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.gp-table td.gp-wrap { white-space: normal; min-width: 150px; }
+.gp-table th.gp-num, .gp-table td.gp-num { text-align: right; padding: 6px 0 6px 10px; }
+.gp-list { margin: 0; padding-left: 18px; max-width: 68ch; display: flex; flex-direction: column; gap: 4px; }
+.gp-details { border-top: 1px solid var(--color-border-line); padding-top: 14px; }
+.gp-details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+.gp-details-body { display: flex; flex-direction: column; gap: 10px; padding-top: 12px; }
+.gp-page [data-dash-source-state=refreshing] { opacity: .5; }
+</style>
+
+<div class="gp-page">
+
+  <header class="gp-head">
+    <h1 class="gp-title" id="top">AI CUP Go Data Profile</h1>
+    <p class="gp-lede">On simple statistics the test games look like the training games. The gaps that matter are structural: the test set has no game with two or more handicap stones, a tenth of the training players supply <b class="gp-b" data-draw="v" data-source="overview" data-field="top10_players_games_pct" data-row="0">—</b>% of the games, and no per-game statistic here gets more than <b class="gp-b" data-draw="v" data-source="signals" data-field="var_level_pct" data-where="feature=opp_dist">—</b>% of its variance from strength level.</p>
+  </header>
+
+  <section class="gp-sec" id="scale">
+    <div class="gp-tiles">
+      <div class="gp-tile"><span class="gp-tile-l">Training games</span><span class="gp-tile-v" data-draw="v" data-source="overview" data-field="train_games" data-row="0">—</span><span class="gp-tile-s">100,000 per level, ten levels</span></div>
+      <div class="gp-tile"><span class="gp-tile-l">Training players</span><span class="gp-tile-v" data-draw="v" data-source="overview" data-field="train_players" data-row="0">—</span><span class="gp-tile-s">each in exactly one level</span></div>
+      <div class="gp-tile"><span class="gp-tile-l">Test questions</span><span class="gp-tile-v" data-draw="v" data-source="overview" data-field="test_questions" data-row="0">—</span><span class="gp-tile-s">400 public, 400 private</span></div>
+      <div class="gp-tile"><span class="gp-tile-l">Test games</span><span class="gp-tile-v" data-draw="v" data-source="overview" data-field="test_games" data-row="0">—</span><span class="gp-tile-s">5 to 20 per question</span></div>
+    </div>
+  </section>
+
+  <section class="gp-sec" id="test">
+    <h2 class="gp-h2" id="test-h">The test set is 800 one-colour questions in four fixed sizes</h2>
+    <p class="gp-p">Each split holds exactly 100 questions at 5, 10, 15 and 20 games. Every question is played in a single colour. No test game repeats inside the test set or copies a training game. Public and private agree on every question-level statistic checked here; the largest gap is <b class="gp-b" data-draw="v" data-source="overview" data-field="pubpriv_max_abs_z" data-row="0">—</b> standard errors.</p>
+    <div class="gp-scroll">
+      <table class="gp-table" id="test-table" data-source="test_sets" data-row-key="split">
+        <thead><tr>
+          <th data-field="split">Split</th>
+          <th class="gp-num" data-field="questions">Questions</th>
+          <th class="gp-num" data-field="questions_5_games">5 games</th>
+          <th class="gp-num" data-field="questions_10_games">10 games</th>
+          <th class="gp-num" data-field="questions_15_games">15 games</th>
+          <th class="gp-num" data-field="questions_20_games">20 games</th>
+          <th class="gp-num" data-field="games">Games</th>
+          <th class="gp-num" data-field="black_questions">Black questions</th>
+          <th class="gp-num" data-field="white_questions">White questions</th>
+          <th class="gp-num" data-field="hd1_games_pct">HD[1] games, %</th>
+          <th class="gp-num" data-field="moves_mean">Mean moves</th>
+        </tr></thead>
+        <tbody data-draw="tbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="gp-sec" id="shift">
+    <h2 class="gp-h2" id="shift-h">Against a level-balanced training mix, the test set differs on a few statistics, all by small amounts</h2>
+    <p class="gp-p">Each bar is the gap between the test mean over 800 questions and a training reference built the same way: one unit per player and colour with at least 5 games, averaged inside each level, then across the ten levels equally. Gaps are in standard errors of the test mean. The test set's level mix is unknown, so a gap can mean a different mix and not a different kind of game.</p>
+    <p class="gp-p">HD[1] games are <b class="gp-b" data-draw="v" data-source="shift" data-field="test_mean" data-where="feature=hd1">—</b>% of a test question against <b class="gp-b" data-draw="v" data-source="shift" data-field="train_balanced" data-where="feature=hd1">—</b>% in the reference, which a mix tilted toward the weakest levels would also produce. The player made the last move in <b class="gp-b" data-draw="v" data-source="shift" data-field="test_mean" data-where="feature=last_mover">—</b>% of test games, above the mean of every training level (<b class="gp-b" data-draw="v" data-source="shift" data-field="level_min" data-where="feature=last_mover">—</b> to <b class="gp-b" data-draw="v" data-source="shift" data-field="level_max" data-where="feature=last_mover">—</b>%), so no level mix explains that one.</p>
+    <div class="gp-legend">
+      <span class="gp-key"><i class="gp-sw" data-c="0"></i>2 standard errors or more</span>
+      <span class="gp-key"><i class="gp-sw" data-c="muted"></i>Under 2</span>
+    </div>
+    <div class="gp-chart gp-chart-tall" id="shift-chart" data-draw="z" data-source="shift">—</div>
+    <div class="gp-scroll">
+      <table class="gp-table" id="shift-table" data-source="shift" data-row-key="feature">
+        <thead><tr>
+          <th data-field="label">Statistic, per question</th>
+          <th data-field="unit">Unit</th>
+          <th class="gp-num" data-field="test_mean">Test mean</th>
+          <th class="gp-num" data-field="test_se">Standard error</th>
+          <th class="gp-num" data-field="train_balanced">Training, level-balanced</th>
+          <th class="gp-num" data-field="level_min">Lowest level mean</th>
+          <th class="gp-num" data-field="level_max">Highest level mean</th>
+          <th class="gp-num" data-field="z">Gap, standard errors</th>
+        </tr></thead>
+        <tbody data-draw="tbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="gp-sec" id="signals">
+    <h2 class="gp-h2" id="signals-h">Level shows up only in averages over many games, and the opponent's moves carry more of it than the player's own</h2>
+    <p class="gp-p">Each small chart is the mean over player-and-colour units at each level, weakest (D) to strongest (6D). The grey line is the test mean. Distance is the larger of the horizontal and vertical gaps to the move played just before.</p>
+    <div class="gp-minis">
+      <div class="gp-mini"><h3 class="gp-h3" id="mini-oppdist-h">Opponent distance to the previous move, points</h3><div class="gp-chart gp-chart-mini" id="mini-oppdist" data-draw="lvl" data-source="levels shift" data-field="opp_distance" data-shift="opp_dist">—</div></div>
+      <div class="gp-mini"><h3 class="gp-h3" id="mini-owndist-h">Own distance to the previous move, points</h3><div class="gp-chart gp-chart-mini" id="mini-owndist" data-draw="lvl" data-source="levels shift" data-field="own_distance" data-shift="own_dist">—</div></div>
+      <div class="gp-mini"><h3 class="gp-h3" id="mini-line1-h">Own moves on the first line, %</h3><div class="gp-chart gp-chart-mini" id="mini-line1" data-draw="lvl" data-source="levels shift" data-field="own_first_line_pct" data-shift="own_line1">—</div></div>
+      <div class="gp-mini"><h3 class="gp-h3" id="mini-moves-h">Game length, moves</h3><div class="gp-chart gp-chart-mini" id="mini-moves" data-draw="lvl" data-source="levels shift" data-field="moves_mean" data-shift="n_moves">—</div></div>
+      <div class="gp-mini"><h3 class="gp-h3" id="mini-33-h">Took a 3-3 point in the first 40 moves, %</h3><div class="gp-chart gp-chart-mini" id="mini-33" data-draw="lvl" data-source="levels shift" data-field="early33_pct" data-shift="early33">—</div></div>
+      <div class="gp-mini"><h3 class="gp-h3" id="mini-hd1-h">Games tagged HD[1], %</h3><div class="gp-chart gp-chart-mini" id="mini-hd1" data-draw="lvl" data-source="levels shift" data-field="hd1_question_pct" data-shift="hd1">—</div></div>
+    </div>
+
+    <h3 class="gp-h3" id="eta-h">Share of a question's average that comes from level, by games in the question, %</h3>
+    <p class="gp-p">The rest is differences between players of the same level, plus game-to-game noise that shrinks as games are added. From one game, level explains at most <b class="gp-b" data-draw="v" data-source="signals" data-field="level_share_1_game_pct" data-where="feature=opp_dist">—</b>%. At 20 games the opponent's move distance reaches <b class="gp-b" data-draw="v" data-source="signals" data-field="level_share_20_games_pct" data-where="feature=opp_dist">—</b>% and the player's own <b class="gp-b" data-draw="v" data-source="signals" data-field="level_share_20_games_pct" data-where="feature=own_dist">—</b>%. Opponents change from game to game, so their average carries less personal style: <b class="gp-b" data-draw="v" data-source="signals" data-field="var_player_pct" data-where="feature=opp_dist">—</b>% of its variance sits between players of one level, against <b class="gp-b" data-draw="v" data-source="signals" data-field="var_player_pct" data-where="feature=own_dist">—</b>% for the player's own distance.</p>
+    <div class="gp-legend">
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="0"></i>Opponent distance to the previous move</span>
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="1"></i>Own distance to the previous move</span>
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="2"></i>Own moves on the first line</span>
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="3"></i>Game length</span>
+    </div>
+    <div class="gp-chart" id="eta-chart" data-draw="eta" data-source="signals">—</div>
+    <div class="gp-scroll">
+      <table class="gp-table" id="signals-table" data-source="signals" data-row-key="feature">
+        <thead><tr>
+          <th data-field="label">Statistic</th>
+          <th class="gp-num" data-field="spearman_game">Rank correlation with level, per game</th>
+          <th class="gp-num" data-field="spearman_player">Rank correlation, per player mean</th>
+          <th class="gp-num" data-field="var_level_pct">Variance from level, %</th>
+          <th class="gp-num" data-field="var_player_pct">From player within level, %</th>
+          <th class="gp-num" data-field="var_game_pct">From game within player, %</th>
+          <th class="gp-num" data-field="level_share_20_games_pct">Level share at 20 games, %</th>
+          <th class="gp-num" data-field="level_share_limit_pct">Level share with unlimited games, %</th>
+        </tr></thead>
+        <tbody data-draw="tbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="gp-sec" id="players">
+    <h2 class="gp-h2" id="players-h">A tenth of the players supply <span data-draw="v" data-source="overview" data-field="top10_players_games_pct" data-row="0">—</span>% of the training games</h2>
+    <p class="gp-p">The median player has <b class="gp-b" data-draw="v" data-source="overview" data-field="gpp_median" data-row="0">—</b> games and the largest <b class="gp-b" data-draw="v" data-source="overview" data-field="gpp_max" data-row="0">—</b>. <b class="gp-b" data-draw="v" data-source="overview" data-field="players_1000_plus" data-row="0">—</b> players have 1,000 or more; <b class="gp-b" data-draw="v" data-source="overview" data-field="players_under_5_games" data-row="0">—</b> have fewer than 5. Weighted by games, the players count as about <b class="gp-b" data-draw="v" data-source="overview" data-field="effective_players" data-row="0">—</b> equally sized ones. Level A spreads its 100,000 games over <b class="gp-b" data-draw="v" data-source="levels" data-field="players" data-where="level=A">—</b> players and 1D over <b class="gp-b" data-draw="v" data-source="levels" data-field="players" data-where="level=1D">—</b>.</p>
+    <div class="gp-two">
+      <div class="gp-col">
+        <h3 class="gp-h3" id="lvbars-h">Players per level</h3>
+        <div class="gp-legend">
+          <span class="gp-key"><i class="gp-sw" data-c="0"></i>Players</span>
+          <span class="gp-key"><i class="gp-sw" data-c="1"></i>Effective players, weighted by games</span>
+        </div>
+        <div class="gp-chart" id="lvbars-chart" data-draw="lvbars" data-source="levels">—</div>
+      </div>
+      <div class="gp-col">
+        <h3 class="gp-h3" id="gpp-h">Players and games by games per player, % of total</h3>
+        <div class="gp-legend">
+          <span class="gp-key"><i class="gp-sw" data-c="0"></i>Share of players</span>
+          <span class="gp-key"><i class="gp-sw" data-c="1"></i>Share of games</span>
+        </div>
+        <div class="gp-chart" id="gpp-chart" data-draw="gpp" data-source="games_per_player">—</div>
+        <details class="gp-fold" id="gpp-fold">
+          <summary>Table of these values</summary>
+          <div class="gp-scroll">
+            <table class="gp-table" id="gpp-table" data-source="games_per_player" data-row-key="games_per_player">
+              <thead><tr>
+                <th data-field="games_per_player">Games per player</th>
+                <th class="gp-num" data-field="players">Players</th>
+                <th class="gp-num" data-field="players_pct">Share of players, %</th>
+                <th class="gp-num" data-field="games_pct">Share of games, %</th>
+              </tr></thead>
+              <tbody data-draw="tbl"></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="gp-sec" id="recognition">
+    <h2 class="gp-h2" id="recognition-h">Naming a player from one game works about as well as their file is large</h2>
+    <p class="gp-p">The team's identifier from rank-020, a style encoder plus opening profiles, names the right player for <b class="gp-b" data-draw="v" data-source="recognition_summary" data-field="encoder_nb_top1_pct" data-row="0">—</b>% of <b class="gp-b" data-draw="v" data-source="recognition_summary" data-field="held_out_games" data-row="0">—</b> held-out games, choosing among 6,452 players. The right player is among its 50 best candidates for <b class="gp-b" data-draw="v" data-source="recognition_summary" data-field="in_top50_pct" data-row="0">—</b>%. Both figures rise steeply with the number of that player's games it learned from, and players with 160 or more games hold most of the games.</p>
+    <div class="gp-legend">
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="0"></i>Right player in the top 50</span>
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="1"></i>Named first, encoder plus openings</span>
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="2"></i>Named first, encoder alone</span>
+    </div>
+    <div class="gp-chart" id="recog-chart" data-draw="recog" data-source="recognition_by_games">—</div>
+    <p class="gp-note">Share of held-out games, %, by how many games of the true player were in training. Scored on a player-disjoint half of the held-out games.</p>
+    <div class="gp-scroll">
+      <table class="gp-table" id="recog-table" data-source="recognition_by_games" data-row-key="player_games">
+        <thead><tr>
+          <th data-field="player_games">Training games of the player</th>
+          <th class="gp-num" data-field="players">Players</th>
+          <th class="gp-num" data-field="share_of_games_pct">Share of all games, %</th>
+          <th class="gp-num" data-field="encoder_top1_pct">Named first, encoder, %</th>
+          <th class="gp-num" data-field="encoder_nb_top1_pct">Named first, with openings, %</th>
+          <th class="gp-num" data-field="in_top50_pct">In the top 50, %</th>
+          <th class="gp-num" data-field="found_per_100_own_games">Extra opponent sides per 100 own games</th>
+        </tr></thead>
+        <tbody data-draw="tbl"></tbody>
+      </table>
+    </div>
+
+    <h3 class="gp-h3" id="recog-tests-h">Two cheap ways to re-rank the 50 candidates add nothing</h3>
+    <p class="gp-p">Both use player identity only and were scored on the same clean half. Matching a game to each candidate's nearest training games names the right player <b class="gp-b" data-draw="v" data-source="recognition_summary" data-field="nearest_game_alone_top1_pct" data-row="0">—</b>% of the time on its own. Two games by one player are not close to each other; the player shows only in the average of many games.</p>
+    <div class="gp-scroll">
+      <table class="gp-table" id="recog-tests-table" data-source="recognition_tests" data-row-key="idea">
+        <thead><tr>
+          <th data-field="idea">Added to encoder plus openings</th>
+          <th class="gp-num" data-field="without_pct">Named first without it, %</th>
+          <th class="gp-num" data-field="with_pct">With it, %</th>
+          <th class="gp-num" data-field="change_points">Change, points</th>
+          <th class="gp-num" data-field="standard_error_points">Standard error, points</th>
+          <th data-field="verdict">Result</th>
+        </tr></thead>
+        <tbody data-draw="tbl"></tbody>
+      </table>
+    </div>
+
+    <h3 class="gp-h3" id="recog-harvest-h">More games per player is the lever, and the supply is small where it is needed</h3>
+    <p class="gp-p">A labelled player also appears as the unnamed opponent in other players' files. Opponent sides that the identifier already attributes by a wide margin (its top tenth) number <b class="gp-b" data-draw="v" data-source="recognition_summary" data-field="harvest_sides" data-row="0">—</b>, which is <b class="gp-b" data-draw="v" data-source="recognition_summary" data-field="harvest_pct_of_games" data-row="0">—</b>% on top of the labelled games. They go to players who are already recognised: <b class="gp-b" data-draw="v" data-source="recognition_by_games" data-field="found_per_100_own_games" data-where="player_games=400%2B">—</b> per 100 own games for players with 400 or more, <b class="gp-b" data-draw="v" data-source="recognition_by_games" data-field="found_per_100_own_games" data-where="player_games=5%E2%80%9319">—</b> for players under 20.</p>
+
+    <h3 class="gp-h3" id="recog-pairs-h">The same two players do meet again, but seldom inside one question</h3>
+    <p class="gp-p">Pairs recognised in 10 or more games hold <b class="gp-b" data-draw="v" data-source="pair_recurrence" data-field="games_pct" data-where="pair_games=10%2B">—</b>% of the games, against <b class="gp-b" data-draw="v" data-source="pair_recurrence" data-field="chance_pct" data-where="pair_games=10%2B">—</b>% if opponents were drawn by activity inside the level. For a player with 40 or more games, the most frequent recognised opponent is a median <b class="gp-b" data-draw="v" data-source="recognition_summary" data-field="median_share_most_frequent_opponent_pct" data-row="0">—</b>% of the file, so a question of 5 to 20 games rarely holds the same opponent twice.</p>
+    <div class="gp-legend">
+      <span class="gp-key"><i class="gp-sw" data-c="0"></i>Observed, % of games</span>
+      <span class="gp-key"><i class="gp-sw" data-c="1"></i>Chance, % of games</span>
+    </div>
+    <div class="gp-chart" id="pairs-chart" data-draw="pairs" data-source="pair_recurrence">—</div>
+    <p class="gp-note">Games whose owner and recognised opponent share at least this many games, counted from both files.</p>
+
+    <h3 class="gp-h3" id="recog-unseen-h">For players it never saw, the encoder is weak</h3>
+    <p class="gp-p">Given 100-game profiles of <b class="gp-b" data-draw="v" data-source="unseen_players" data-field="candidates" data-where="query_games=5">—</b> players outside its training set, a 5-game query finds its player first <b class="gp-b" data-draw="v" data-source="unseen_players" data-field="top1_pct" data-where="query_games=5">—</b>% of the time and a 20-game query <b class="gp-b" data-draw="v" data-source="unseen_players" data-field="top1_pct" data-where="query_games=20">—</b>%. The opening features of the player-identification track do far better in that setting, so the encoder is not a route to gains there.</p>
+  </section>
+
+  <section class="gp-sec" id="handicap">
+    <h2 class="gp-h2" id="handicap-h">HD[1] is commonest at the weakest level, and HD[2] or more never appears in the test set</h2>
+    <p class="gp-p"><b class="gp-b" data-draw="v" data-source="overview" data-field="hd2plus_games" data-row="0">—</b> training games (<b class="gp-b" data-draw="v" data-source="overview" data-field="hd2plus_pct" data-row="0">—</b>%) are tagged HD[2] to HD[9]; the test set has <b class="gp-b" data-draw="v" data-source="overview" data-field="test_hd2plus_games" data-row="0">—</b>. Their records hold no handicap stones, only alternating moves, so a replay starts from an empty board and the position is wrong. The HD[1] share falls from <b class="gp-b" data-draw="v" data-source="handicap" data-field="hd1_pct" data-where="group=D">—</b>% at D to <b class="gp-b" data-draw="v" data-source="handicap" data-field="hd1_pct" data-where="group=3D">—</b>% at 3D and rises again to <b class="gp-b" data-draw="v" data-source="handicap" data-field="hd1_pct" data-where="group=6D">—</b>% at 6D. In HD[2]+ games the labelled player is Black in most levels but in only <b class="gp-b" data-draw="v" data-source="levels" data-field="hd2plus_black_pct" data-where="level=6D">—</b>% at 6D, where the labelled player gives the stones.</p>
+    <div class="gp-legend">
+      <span class="gp-key"><i class="gp-sw" data-c="0"></i>HD[1], % of games</span>
+      <span class="gp-key"><i class="gp-sw" data-c="1"></i>HD[2] or more, % of games</span>
+    </div>
+    <div class="gp-chart gp-chart-tall" id="hd-chart" data-draw="hd" data-source="handicap">—</div>
+  </section>
+
+  <section class="gp-sec" id="length">
+    <h2 class="gp-h2" id="length-h">Game length matches between training and test, and shortens as level rises</h2>
+    <p class="gp-p">The median falls from <b class="gp-b" data-draw="v" data-source="levels" data-field="moves_median" data-where="level=D">—</b> moves at D to <b class="gp-b" data-draw="v" data-source="levels" data-field="moves_median" data-where="level=6D">—</b> at 6D. Every game has at least 100 moves. The longest test game has <b class="gp-b" data-draw="v" data-source="overview" data-field="test_max_moves" data-row="0">—</b> moves and only <b class="gp-b" data-draw="v" data-source="overview" data-field="train_games_longer_than_test_max" data-row="0">—</b> training games are longer.</p>
+    <div class="gp-legend">
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="0"></i>All training</span>
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="1"></i>Test</span>
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="2"></i>Level D</span>
+      <span class="gp-key"><i class="gp-sw gp-sw-line" data-c="3"></i>Level 6D</span>
+    </div>
+    <div class="gp-chart" id="length-chart" data-draw="len" data-source="length">—</div>
+    <p class="gp-note">Share of games, %, in 20-move bins labelled by their first move count.</p>
+    <details class="gp-fold" id="length-fold">
+      <summary>Table of these values</summary>
+      <div class="gp-scroll">
+        <table class="gp-table" id="length-table" data-source="length" data-row-key="moves">
+          <thead><tr>
+            <th data-field="moves">Moves</th>
+            <th class="gp-num" data-field="train_pct">All training, %</th>
+            <th class="gp-num" data-field="test_pct">Test, %</th>
+            <th class="gp-num" data-field="level_d_pct">Level D, %</th>
+            <th class="gp-num" data-field="level_6d_pct">Level 6D, %</th>
+          </tr></thead>
+          <tbody data-draw="tbl"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section class="gp-sec" id="levels">
+    <h2 class="gp-h2" id="levels-h">Level by level</h2>
+    <div class="gp-scroll">
+      <table class="gp-table" id="levels-table" data-source="levels" data-row-key="level">
+        <thead><tr>
+          <th data-field="level">Level</th>
+          <th data-field="strength">Strength</th>
+          <th class="gp-num" data-field="players">Players</th>
+          <th class="gp-num" data-field="effective_players">Effective players</th>
+          <th class="gp-num" data-field="games_per_player_median">Median games per player</th>
+          <th class="gp-num" data-field="moves_median">Median moves</th>
+          <th class="gp-num" data-field="hd1_pct">HD[1], %</th>
+          <th class="gp-num" data-field="hd2plus_pct">HD[2]+, %</th>
+          <th class="gp-num" data-field="own_first_line_pct">Own first-line moves, %</th>
+          <th class="gp-num" data-field="first_line_open_pct">First-line share, moves 1–50, %</th>
+          <th class="gp-num" data-field="own_distance">Own distance</th>
+          <th class="gp-num" data-field="opp_distance">Opponent distance</th>
+          <th class="gp-num" data-field="early33_pct">Early 3-3, %</th>
+          <th class="gp-num" data-field="last_move_pct">Made last move, %</th>
+        </tr></thead>
+        <tbody data-draw="tbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="gp-sec" id="checks">
+    <h2 class="gp-h2" id="checks-h">Nothing needs cleaning</h2>
+    <ul class="gp-list">
+      <li><b class="gp-b" data-draw="v" data-source="overview" data-field="train_strict_format" data-row="0">—</b> of the training records and <b class="gp-b" data-draw="v" data-source="overview" data-field="test_strict_format" data-row="0">—</b> of the test records are 19×19, Black first, strictly alternating, with no pass, no setup stone and no other SGF property.</li>
+      <li>Identical move sequences inside training: <b class="gp-b" data-draw="v" data-source="overview" data-field="train_duplicate_games" data-row="0">—</b>. Inside test: <b class="gp-b" data-draw="v" data-source="overview" data-field="test_duplicate_games" data-row="0">—</b>. Test games that copy a training game: <b class="gp-b" data-draw="v" data-source="overview" data-field="test_games_in_train" data-row="0">—</b>.</li>
+      <li>Players labelled in two levels: <b class="gp-b" data-draw="v" data-source="overview" data-field="players_in_two_levels" data-row="0">—</b>. Test questions that mix colours: <b class="gp-b" data-draw="v" data-source="overview" data-field="test_mixed_colour_questions" data-row="0">—</b>.</li>
+    </ul>
+  </section>
+
+  <details class="gp-details" id="method">
+    <summary>How these numbers were made, and what is not here</summary>
+    <div class="gp-details-body">
+      <p class="gp-p">Computed on 12 November 2026 from the raw CSVs: training release v1.1 (ten files, with HD tags) and the public and private rank-prediction test files. Nothing was sampled.</p>
+      <p class="gp-p">Move statistics use the labelled player's own moves, or the opponent's where named. Line is the distance to the nearest edge, so the first line is the edge itself. Distance is the larger of the horizontal and vertical gaps to the move just before. Far moves are 5 or more points away. The level means, the test comparison and the variance split use only HD[0] and HD[1] games, the kinds the test set contains.</p>
+      <p class="gp-p">The variance split is a method-of-moments estimate on players with at least 10 such games: game noise is the pooled variance inside a player, the player part is the variance of player means inside a level minus the noise those means still carry, and the level part is the variance of the ten level means. The share by number of games follows from those three parts. Rank correlations are Spearman, over games and over per-player means.</p>
+      <p class="gp-p">Effective players is the inverse Simpson index: total games squared over the sum of each player's games squared. It is the number of equally active players that would give the same concentration.</p>
+      <p class="gp-p">The recognition section reads the saved products of the team's rank-020 trial: the first style encoder, its 28,045 held-out games and its opening-profile scores. It uses player identity only, never a strength label, and no test or holdout game. The unseen-player check uses the dev players, who are outside that encoder's classes. Chance for repeated pairs is the same count after shuffling the recognised opponent among games of the same owner level and colour.</p>
+      <p class="gp-p">Not covered: move quality from an engine or a trained model, and who the anonymous opponents are. The team's rank-020 trial found that most opponents are themselves labelled training players; that is not recomputed here.</p>
+    </div>
+  </details>
+
+</div>
+
+<script>
+(function () {
+  const gp = window.gp = {};
+  gp.num = (v) => (v === null || v === undefined || v === '' ? NaN : +v);
+  gp.pretty = (v) => {
+    if (v === null || v === undefined || v === '') return '—';
+    const s = String(v);
+    return /^-?\d{4,}$/.test(s) ? d3.format(',')(+s) : s;
+  };
+  gp.rows = (id) => {
+    const g = dash.data(id);
+    return g.status === 'ok' && Array.isArray(g.data) ? g.data : null;
+  };
+  gp.color = (c) => (c === 'muted' ? 'var(--cds-chart-muted)' : dash.colors[+c]);
+  gp.textW = (svg, str, cls) => {
+    const t = svg.append('text').attr('class', cls || 'gp-tick').text(str);
+    const w = t.node().getComputedTextLength();
+    t.remove();
+    return w || String(str).length * 6.5;
+  };
+  gp.svg = (el, W, H, label) => d3.select(el).append('svg').attr('class', 'gp-svg').attr('viewBox', '0 0 ' + W + ' ' + H)
+    .attr('width', '100%').attr('role', 'img').attr('aria-label', label);
+  gp.tip = (box) => {
+    const t = document.createElement('div');
+    t.className = 'gp-tip';
+    t.hidden = true;
+    box.appendChild(t);
+    return {
+      show(title, items, ev) {
+        t.replaceChildren();
+        if (title) { const h = document.createElement('div'); h.className = 'gp-tip-h'; h.textContent = title; t.appendChild(h); }
+        items.forEach((it) => {
+          const r = document.createElement('div'); r.className = 'gp-tip-r';
+          if (it.color) { const k = document.createElement('i'); k.className = 'gp-tip-k'; k.style.background = it.color; r.appendChild(k); }
+          const b = document.createElement('b'); b.textContent = it.value; r.appendChild(b);
+          const n = document.createElement('span'); n.textContent = it.name; r.appendChild(n);
+          t.appendChild(r);
+        });
+        t.hidden = false;
+        const bx = box.getBoundingClientRect();
+        const tw = t.offsetWidth, th = t.offsetHeight;
+        let x = ev.clientX - bx.left + 14, y = ev.clientY - bx.top + 14;
+        if (x + tw > bx.width) x = Math.max(0, ev.clientX - bx.left - 14 - tw);
+        if (y + th > bx.height) y = Math.max(0, bx.height - th);
+        t.style.left = x + 'px';
+        t.style.top = y + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  };
+  gp.xTicks = (svg, g, xs, xpos, y, step) => {
+    const maxw = d3.max(xs, (s) => gp.textW(svg, s));
+    const every = Math.max(1, Math.ceil((maxw + 5) / Math.max(1, step)));
+    xs.forEach((s, i) => {
+      if (i % every) return;
+      g.append('text').attr('class', 'gp-tick').attr('x', xpos(i)).attr('y', y).attr('text-anchor', 'middle').text(s);
+    });
+  };
+
+  // Lines over ordered categories. c: {label, xs, series:[{name,color,values}], height, zero, ticks, fmt, ref:{value,label}, ends}
+  gp.line = (el, c) => {
+    el.replaceChildren();
+    const W = Math.max(240, el.clientWidth), H = c.height || 250;
+    const svg = gp.svg(el, W, H, c.label);
+    const fmt = c.fmt || ((v) => String(v));
+    const all = c.series.flatMap((s) => s.values).concat(c.ref ? [c.ref.value] : []).filter(Number.isFinite);
+    const y0 = d3.scaleLinear().domain([c.zero ? 0 : d3.min(all), d3.max(all)]).nice(c.ticks || 4);
+    const ticks = y0.ticks(c.ticks || 4), tf = y0.tickFormat(c.ticks || 4);
+    const m = { t: 18, b: 26, l: d3.max(ticks, (t) => gp.textW(svg, tf(t))) + 10, r: c.ref ? gp.textW(svg, c.ref.label) + 10 : 14 };
+    const x = d3.scalePoint().domain(d3.range(c.xs.length)).range([m.l, W - m.r]).padding(0.4);
+    const y = y0.range([H - m.b, m.t]);
+    const g = svg.append('g');
+    ticks.forEach((t) => {
+      g.append('line').attr('class', 'gp-grid').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t));
+      g.append('text').attr('class', 'gp-tick').attr('x', m.l - 8).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').text(tf(t));
+    });
+    gp.xTicks(svg, g, c.xs, (i) => x(i), H - 8, x.step());
+    if (c.ref) {
+      g.append('line').attr('class', 'gp-ref').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(c.ref.value)).attr('y2', y(c.ref.value));
+      g.append('text').attr('class', 'gp-tick').attr('x', W - m.r + 6).attr('y', y(c.ref.value)).attr('dy', '0.32em').text(c.ref.label);
+    }
+    const cross = g.append('line').attr('class', 'gp-cross').attr('y1', m.t).attr('y2', H - m.b).style('display', 'none');
+    const ln = d3.line().defined((d) => Number.isFinite(d)).x((d, i) => x(i)).y((d) => y(d));
+    c.series.forEach((s) => {
+      g.append('path').attr('d', ln(s.values)).attr('fill', 'none').attr('stroke-width', 2).attr('stroke-linejoin', 'round').attr('stroke-linecap', 'round').style('stroke', s.color);
+      s.values.forEach((v, i) => {
+        if (!Number.isFinite(v)) return;
+        g.append('circle').attr('cx', x(i)).attr('cy', y(v)).attr('r', c.series.length > 1 ? 3 : 4).attr('stroke-width', 2).style('fill', s.color).style('stroke', 'var(--color-bg)');
+      });
+      if (c.ends) {
+        const n = s.values.length - 1;
+        g.append('text').attr('class', 'gp-val').attr('x', x(0)).attr('y', y(s.values[0]) - 9).attr('text-anchor', 'middle').text(fmt(s.values[0]));
+        g.append('text').attr('class', 'gp-val').attr('x', x(n)).attr('y', y(s.values[n]) - 9).attr('text-anchor', 'middle').text(fmt(s.values[n]));
+      }
+    });
+    const tip = gp.tip(el);
+    svg.append('rect').attr('x', m.l).attr('y', 0).attr('width', Math.max(0, W - m.l - m.r)).attr('height', H).attr('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const px = d3.pointer(ev, svg.node())[0];
+        const i = d3.minIndex(c.xs, (s, k) => Math.abs(x(k) - px));
+        cross.attr('x1', x(i)).attr('x2', x(i)).style('display', null);
+        tip.show((c.xTitle ? c.xTitle + ' ' : '') + c.xs[i], c.series.map((s) => ({ color: s.color, value: fmt(s.values[i]), name: s.name })), ev);
+      })
+      .on('pointerleave', () => { cross.style('display', 'none'); tip.hide(); });
+  };
+
+  // Grouped columns. c: {label, cats, series:[{name,color,values}], height, fmt}
+  gp.bars = (el, c) => {
+    el.replaceChildren();
+    const W = Math.max(240, el.clientWidth), H = c.height || 250;
+    const svg = gp.svg(el, W, H, c.label);
+    const fmt = c.fmt || ((v) => String(v));
+    const all = c.series.flatMap((s) => s.values).filter(Number.isFinite);
+    const y0 = d3.scaleLinear().domain([0, d3.max(all)]).nice(4);
+    const ticks = y0.ticks(4), tf = y0.tickFormat(4);
+    const m = { t: 18, b: 26, l: d3.max(ticks, (t) => gp.textW(svg, tf(t))) + 10, r: 4 };
+    const x = d3.scaleBand().domain(d3.range(c.cats.length)).range([m.l, W - m.r]).paddingInner(0.28).paddingOuter(0.1);
+    const y = y0.range([H - m.b, m.t]);
+    const n = c.series.length, gap = 2;
+    const bw = Math.max(2, Math.min(24, (x.bandwidth() - gap * (n - 1)) / n));
+    const gw = bw * n + gap * (n - 1);
+    const g = svg.append('g');
+    ticks.forEach((t) => {
+      g.append('line').attr('class', t === 0 ? 'gp-axis' : 'gp-grid').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t));
+      g.append('text').attr('class', 'gp-tick').attr('x', m.l - 8).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').text(tf(t));
+    });
+    gp.xTicks(svg, g, c.cats, (i) => x(i) + x.bandwidth() / 2, H - 8, x.step());
+    const showVals = d3.max(c.series, (s) => d3.max(s.values, (v) => gp.textW(svg, fmt(v), 'gp-val'))) <= bw + 6;
+    const tip = gp.tip(el);
+    c.cats.forEach((cat, i) => {
+      const left = x(i) + (x.bandwidth() - gw) / 2;
+      c.series.forEach((s, k) => {
+        const v = s.values[i];
+        if (!Number.isFinite(v)) return;
+        const bx = left + k * (bw + gap), top = y(v), h = Math.max(0, y(0) - top), r = Math.min(4, bw / 2, h);
+        g.append('path').style('fill', s.color)
+          .attr('d', 'M' + bx + ',' + y(0) + 'V' + (top + r) + 'Q' + bx + ',' + top + ' ' + (bx + r) + ',' + top + 'H' + (bx + bw - r) + 'Q' + (bx + bw) + ',' + top + ' ' + (bx + bw) + ',' + (top + r) + 'V' + y(0) + 'Z');
+        if (showVals) g.append('text').attr('class', 'gp-val').attr('x', bx + bw / 2).attr('y', top - 4).attr('text-anchor', 'middle').text(fmt(v));
+      });
+      g.append('rect').attr('x', x(i) - x.step() * 0.14).attr('y', 0).attr('width', x.step()).attr('height', H - m.b).attr('fill', 'transparent')
+        .on('pointermove', (ev) => tip.show(cat, c.series.map((s) => ({ color: s.color, value: fmt(s.values[i]), name: s.name })), ev))
+        .on('pointerleave', () => tip.hide());
+    });
+  };
+})();
+</script>
+
+<script>
+(function () {
+  const gp = window.gp;
+  const dashOut = (el) => { el.replaceChildren(document.createTextNode('—')); };
+
+  // Legend swatches take the chart colours.
+  document.querySelectorAll('.gp-sw').forEach((e) => { e.style.background = gp.color(e.dataset.c); });
+
+  // One value from one cell.
+  dash.draw('v', (el) => {
+    const rows = gp.rows(el.dataset.source);
+    if (!rows) return dashOut(el);
+    let row;
+    if (el.dataset.where) {
+      const p = el.dataset.where.split('=');
+      const col = decodeURIComponent(p[0]), val = decodeURIComponent(p.slice(1).join('='));
+      row = rows.find((r) => String(r[col]) === val);
+    } else row = rows[+el.dataset.row || 0];
+    el.textContent = row ? gp.pretty(row[el.dataset.field]) : '—';
+  });
+
+  // A table body from its header's fields.
+  dash.draw('tbl', (el) => {
+    const table = el.closest('table');
+    if (!table) return;
+    const rows = gp.rows(table.dataset.source);
+    if (!rows) return el.replaceChildren();
+    const ths = Array.from(table.querySelectorAll('thead th'));
+    const keys = (table.dataset.rowKey || '').split(',').filter(Boolean);
+    el.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      tr.setAttribute('data-key', keys.map((k) => encodeURIComponent(r[k])).join(','));
+      ths.forEach((th) => {
+        const td = document.createElement('td');
+        if (th.classList.contains('gp-num')) td.className = 'gp-num';
+        else if (th.dataset.field === 'label') td.className = 'gp-wrap';
+        td.textContent = gp.pretty(r[th.dataset.field]);
+        tr.appendChild(td);
+      });
+      return tr;
+    }));
+  });
+
+  // Level means, weakest to strongest, with the test mean as a reference line.
+  dash.draw('lvl', (el) => {
+    const lv = gp.rows('levels'), sh = gp.rows('shift');
+    if (!lv || !sh) return dashOut(el);
+    const f = el.dataset.field;
+    const rows = lv.slice().sort((a, b) => gp.num(a.order) - gp.num(b.order));
+    const s = sh.find((r) => r.feature === el.dataset.shift);
+    const head = el.parentNode && el.parentNode.querySelector('.gp-h3');
+    gp.line(el, {
+      label: (head ? head.textContent : f) + ' by level, D to 6D',
+      xs: rows.map((r) => String(r.level)),
+      series: [{ name: 'Level mean', color: dash.colors[0], values: rows.map((r) => gp.num(r[f])) }],
+      height: 170, ticks: 3, ends: true,
+      ref: s ? { value: gp.num(s.test_mean), label: 'test ' + s.test_mean } : null,
+    });
+  });
+
+  // Share of an n-game average explained by level.
+  dash.draw('eta', (el) => {
+    const rows = gp.rows('signals');
+    if (!rows) return dashOut(el);
+    const cols = ['level_share_1_game_pct', 'level_share_5_games_pct', 'level_share_10_games_pct', 'level_share_20_games_pct', 'level_share_limit_pct'];
+    const order = ['opp_dist', 'own_dist', 'own_line1', 'n_moves'];
+    const series = order.map((k, i) => {
+      const r = rows.find((d) => d.feature === k);
+      return r ? { name: String(r.label), color: dash.colors[i], values: cols.map((c) => gp.num(r[c])) } : null;
+    }).filter(Boolean);
+    gp.line(el, { label: 'Share of a question average explained by level, by number of games', xs: ['1', '5', '10', '20', 'no limit'], xTitle: 'Games:', series, height: 260, zero: true, fmt: (v) => v + '%' });
+  });
+
+  dash.draw('len', (el) => {
+    const rows = gp.rows('length');
+    if (!rows) return dashOut(el);
+    const mk = (f, name, i) => ({ name, color: dash.colors[i], values: rows.map((r) => gp.num(r[f])) });
+    gp.line(el, {
+      label: 'Share of games by game length for training, test, level D and level 6D',
+      xs: rows.map((r) => String(r.bin_start)), xTitle: 'Moves from', height: 260, zero: true, fmt: (v) => v + '%',
+      series: [mk('train_pct', 'All training', 0), mk('test_pct', 'Test', 1), mk('level_d_pct', 'Level D', 2), mk('level_6d_pct', 'Level 6D', 3)],
+    });
+  });
+
+  dash.draw('lvbars', (el) => {
+    const lv = gp.rows('levels');
+    if (!lv) return dashOut(el);
+    const rows = lv.slice().sort((a, b) => gp.num(a.order) - gp.num(b.order));
+    gp.bars(el, {
+      label: 'Players and effective players per level', cats: rows.map((r) => String(r.level)), fmt: (v) => d3.format(',')(v),
+      series: [{ name: 'Players', color: dash.colors[0], values: rows.map((r) => gp.num(r.players)) },
+        { name: 'Effective players', color: dash.colors[1], values: rows.map((r) => gp.num(r.effective_players)) }],
+    });
+  });
+
+  dash.draw('gpp', (el) => {
+    const d = gp.rows('games_per_player');
+    if (!d) return dashOut(el);
+    const rows = d.slice().sort((a, b) => gp.num(a.order) - gp.num(b.order));
+    gp.bars(el, {
+      label: 'Share of players and share of games by games per player', cats: rows.map((r) => String(r.games_per_player)), fmt: (v) => v + '%',
+      series: [{ name: 'Share of players', color: dash.colors[0], values: rows.map((r) => gp.num(r.players_pct)) },
+        { name: 'Share of games', color: dash.colors[1], values: rows.map((r) => gp.num(r.games_pct)) }],
+    });
+  });
+
+  // Recognition rate by how many games of the player were in training.
+  dash.draw('recog', (el) => {
+    const d = gp.rows('recognition_by_games');
+    if (!d) return dashOut(el);
+    const rows = d.slice().sort((a, b) => gp.num(a.order) - gp.num(b.order));
+    const mk = (f, name, i) => ({ name, color: dash.colors[i], values: rows.map((r) => gp.num(r[f])) });
+    gp.line(el, {
+      label: 'Share of held-out games where the right player is named first or is in the top 50, by training games of that player',
+      xs: rows.map((r) => String(r.player_games)), xTitle: 'Games:', height: 260, zero: true, fmt: (v) => v + '%',
+      series: [mk('in_top50_pct', 'In the top 50', 0), mk('encoder_nb_top1_pct', 'Named first, with openings', 1), mk('encoder_top1_pct', 'Named first, encoder', 2)],
+    });
+  });
+
+  dash.draw('pairs', (el) => {
+    const d = gp.rows('pair_recurrence');
+    if (!d) return dashOut(el);
+    const rows = d.slice().sort((a, b) => gp.num(a.order) - gp.num(b.order));
+    gp.bars(el, {
+      label: 'Share of games in recognised pairs by number of shared games, observed and by chance', cats: rows.map((r) => String(r.pair_games)), fmt: (v) => v + '%',
+      series: [{ name: 'Observed', color: dash.colors[0], values: rows.map((r) => gp.num(r.games_pct)) },
+        { name: 'Chance', color: dash.colors[1], values: rows.map((r) => gp.num(r.chance_pct)) }],
+    });
+  });
+
+  // Gap between test and the balanced training reference, in standard errors.
+  dash.draw('z', (el) => {
+    const rows = gp.rows('shift');
+    if (!rows) return dashOut(el);
+    el.replaceChildren();
+    const W = Math.max(240, el.clientWidth), rh = 40, top = 22, H = top + rows.length * rh + 26;
+    const svg = gp.svg(el, W, H, 'Gap between the test mean and the level-balanced training mean for each statistic, in standard errors');
+    const zmax = Math.max(4, Math.ceil(d3.max(rows, (r) => Math.abs(gp.num(r.z)))));
+    const pad = gp.textW(svg, '+0.0', 'gp-val') + 10;
+    const x = d3.scaleLinear().domain([-zmax, zmax]).range([pad, W - pad]);
+    const g = svg.append('g');
+    const tks = d3.range(-zmax, zmax + 1).filter((t) => t % 2 === 0);
+    tks.forEach((t) => {
+      g.append('line').attr('class', t === 0 ? 'gp-axis' : Math.abs(t) === 2 ? 'gp-ref' : 'gp-grid').attr('x1', x(t)).attr('x2', x(t)).attr('y1', top - 4).attr('y2', H - 24);
+      g.append('text').attr('class', 'gp-tick').attr('x', x(t)).attr('y', H - 8).attr('text-anchor', 'middle').text((t > 0 ? '+' : '') + t);
+    });
+    const tip = gp.tip(el);
+    rows.forEach((r, i) => {
+      const z = gp.num(r.z), y = top + i * rh, big = Math.abs(z) >= 2;
+      g.append('text').attr('class', 'gp-lab').attr('x', 0).attr('y', y + 12).text(String(r.label));
+      const x0 = x(0), x1 = x(z), by = y + 19, bh = 10, rr = Math.min(4, Math.abs(x1 - x0));
+      const dir = z >= 0 ? 1 : -1;
+      g.append('path').style('fill', big ? dash.colors[0] : 'var(--cds-chart-muted)')
+        .attr('d', 'M' + x0 + ',' + by + 'H' + (x1 - dir * rr) + 'Q' + x1 + ',' + by + ' ' + x1 + ',' + (by + rr) + 'V' + (by + bh - rr) + 'Q' + x1 + ',' + (by + bh) + ' ' + (x1 - dir * rr) + ',' + (by + bh) + 'H' + x0 + 'Z');
+      g.append('text').attr('class', 'gp-val').attr('x', x1 + dir * 5).attr('y', by + bh / 2).attr('dy', '0.32em').attr('text-anchor', z >= 0 ? 'start' : 'end').text((z > 0 ? '+' : '') + r.z);
+      const u = r.unit === '%' ? '%' : ' ' + r.unit;
+      g.append('rect').attr('x', 0).attr('y', y).attr('width', W).attr('height', rh).attr('fill', 'transparent')
+        .on('pointermove', (ev) => tip.show(String(r.label), [
+          { value: r.test_mean + u, name: 'test mean, ± ' + r.test_se },
+          { value: r.train_balanced + u, name: 'training, level-balanced' },
+          { value: r.level_min + ' to ' + r.level_max, name: 'range of level means' },
+          { value: (z > 0 ? '+' : '') + r.z, name: 'standard errors' }], ev))
+        .on('pointerleave', () => tip.hide());
+    });
+  });
+
+  // Handicap tags per level, all training and test.
+  dash.draw('hd', (el) => {
+    const d = gp.rows('handicap');
+    if (!d) return dashOut(el);
+    el.replaceChildren();
+    const rows = d.slice().sort((a, b) => gp.num(a.order) - gp.num(b.order));
+    const W = Math.max(240, el.clientWidth), rh = 28, top = 6;
+    const extra = (i) => (i >= 10 ? 14 : 0);
+    const H = top + rows.length * rh + 14 + 28;
+    const svg = gp.svg(el, W, H, 'Share of games tagged HD[1] and HD[2] or more, per level, for all training and for test');
+    const ml = d3.max(rows, (r) => gp.textW(svg, String(r.group), 'gp-lab')) + 10;
+    const lab = (r) => r.hd1_pct + ' + ' + r.hd2plus_pct;
+    const mr = d3.max(rows, (r) => gp.textW(svg, lab(r), 'gp-val')) + 10;
+    const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => gp.num(r.hd1_pct) + gp.num(r.hd2plus_pct))]).nice(4).range([ml, W - mr]);
+    const g = svg.append('g');
+    x.ticks(4).forEach((t) => {
+      g.append('line').attr('class', t === 0 ? 'gp-axis' : 'gp-grid').attr('x1', x(t)).attr('x2', x(t)).attr('y1', top).attr('y2', H - 26);
+      g.append('text').attr('class', 'gp-tick').attr('x', x(t)).attr('y', H - 8).attr('text-anchor', 'middle').text(t + '%');
+    });
+    const tip = gp.tip(el);
+    rows.forEach((r, i) => {
+      const y = top + i * rh + extra(i), a = gp.num(r.hd1_pct), b = gp.num(r.hd2plus_pct), bh = 14, by = y + (rh - bh) / 2;
+      g.append('text').attr('class', 'gp-lab').attr('x', ml - 10).attr('y', y + rh / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(String(r.group));
+      const xa = x(a), xb = x(a + b), gapPx = b > 0 ? 2 : 0;
+      const seg = (xl, xr, color, round) => {
+        const w = Math.max(0, xr - xl);
+        if (w <= 0) return;
+        const rr = round ? Math.min(4, w) : 0;
+        g.append('path').style('fill', color).attr('d', 'M' + xl + ',' + by + 'H' + (xr - rr) + 'Q' + xr + ',' + by + ' ' + xr + ',' + (by + rr) + 'V' + (by + bh - rr) + 'Q' + xr + ',' + (by + bh) + ' ' + (xr - rr) + ',' + (by + bh) + 'H' + xl + 'Z');
+      };
+      seg(x(0), xa, dash.colors[0], b <= 0);
+      seg(xa + gapPx, xb, dash.colors[1], true);
+      g.append('text').attr('class', 'gp-val').attr('x', Math.max(xa, xb) + 6).attr('y', y + rh / 2).attr('dy', '0.32em').text(lab(r));
+      g.append('rect').attr('x', 0).attr('y', y).attr('width', W).attr('height', rh).attr('fill', 'transparent')
+        .on('pointermove', (ev) => tip.show(String(r.group), [
+          { value: r.hd0_pct + '%', name: 'HD[0]' },
+          { color: dash.colors[0], value: r.hd1_pct + '%', name: 'HD[1]' },
+          { color: dash.colors[1], value: r.hd2plus_pct + '%', name: 'HD[2] or more' }], ev))
+        .on('pointerleave', () => tip.hide());
+    });
+  });
+})();
+</script>

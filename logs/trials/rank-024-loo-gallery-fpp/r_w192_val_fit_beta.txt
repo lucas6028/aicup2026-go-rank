@@ -1,0 +1,16 @@
+[     1s] config(s) ['val'] stage fit_beta | pool B [726607] | tag '_r_w192' fit 'r_w192' runs [['sid_val_w192']]
+GUARD ok: val: all 6452 classes are gallery players
+[     2s] held-out identity queries 28045; true player among the encoder top-50: 0.8039; score sd encoder 1.189 NB 20.596
+[     2s]   beta  0.0000 (= 0.00 x sd ratio): top-1 0.3976  mean log p(true player | candidates) -2.1016
+[     2s]   beta  0.0058 (= 0.10 x sd ratio): top-1 0.4061  mean log p(true player | candidates) -2.0395
+[     2s]   beta  0.0115 (= 0.20 x sd ratio): top-1 0.4137  mean log p(true player | candidates) -1.9886
+[     2s]   beta  0.0202 (= 0.35 x sd ratio): top-1 0.4208  mean log p(true player | candidates) -1.9307
+[     2s]   beta  0.0289 (= 0.50 x sd ratio): top-1 0.4259  mean log p(true player | candidates) -1.8920
+[     2s]   beta  0.0433 (= 0.75 x sd ratio): top-1 0.4339  mean log p(true player | candidates) -1.8628
+[     3s]   beta  0.0577 (= 1.00 x sd ratio): top-1 0.4347  mean log p(true player | candidates) -1.8697
+[     3s]   beta  0.0866 (= 1.50 x sd ratio): top-1 0.4291  mean log p(true player | candidates) -1.9154
+[     3s]   beta  0.1443 (= 2.50 x sd ratio): top-1 0.4050  mean log p(true player | candidates) -2.0579
+[     3s]   NB alone inside the candidate list: top-1 0.2744
+[     3s] beta chosen 0.043282810329675875
+[     3s] updated logs\trials\rank-024-loo-gallery-fpp\fit_r_w192.json ['beta', 'beta_grid']
+[     3s] done

@@ -1,0 +1,7 @@
+TEST (label-free) | A = e2dp | weights (0.5512, 0.7912) | lambda-hat 1.00 | log-likelihood minus lam=0 over [0.0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0]: [0.0, 3.61, 6.14, 7.5, 7.62, 6.43, 3.86, -0.13, -5.59]
+   public half alone: lambda-hat 1.00, profile [0.0, 2.0, 3.5, 4.45, 4.82, 4.57, 3.65, 2.03, -0.32]
+   private half alone: lambda-hat 0.75, profile [0.0, 1.62, 2.64, 3.04, 2.79, 1.86, 0.21, -2.16, -5.27]
+   wrote logs\trials\rank-031-sym-encoder\candidates\candidate_regress_e2dp.csv | sha256 f64bc4a248f6274c
+      answers per level D..6D [84, 84, 96, 115, 52, 77, 79, 74, 69, 70] | differs from S019 on 0 public / 0 private questions (0 by more than one level) | by size [0, 0, 0, 0]
+   wrote logs\trials\rank-031-sym-encoder\candidates\candidate_regress_e2dp_noprior.csv | sha256 caa817cb34c747dc
+      answers per level D..6D [81, 91, 96, 96, 68, 78, 78, 75, 67, 70] | differs from S019 on 16 public / 16 private questions (2 by more than one level) | by size [14, 8, 4, 6]

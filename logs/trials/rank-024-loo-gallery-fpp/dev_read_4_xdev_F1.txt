@@ -1,0 +1,9 @@
+SET dev, draws 0-7, 380 questions per draw, 507 players
+  stack alone            expscore 0.6774 +- 0.0102 | balanced 0.6797 | CE 1.0941 | n=5/10/15/20: 0.619 / 0.671 / 0.698 / 0.724
+reference data/oppid/xdev/LL_dev.npz: expscore 0.7537
+data/oppid/xdev/LL_dev_e2.npz+data/oppid/xdev/LLb2_e2_dev.npz
+  stack x A              expscore 0.7558 +- 0.0099 | balanced 0.7597 | CE 0.9161 | n=5/10/15/20: 0.695 / 0.748 / 0.780 / 0.804
+  stack x A x B          expscore 0.7705 +- 0.0097 | balanced 0.7725 | CE 0.8945 | n=5/10/15/20: 0.719 / 0.764 / 0.792 / 0.812
+  A alone                expscore 0.7326 +- 0.0106 | balanced 0.7352 | CE 0.9874 | n=5/10/15/20: 0.676 / 0.722 / 0.772 / 0.778
+  B alone                expscore 0.5860 +- 0.0130 | balanced 0.6099 | CE 1.8360 | n=5/10/15/20: 0.540 / 0.585 / 0.629 / 0.607
+  paired difference to the reference: +0.0168 +- 0.0041 (player bootstrap); better on 0.054 of questions, worse on 0.026

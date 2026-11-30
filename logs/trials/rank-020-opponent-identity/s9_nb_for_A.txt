@@ -1,0 +1,12 @@
+﻿[   826s] profiles B 332377 games
+[  1069s] scored val B 13923
+[  1165s] scored calib B 6212
+[  1280s] scored dev B 7549
+[  1359s] scored test B 5180
+[  2065s] profiles W 337667 games
+[  2283s] scored val W 14122
+[  2371s] scored calib W 5278
+[  2477s] scored dev W 6536
+[  2559s] scored test W 4820
+identity top-1 of NB alone on the held-out games: 0.2148
+[  2607s] saved

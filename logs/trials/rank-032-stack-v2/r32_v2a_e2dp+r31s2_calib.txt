@@ -1,0 +1,6 @@
+SET calib | stack frozen x A e2dp        | weights (stack, A) from dev = (0.515, 0.746) | C6 score 0.7754 +- 0.0102 | CE 0.7843 | n=5/10/15/20: 0.693 / 0.776 / 0.795 / 0.837 | stack alone 0.6749 | lam [0.0]
+SET calib | stack frozen x A e2dp+r31s2  | weights (stack, A) from dev = (0.501, 0.761) | C6 score 0.7792 +- 0.0101 | CE 0.7772 | n=5/10/15/20: 0.699 / 0.779 / 0.798 / 0.840 | stack alone 0.6749 | lam [0.0]
+SET calib | stack v2a    x A e2dp+r31s2  | weights (stack, A) from dev = (0.513, 0.767) | C6 score 0.7812 +- 0.0101 | CE 0.7753 | n=5/10/15/20: 0.703 / 0.781 / 0.798 / 0.843 | stack alone 0.6802 | lam [0.0]
+paired (frozen x e2dp+r31s2) - (frozen x e2dp): +0.0038 +- 0.0021 (better on 0.019 of questions, worse on 0.014)
+paired (v2a x e2dp+r31s2) - (frozen x e2dp): +0.0059 +- 0.0023 (better on 0.023 of questions, worse on 0.014)
+paired (v2a x e2dp+r31s2) - (frozen x e2dp+r31s2) [the stack step alone]: +0.0021 +- 0.0014

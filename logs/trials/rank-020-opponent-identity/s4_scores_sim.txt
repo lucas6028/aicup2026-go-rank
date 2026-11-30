@@ -1,0 +1,9 @@
+﻿python.exe : C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-020-opponent-identity\s4_scores.py:
+52: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+At line:1 char:526
++ ... g" -Tail 3; & "C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\pyt ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\ttsh1\...e keyword-only.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  elig = cnt[cnt.max(1) >= 20]

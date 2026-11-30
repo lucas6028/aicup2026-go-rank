@@ -1,0 +1,125 @@
+[     6s] config(s) ['val'] stage enc | pool B [726607] | tag '_r1' fit 'r1' runs [['run1']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val/dev: all 14085 query games belong to part dev, none to a gallery player
+GUARD ok: val/calib: all 11490 query games belong to part calib, none to a gallery player
+GUARD ok: val enc val: the held-out games belong to gallery players
+GUARD ok: val enc_lab_dev: every candidate is a gallery player
+[    20s] wrote data\oppid\val\enc_lab_dev_r1.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+GUARD ok: val enc_lab_calib: every candidate is a gallery player
+[    22s] wrote data\oppid\val\enc_lab_calib_r1.npz {'rows': (11490,), 'idx': (11490, 50), 'val': (11490, 50)}
+GUARD ok: val enc_lab_poolB: every candidate is a gallery player
+GUARD ok: val enc_lab_poolB: rows are exactly pool B (726607 games of gallery players)
+GUARD ok: val enc_lab_poolB: no side has its own owner as a candidate
+[    79s] wrote data\oppid\val\enc_lab_poolB_r1.npz {'rows': (726607,), 'idx': (726607, 12), 'val': (726607, 12)}
+GUARD ok: val enc_lab_val: every candidate is a gallery player
+[    85s] wrote data\oppid\val\enc_lab_val_r1.npz {'rows': (28045,), 'idx': (28045, 50), 'val': (28045, 50)}
+[    85s] done
+[     6s] config(s) ['val'] stage fit_beta | pool B [726607] | tag '_r1' fit 'r1' runs [['run1']]
+GUARD ok: val: all 6452 classes are gallery players
+[     8s] held-out identity queries 28045; true player among the encoder top-50: 0.8014; score sd encoder 1.182 NB 20.513
+[     9s]   beta  0.0000 (= 0.00 x sd ratio): top-1 0.3881  mean log p(true player | candidates) -2.1415
+[     9s]   beta  0.0058 (= 0.10 x sd ratio): top-1 0.3981  mean log p(true player | candidates) -2.0774
+[    10s]   beta  0.0115 (= 0.20 x sd ratio): top-1 0.4063  mean log p(true player | candidates) -2.0247
+[    10s]   beta  0.0202 (= 0.35 x sd ratio): top-1 0.4160  mean log p(true player | candidates) -1.9642
+[    11s]   beta  0.0288 (= 0.50 x sd ratio): top-1 0.4215  mean log p(true player | candidates) -1.9232
+[    12s]   beta  0.0432 (= 0.75 x sd ratio): top-1 0.4274  mean log p(true player | candidates) -1.8908
+[    12s]   beta  0.0576 (= 1.00 x sd ratio): top-1 0.4276  mean log p(true player | candidates) -1.8950
+[    13s]   beta  0.0864 (= 1.50 x sd ratio): top-1 0.4229  mean log p(true player | candidates) -1.9383
+[    13s]   beta  0.1440 (= 2.50 x sd ratio): top-1 0.3994  mean log p(true player | candidates) -2.0770
+[    13s]   NB alone inside the candidate list: top-1 0.2741
+[    13s] beta chosen 0.04320382969736632
+[    13s] updated logs\trials\rank-024-loo-gallery-fpp\fit_r1.json ['beta', 'beta_grid']
+[    13s] done
+[     6s] config(s) ['val'] stage fit_idc | pool B [726607] | tag '_r1' fit 'r1' runs [['run1']]
+GUARD ok: val: all 6452 classes are gallery players
+[    35s] identity queries 28045 (true player among the 50 candidates: 0.801); F_IN = 0.8
+[    35s] held-out half of the players, true player present: mean log p(truth) -2.0287 | top-1 0.4193 | mean top p 0.385 | share top p > 0.5: 0.305, > 0.9: 0.119
+[    35s]    reliability (top p bin: share of queries, accuracy): [0.0,0.2) 0.405/0.14  [0.2,0.4) 0.229/0.33  [0.4,0.6) 0.113/0.55  [0.6,0.8) 0.083/0.76  [0.8,0.9) 0.087/0.92  [0.9,1.0) 0.082/0.99
+[    53s] candidate weights: enc +0.594, nb +0.398, enc - best enc +0.625, nb - best nb +0.540, enc first +0.065, nb first +0.291, both first +0.383, log games +0.009
+[    53s] nobody weights:    const +2.275, best enc +0.031, best nb +0.142, enc gap 1-2 -0.394, nb gap 1-2 -0.513, agree +0.435
+[    53s] updated logs\trials\rank-024-loo-gallery-fpp\fit_r1.json ['f_in', 'idc_heldout_half', 'norm', 'v', 'w']
+[    53s] done
+[     6s] config(s) ['val'] stage ens | pool B [726607] | tag '_r1' fit 'r1' runs [['run1']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val ens_lab_dev: every candidate is a gallery player
+[    20s] wrote data\oppid\val\ens_lab_dev_r1.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+GUARD ok: val ens_lab_calib: every candidate is a gallery player
+[    22s] wrote data\oppid\val\ens_lab_calib_r1.npz {'rows': (11490,), 'idx': (11490, 50), 'val': (11490, 50)}
+GUARD ok: val ens_lab_poolB: every candidate is a gallery player
+GUARD ok: val ens_lab_poolB: rows are exactly pool B (726607 games of gallery players)
+GUARD ok: val ens_lab_poolB: no side has its own owner as a candidate
+[    51s] wrote data\oppid\val\ens_lab_poolB_r1.npz {'rows': (726607,), 'idx': (726607, 12), 'val': (726607, 12)}
+[    51s] done
+[     6s] config(s) ['val'] stage idc | pool B [726607] | tag '_r1' fit 'r1' runs [['run1']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val: the encoder trained on gallery players only (670044 games)
+GUARD ok: val idc_lab_dev: every candidate is a gallery player
+[     8s] wrote data\oppid\val\idc_lab_dev_r1.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+[     8s] val idc dev: 14085 sides | mean P(nobody) 0.344 | share top p > 0.5: 0.237, > 0.9: 0.085 (label-free)
+GUARD ok: val idc_lab_calib: every candidate is a gallery player
+[     9s] wrote data\oppid\val\idc_lab_calib_r1.npz {'rows': (11490,), 'idx': (11490, 50), 'val': (11490, 50)}
+[     9s] val idc calib: 11490 sides | mean P(nobody) 0.339 | share top p > 0.5: 0.248, > 0.9: 0.094 (label-free)
+[     9s] done
+[     6s] config(s) ['val'] stage fit_a | pool B [726607] | tag '_r1' fit 'r1' runs [['run1']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val idc_lab_calib (as read by fit_a): every candidate is a gallery player
+[    18s] stack alone on calib (draws 0-7): CE 1.0853
+[    18s]   A: a 0.50 c0 -1.0: mean p_none 0.096 share top p > 0.5 0.152 | A alone CE 1.1716 | stack x A CE 1.1139
+[    18s]   A: a 0.50 c0 +0.0: mean p_none 0.222 share top p > 0.5 0.125 | A alone CE 1.0948 | stack x A CE 1.0350
+[    18s]   A: a 0.50 c0 +1.0: mean p_none 0.431 share top p > 0.5 0.082 | A alone CE 1.0423 | stack x A CE 0.9616
+[    18s]   A: a 0.50 c0 +2.0: mean p_none 0.666 share top p > 0.5 0.035 | A alone CE 1.0736 | stack x A CE 0.9231
+[    18s]   A: a 0.50 c0 +3.0: mean p_none 0.839 share top p > 0.5 0.009 | A alone CE 1.2584 | stack x A CE 0.9351
+[    18s]   A: a 0.50 c0 +4.0: mean p_none 0.932 share top p > 0.5 0.001 | A alone CE 1.5950 | stack x A CE 0.9809
+[    18s]   A: a 0.50 c0 +5.5: mean p_none 0.984 share top p > 0.5 0.000 | A alone CE 2.0561 | stack x A CE 1.0456
+[    18s]   A: a 0.75 c0 -1.0: mean p_none 0.145 share top p > 0.5 0.257 | A alone CE 1.1197 | stack x A CE 1.0720
+[    18s]   A: a 0.75 c0 +0.0: mean p_none 0.305 share top p > 0.5 0.204 | A alone CE 1.0433 | stack x A CE 0.9882
+[    19s]   A: a 0.75 c0 +1.0: mean p_none 0.522 share top p > 0.5 0.140 | A alone CE 1.0070 | stack x A CE 0.9227
+[    19s]   A: a 0.75 c0 +2.0: mean p_none 0.724 share top p > 0.5 0.085 | A alone CE 1.0593 | stack x A CE 0.8966
+[    19s]   A: a 0.75 c0 +3.0: mean p_none 0.859 share top p > 0.5 0.041 | A alone CE 1.2361 | stack x A CE 0.9117
+[    19s]   A: a 0.75 c0 +4.0: mean p_none 0.933 share top p > 0.5 0.017 | A alone CE 1.5179 | stack x A CE 0.9523
+[    19s]   A: a 0.75 c0 +5.5: mean p_none 0.981 share top p > 0.5 0.002 | A alone CE 1.9420 | stack x A CE 1.0180
+[    19s]   A: a 1.00 c0 -1.0: mean p_none 0.204 share top p > 0.5 0.339 | A alone CE 1.1087 | stack x A CE 1.0546
+[    19s]   A: a 1.00 c0 +0.0: mean p_none 0.383 share top p > 0.5 0.261 | A alone CE 1.0335 | stack x A CE 0.9680
+[    19s]   A: a 1.00 c0 +1.0: mean p_none 0.585 share top p > 0.5 0.181 | A alone CE 1.0100 | stack x A CE 0.9091
+[    19s]   A: a 1.00 c0 +2.0: mean p_none 0.750 share top p > 0.5 0.121 | A alone CE 1.0696 | stack x A CE 0.8889
+[    19s]   A: a 1.00 c0 +3.0: mean p_none 0.858 share top p > 0.5 0.075 | A alone CE 1.2209 | stack x A CE 0.9013
+[    20s]   A: a 1.00 c0 +4.0: mean p_none 0.921 share top p > 0.5 0.042 | A alone CE 1.4388 | stack x A CE 0.9331
+[    20s]   A: a 1.00 c0 +5.5: mean p_none 0.969 share top p > 0.5 0.015 | A alone CE 1.7892 | stack x A CE 0.9897
+[    20s]   A: a 1.50 c0 -1.0: mean p_none 0.327 share top p > 0.5 0.417 | A alone CE 1.1251 | stack x A CE 1.0422
+[    20s]   A: a 1.50 c0 +0.0: mean p_none 0.497 share top p > 0.5 0.317 | A alone CE 1.0585 | stack x A CE 0.9588
+[    20s]   A: a 1.50 c0 +1.0: mean p_none 0.648 share top p > 0.5 0.231 | A alone CE 1.0495 | stack x A CE 0.9100
+[    20s]   A: a 1.50 c0 +2.0: mean p_none 0.761 share top p > 0.5 0.168 | A alone CE 1.1015 | stack x A CE 0.8930
+[    20s]   A: a 1.50 c0 +3.0: mean p_none 0.838 share top p > 0.5 0.123 | A alone CE 1.2011 | stack x A CE 0.8973
+[    20s]   A: a 1.50 c0 +4.0: mean p_none 0.888 share top p > 0.5 0.089 | A alone CE 1.3326 | stack x A CE 0.9144
+[    20s]   A: a 1.50 c0 +5.5: mean p_none 0.936 share top p > 0.5 0.053 | A alone CE 1.5573 | stack x A CE 0.9519
+[    20s]   A: a 2.00 c0 -1.0: mean p_none 0.421 share top p > 0.5 0.436 | A alone CE 1.1556 | stack x A CE 1.0412
+[    20s]   A: a 2.00 c0 +0.0: mean p_none 0.557 share top p > 0.5 0.337 | A alone CE 1.0998 | stack x A CE 0.9662
+[    21s]   A: a 2.00 c0 +1.0: mean p_none 0.670 share top p > 0.5 0.260 | A alone CE 1.0943 | stack x A CE 0.9239
+[    21s]   A: a 2.00 c0 +2.0: mean p_none 0.755 share top p > 0.5 0.200 | A alone CE 1.1307 | stack x A CE 0.9066
+[    21s]   A: a 2.00 c0 +3.0: mean p_none 0.816 share top p > 0.5 0.156 | A alone CE 1.1947 | stack x A CE 0.9039
+[    21s]   A: a 2.00 c0 +4.0: mean p_none 0.860 share top p > 0.5 0.123 | A alone CE 1.2777 | stack x A CE 0.9102
+[    21s]   A: a 2.00 c0 +5.5: mean p_none 0.905 share top p > 0.5 0.086 | A alone CE 1.4295 | stack x A CE 0.9320
+[    21s]   A: a 3.00 c0 -1.0: mean p_none 0.517 share top p > 0.5 0.428 | A alone CE 1.2234 | stack x A CE 1.0594
+[    21s]   A: a 3.00 c0 +0.0: mean p_none 0.604 share top p > 0.5 0.350 | A alone CE 1.1791 | stack x A CE 0.9968
+[    21s]   A: a 3.00 c0 +1.0: mean p_none 0.677 share top p > 0.5 0.290 | A alone CE 1.1673 | stack x A CE 0.9588
+[    21s]   A: a 3.00 c0 +2.0: mean p_none 0.735 share top p > 0.5 0.241 | A alone CE 1.1801 | stack x A CE 0.9389
+[    21s]   A: a 3.00 c0 +3.0: mean p_none 0.781 share top p > 0.5 0.201 | A alone CE 1.2072 | stack x A CE 0.9284
+[    22s]   A: a 3.00 c0 +4.0: mean p_none 0.818 share top p > 0.5 0.170 | A alone CE 1.2436 | stack x A CE 0.9229
+[    22s]   A: a 3.00 c0 +5.5: mean p_none 0.859 share top p > 0.5 0.133 | A alone CE 1.3164 | stack x A CE 0.9235
+[    29s] A chosen: a 1.0 c0 2.0 | calib CE stack x A 0.8889 | stack x A x B(rank-020 B on these candidates) 0.8827
+[    29s] updated logs\trials\rank-024-loo-gallery-fpp\fit_r1.json ['a', 'a_grid', 'c0', 'ce_calib_stack', 'ce_calib_stack_A', 'ce_calib_stack_A_B']
+[    29s] done
+[     6s] config(s) ['val'] stage evid | pool B [726607] | tag '_r1' fit 'r1' runs [['run1']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val ens_lab_poolB (as read by evid): every candidate is a gallery player
+GUARD ok: val ens_lab_poolB (as read by evid): rows are exactly pool B (726607 games of gallery players)
+GUARD ok: val ens_lab_poolB (as read by evid): no side has its own owner as a candidate
+GUARD ok: val idc_lab_dev (as read by evid): every candidate is a gallery player
+GUARD ok: val nbq_q_dev: rows are exactly pool B
+[    16s] wrote data\oppid\val\LL_dev_r1.npz {'LLa': (8, 380, 10), 'LLb': (8, 380, 10)}
+[    16s] val evid dev (label-free): mean P(nobody) 0.759 | share of opponent sides with top p > 0.5: 0.108 | B: expected matched sides per question 0.80, confident 0.05
+GUARD ok: val idc_lab_calib (as read by evid): every candidate is a gallery player
+GUARD ok: val nbq_q_calib: rows are exactly pool B
+[    34s] wrote data\oppid\val\LL_calib_r1.npz {'LLa': (8, 400, 10), 'LLb': (8, 400, 10)}
+[    34s] val evid calib (label-free): mean P(nobody) 0.750 | share of opponent sides with top p > 0.5: 0.121 | B: expected matched sides per question 0.81, confident 0.04
+[    34s] done

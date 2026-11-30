@@ -1,0 +1,20 @@
+=== score.py d20dry [2026-11-16 14:07:12] PIPELINE DRY RUN, FAKE member (copy of the 10x128 features): not a result
+SET dev, draws 0-7, 380 questions per draw, 507 players
+  frozen oof_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz | d20dry oof_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8__d20dry.npz | A data\oppid\xdev\LL_dev_e2dp.npz
+  frozen  stack alone      expscore 0.6774 +- 0.0102 | balanced 0.6797 | CE 1.0941 | n=5/10/15/20: 0.619 / 0.671 / 0.698 / 0.724
+  d20dry  stack alone      expscore 0.6766 +- 0.0102 | balanced 0.6759 | CE 1.0955 | n=5/10/15/20: 0.617 / 0.669 / 0.697 / 0.728
+  paired d20dry - frozen (stack alone): -0.0008 +- 0.0026 (player bootstrap); better on 0.025, worse on 0.028 of questions; answer changed on 0.055; CE +0.0013
+  frozen  stack x A        expscore 0.7754 +- 0.0095 | balanced 0.7770 | CE 0.8745 | n=5/10/15/20: 0.701 / 0.777 / 0.809 / 0.818
+  d20dry  stack x A        expscore 0.7743 +- 0.0095 | balanced 0.7763 | CE 0.8715 | n=5/10/15/20: 0.702 / 0.776 / 0.810 / 0.815
+  paired d20dry - frozen (stack x A): -0.0011 +- 0.0017 (player bootstrap); better on 0.011, worse on 0.013 of questions; answer changed on 0.025; CE -0.0029
+SET calib, draws 0-7, 400 questions per draw, 400 players
+  frozen stack_dev2calib.npz | d20dry stack_dev2calib_d20dry.npz | A data\oppid\val\LL_calib_e2dp.npz
+  frozen  stack alone      expscore 0.6749 +- 0.0111 | balanced 0.6722 | CE 1.0853 | n=5/10/15/20: 0.614 / 0.669 / 0.698 / 0.718
+  d20dry  stack alone      expscore 0.6756 +- 0.0110 | balanced 0.6761 | CE 1.0838 | n=5/10/15/20: 0.617 / 0.667 / 0.701 / 0.717
+  paired d20dry - frozen (stack alone): +0.0008 +- 0.0019 (player bootstrap); better on 0.018, worse on 0.016 of questions; answer changed on 0.034; CE -0.0014
+  frozen  stack x A        expscore 0.7733 +- 0.0100 | balanced 0.7730 | CE 0.8191 | n=5/10/15/20: 0.690 / 0.774 / 0.792 / 0.837
+  d20dry  stack x A        expscore 0.7730 +- 0.0100 | balanced 0.7721 | CE 0.8199 | n=5/10/15/20: 0.683 / 0.777 / 0.794 / 0.837
+  paired d20dry - frozen (stack x A): -0.0003 +- 0.0014 (player bootstrap); better on 0.007, worse on 0.008 of questions; answer changed on 0.016; CE +0.0008
+PASS TEST (pre-registered): stack x A paired gain on dev -0.0011 >= 1 paired SE 0.0017: False; calib paired gain -0.0003 > 0: False -> FAIL (S018 stays)
+frozen reference (must be dev 0.6774 / 0.7754, calib 0.6749 / 0.7733): dev 0.6774 / 0.7754, calib 0.6749 / 0.7733 -> MATCH
+--- score: exit 0, 20 s [2026-11-16 14:07:32]

@@ -1,0 +1,4 @@
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-024-loo-gallery-fpp\candidates\candidate_20261114_e2p_A.csv | sha256 40b3995a06dbded2
+answers per level (D..6D): [85, 90, 92, 98, 68, 75, 75, 75, 71, 71] | self-estimated expected score 0.8340
+vs candidate_20261114_e2_legacyB.csv: differs on 32 public / 25 private questions; by one level 57, by more 0
+vs candidate_20261114_allgal_legacy_check.csv: differs on 31 public / 29 private questions; by one level 60, by more 0

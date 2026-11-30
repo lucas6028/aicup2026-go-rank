@@ -1,0 +1,18 @@
+{
+  "id": "haoping6028/aicup2026-go-rank-extract",
+  "title": "aicup2026-go-rank-extract",
+  "code_file": "aicup2026-go-rank-extract.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "haoping6028/aicup2026-go-src"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

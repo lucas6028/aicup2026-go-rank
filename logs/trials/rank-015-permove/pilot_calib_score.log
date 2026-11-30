@@ -1,0 +1,23 @@
+calibration pool: 400 players, games per player min 20 / median 30 (HD<=1, <= 30)
+calib fit gen  a=0.2982 c=0 ce=2.0034 | in-sample calib questions: balanced 0.3250 expscore 0.3241 argmax 0.3182
+calib fit disc a=0 c=0.02246 ce=1.6334 | in-sample calib questions: balanced 0.4722 expscore 0.4741 argmax 0.4689
+calib fit both a=0.06822 c=0.02139 ce=1.6292 | in-sample calib questions: balanced 0.4735 expscore 0.4756 argmax 0.4704
+wrote data/preds/permove/pilot\pilot_dev.npz 14091 games
+[pilot gen, agg=sumlogp] split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.3462 +/- 0.0108 (player-bootstrap SE)   draw0 0.3185   exact 0.2271
+  secondary expscore 0.3471 +/- 0.0105 (player-bootstrap SE)   draw0 0.3047   exact 0.2232
+  secondary argmax   0.3368 +/- 0.0101 (player-bootstrap SE)   draw0 0.3064   exact 0.2254
+  per-level (balanced): D 0.628  C 0.444  B 0.318  A 0.269  1D 0.252  2D 0.252  3D 0.263  4D 0.237  5D 0.368  6D 0.432
+[pilot disc, agg=sumlogp] split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.4758 +/- 0.0101 (player-bootstrap SE)   draw0 0.4779   exact 0.3254
+  secondary expscore 0.4752 +/- 0.0105 (player-bootstrap SE)   draw0 0.4820   exact 0.3148
+  secondary argmax   0.4753 +/- 0.0103 (player-bootstrap SE)   draw0 0.4753   exact 0.3267
+  per-level (balanced): D 0.693  C 0.559  B 0.496  A 0.395  1D 0.378  2D 0.344  3D 0.394  4D 0.376  5D 0.512  6D 0.612
+[pilot both, agg=sumlogp] split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.4784 +/- 0.0100 (player-bootstrap SE)   draw0 0.4818   exact 0.3275
+  secondary expscore 0.4769 +/- 0.0105 (player-bootstrap SE)   draw0 0.4833   exact 0.3162
+  secondary argmax   0.4769 +/- 0.0102 (player-bootstrap SE)   draw0 0.4938   exact 0.3282
+  per-level (balanced): D 0.712  C 0.566  B 0.505  A 0.400  1D 0.379  2D 0.348  3D 0.391  4D 0.361  5D 0.502  6D 0.620
+curve pilot gen (balanced / expscore): n=5 0.3146/0.3146  n=10 0.3458/0.3463  n=15 0.3655/0.3619  n=20 0.3733/0.3673
+curve pilot disc (balanced / expscore): n=5 0.4274/0.4258  n=10 0.4736/0.4740  n=15 0.4950/0.4946  n=20 0.5044/0.5027
+curve pilot both (balanced / expscore): n=5 0.4324/0.4302  n=10 0.4772/0.4778  n=15 0.4975/0.4967  n=20 0.5059/0.5048

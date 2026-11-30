@@ -1,0 +1,16 @@
+cnn_v2_dev.npz split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5943 +/- 0.0107 (player-bootstrap SE)   draw0 0.5929   exact 0.4409
+  secondary expscore 0.5816 +/- 0.0116 (player-bootstrap SE)   draw0 0.5743   exact 0.4152
+  secondary argmax   0.5855 +/- 0.0107 (player-bootstrap SE)   draw0 0.6045   exact 0.4394
+  per-level (balanced): D 0.822  C 0.681  B 0.631  A 0.545  1D 0.488  2D 0.420  3D 0.514  4D 0.517  5D 0.602  6D 0.723
+games-per-question curve (balanced +/- SE / expscore):
+  n= 5  0.5491 +/- 0.0082  /  0.5400   draw0 0.5253
+  n=10  0.5954 +/- 0.0104  /  0.5816   draw0 0.5693
+  n=15  0.6135 +/- 0.0117  /  0.5978   draw0 0.6045
+  n=20  0.6226 +/- 0.0130  /  0.6053   draw0 0.6240
+--- identity only (logp_sym0): cnn_v2_sym0_dev.npz
+cnn_v2_sym0_dev.npz split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5921 +/- 0.0105 (player-bootstrap SE)   draw0 0.5735   exact 0.4402
+  secondary expscore 0.5783 +/- 0.0112 (player-bootstrap SE)   draw0 0.5635   exact 0.4121
+  secondary argmax   0.5819 +/- 0.0107 (player-bootstrap SE)   draw0 0.5848   exact 0.4362
+  per-level (balanced): D 0.818  C 0.675  B 0.626  A 0.540  1D 0.498  2D 0.415  3D 0.510  4D 0.502  5D 0.610  6D 0.726

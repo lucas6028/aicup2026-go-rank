@@ -1,0 +1,10 @@
+  T = lambda a: torch.as_tensor(a)
+s = 0: turned back equals s = 0: True | planes differ before turning back: False
+s = 1: turned back equals s = 0: True | planes differ before turning back: True
+s = 2: turned back equals s = 0: True | planes differ before turning back: True
+s = 3: turned back equals s = 0: True | planes differ before turning back: True
+s = 4: turned back equals s = 0: True | planes differ before turning back: True
+s = 5: turned back equals s = 0: True | planes differ before turning back: True
+s = 6: turned back equals s = 0: True | planes differ before turning back: True
+s = 7: turned back equals s = 0: True | planes differ before turning back: True
+CHECK PASS

@@ -1,0 +1,4 @@
+11-19 22:51:57 embeddings of sid_xdev_w192_sym done; opponent-side CNN inference
+11-19 23:16:51 v2a stack refit (features, devcv, final, dev2calib, holdout file)
+11-19 23:29:35 v2a refit done
+11-19 23:29:35 back to the encoder chain (night4.sh)

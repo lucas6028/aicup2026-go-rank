@@ -1,0 +1,1 @@
+calib gate r31s1t: stack x A (1, 1) expected score 0.7726 (bar >= 0.7733), CE 0.8134 (bar <= 0.8141) -> FAIL

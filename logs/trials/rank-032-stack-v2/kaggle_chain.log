@@ -1,0 +1,142 @@
+2026-11-21 08:05:54 1. build
+staged C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-stage\aicup2026-go-permove-src and kaggle\permove\kernel-d20-s1\aicup2026-go-permove-d20-s1.py cfg {'mode': 'chain1', 'train_min': 620.0, 'guard_h': 11.3, 'infer_min_est': 90.0, 'infer_positions': 17000000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '512', '--ch', '128', '--blocks', '20', '--lr', '1e-3', '--eval-every-min', '20', '--ckpt-every-min', '30', '--mon-positions', '32768'], 'infer_args': [], 'schedule_min': 1160.0, 'eval_frac': 0.03, 'train_overhead_min': 5}
+chain2 inference split (positions): GPU0 11138605, GPU1 10939374
+staged C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-stage\aicup2026-go-permove-src and kaggle\permove\kernel-d20-s2\aicup2026-go-permove-d20-s2.py cfg {'mode': 'chain2', 'train_min': 480, 'guard_h': 11.3, 'infer_min_est': 90.0, 'infer_positions': 17000000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'force_gpus': 0, 'use_hd': 1, 'train_args': ['--batch', '512', '--ch', '128', '--blocks', '20', '--lr', '1e-3', '--eval-every-min', '20', '--ckpt-every-min', '30', '--mon-positions', '32768'], 'infer_args': [], 'schedule_min': 1160.0, 'eval_frac': 0.03, 'train_overhead_min': 5, 'infer_jobs': [{'name': 'dev', 'set': 'dev', 'pool': 'full', 'opp': 0, 'pos': 5866837, 'gpu': 1}, {'name': 'test', 'set': 'test', 'pool': 'full', 'opp': 0, 'pos': 1111124, 'gpu': 1}, {'name': 'holdout', 'set': 'holdout', 'pool': 'full', 'opp': 0, 'pos': 4859143, 'gpu': 0}, {'name': 'calib', 'set': 'calib', 'pool': 'full', 'opp': 0, 'pos': 4791529, 'gpu': 0}, {'name': 'dev', 'set': 'dev', 'pool': 'core', 'opp': 1, 'pos': 1574604, 'gpu': 1}, {'name': 'test', 'set': 'test', 'pool': 'full', 'opp': 1, 'pos': 1111027, 'gpu': 1}, {'name': 'calib', 'set': '@calib_pool_gids.txt', 'pool': 'full', 'opp': 1, 'pos': 1275782, 'gpu': 1}, {'name': 'holdout', 'set': 'holdout', 'pool': 'core', 'opp': 1, 'pos': 1487933, 'gpu': 0}]}
+2026-11-21 08:05:57 2. version the code dataset from /tmp/aicup2026-go-permove-stage/aicup2026-go-permove-src
+Installed 34 packages in 6.53s
+Starting upload for file bench.py
+  0%|          | 0.00/4.56k [00:00<?, ?B/s]100%|██████████| 4.56k/4.56k [00:00<00:00, 21.7kB/s]100%|██████████| 4.56k/4.56k [00:00<00:00, 4.73kB/s]
+Upload successful: bench.py (5KB)
+Starting upload for file board.py
+  0%|          | 0.00/4.66k [00:00<?, ?B/s]100%|██████████| 4.66k/4.66k [00:00<00:00, 38.6kB/s]100%|██████████| 4.66k/4.66k [00:00<00:00, 4.91kB/s]
+Upload successful: board.py (5KB)
+Starting upload for file calib.py
+  0%|          | 0.00/8.83k [00:00<?, ?B/s]100%|██████████| 8.83k/8.83k [00:00<00:00, 53.1kB/s]100%|██████████| 8.83k/8.83k [00:00<00:00, 9.64kB/s]
+Upload successful: calib.py (9KB)
+Starting upload for file calib_players.csv
+  0%|          | 0.00/9.78k [00:00<?, ?B/s]100%|██████████| 9.78k/9.78k [00:00<00:00, 63.8kB/s]100%|██████████| 9.78k/9.78k [00:00<00:00, 10.7kB/s]
+Upload successful: calib_players.csv (10KB)
+Starting upload for file calib_pool_gids.txt
+  0%|          | 0.00/88.5k [00:00<?, ?B/s] 18%|█▊        | 16.0k/88.5k [00:00<00:00, 136kB/s]100%|██████████| 88.5k/88.5k [00:01<00:00, 76.4kB/s]
+Upload successful: calib_pool_gids.txt (89KB)
+Starting upload for file check_board.py
+  0%|          | 0.00/4.51k [00:00<?, ?B/s]100%|██████████| 4.51k/4.51k [00:00<00:00, 34.6kB/s]100%|██████████| 4.51k/4.51k [00:00<00:00, 5.00kB/s]
+Upload successful: check_board.py (5KB)
+Starting upload for file check_outputs.py
+  0%|          | 0.00/3.95k [00:00<?, ?B/s]100%|██████████| 3.95k/3.95k [00:00<00:00, 21.2kB/s]100%|██████████| 3.95k/3.95k [00:00<00:00, 4.39kB/s]
+Upload successful: check_outputs.py (4KB)
+Starting upload for file data.py
+  0%|          | 0.00/6.31k [00:00<?, ?B/s]100%|██████████| 6.31k/6.31k [00:00<00:00, 52.6kB/s]100%|██████████| 6.31k/6.31k [00:00<00:00, 7.62kB/s]
+Upload successful: data.py (6KB)
+Starting upload for file evalkit.py
+  0%|          | 0.00/28.3k [00:00<?, ?B/s] 57%|█████▋    | 16.0k/28.3k [00:00<00:00, 95.3kB/s]100%|██████████| 28.3k/28.3k [00:00<00:00, 30.7kB/s]
+Upload successful: evalkit.py (28KB)
+Starting upload for file infer.py
+  0%|          | 0.00/8.34k [00:00<?, ?B/s]100%|██████████| 8.34k/8.34k [00:00<00:00, 53.3kB/s]100%|██████████| 8.34k/8.34k [00:00<00:00, 8.98kB/s]
+Upload successful: infer.py (8KB)
+Starting upload for file model.py
+  0%|          | 0.00/3.93k [00:00<?, ?B/s]100%|██████████| 3.93k/3.93k [00:00<00:00, 32.0kB/s]100%|██████████| 3.93k/3.93k [00:00<00:00, 4.68kB/s]
+Upload successful: model.py (4KB)
+Starting upload for file players_v2.csv
+  0%|          | 0.00/245k [00:00<?, ?B/s]  7%|▋         | 16.0k/245k [00:00<00:02, 112kB/s] 52%|█████▏    | 128k/245k [00:00<00:00, 521kB/s]  78%|███████▊  | 192k/245k [00:00<00:00, 518kB/s]100%|██████████| 245k/245k [00:01<00:00, 148kB/s]
+Upload successful: players_v2.csv (245KB)
+Starting upload for file pools_v2.csv
+  0%|          | 0.00/959k [00:00<?, ?B/s]  2%|▏         | 16.0k/959k [00:00<00:08, 112kB/s] 13%|█▎        | 128k/959k [00:00<00:01, 537kB/s]  20%|██        | 192k/959k [00:00<00:01, 520kB/s] 33%|███▎      | 320k/959k [00:00<00:00, 748kB/s] 42%|████▏     | 400k/959k [00:00<00:00, 752kB/s] 50%|█████     | 480k/959k [00:00<00:00, 744kB/s] 58%|█████▊    | 560k/959k [00:00<00:00, 671kB/s] 67%|██████▋   | 640k/959k [00:00<00:00, 697kB/s] 75%|███████▌  | 720k/959k [00:01<00:00, 707kB/s] 83%|████████▎ | 800k/959k [00:01<00:00, 722kB/s] 92%|█████████▏| 880k/959k [00:01<00:00, 732kB/s]100%|██████████| 959k/959k [00:01<00:00, 728kB/s]100%|██████████| 959k/959k [00:02<00:00, 443kB/s]
+Upload successful: pools_v2.csv (959KB)
+Starting upload for file profile_step.py
+  0%|          | 0.00/2.96k [00:00<?, ?B/s]100%|██████████| 2.96k/2.96k [00:00<00:00, 24.2kB/s]100%|██████████| 2.96k/2.96k [00:00<00:00, 3.37kB/s]
+Upload successful: profile_step.py (3KB)
+Starting upload for file train.py
+  0%|          | 0.00/21.0k [00:00<?, ?B/s] 76%|███████▌  | 16.0k/21.0k [00:00<00:00, 102kB/s]100%|██████████| 21.0k/21.0k [00:01<00:00, 13.0kB/s]
+Upload successful: train.py (21KB)
+Starting upload for file train_drop.csv
+  0%|          | 0.00/11.0 [00:00<?, ?B/s]100%|██████████| 11.0/11.0 [00:00<00:00, 89.7B/s]100%|██████████| 11.0/11.0 [00:00<00:00, 12.8B/s]
+Upload successful: train_drop.csv (11B)
+Starting upload for file train_hd.csv
+  0%|          | 0.00/8.48M [00:00<?, ?B/s]  0%|          | 16.0k/8.48M [00:00<01:20, 110kB/s]  1%|▏         | 128k/8.48M [00:00<00:16, 523kB/s]   2%|▏         | 192k/8.48M [00:00<00:16, 520kB/s]  4%|▎         | 320k/8.48M [00:00<00:11, 738kB/s]  5%|▍         | 400k/8.48M [00:00<00:11, 736kB/s]  6%|▌         | 480k/8.48M [00:00<00:11, 743kB/s]  6%|▋         | 560k/8.48M [00:00<00:12, 693kB/s]  7%|▋         | 640k/8.48M [00:00<00:11, 703kB/s]  8%|▊         | 720k/8.48M [00:01<00:11, 720kB/s]  9%|▉         | 800k/8.48M [00:01<00:11, 722kB/s] 10%|█         | 880k/8.48M [00:01<00:11, 726kB/s] 11%|█         | 960k/8.48M [00:01<00:10, 736kB/s] 12%|█▏        | 1.02M/8.48M [00:01<00:10, 743kB/s] 13%|█▎        | 1.09M/8.48M [00:01<00:10, 739kB/s] 14%|█▍        | 1.17M/8.48M [00:01<00:10, 744kB/s] 15%|█▍        | 1.25M/8.48M [00:01<00:10, 741kB/s] 16%|█▌        | 1.33M/8.48M [00:01<00:10, 738kB/s] 17%|█▋        | 1.41M/8.48M [00:02<00:09, 745kB/s] 18%|█▊        | 1.48M/8.48M [00:02<00:09, 740kB/s] 18%|█▊        | 1.56M/8.48M [00:02<00:09, 746kB/s] 19%|█▉        | 1.64M/8.48M [00:02<00:09, 741kB/s] 20%|██        | 1.72M/8.48M [00:02<00:09, 746kB/s] 21%|██        | 1.80M/8.48M [00:02<00:09, 742kB/s] 22%|██▏       | 1.88M/8.48M [00:02<00:09, 747kB/s] 23%|██▎       | 1.95M/8.48M [00:02<00:09, 742kB/s] 24%|██▍       | 2.03M/8.48M [00:02<00:09, 747kB/s] 25%|██▍       | 2.11M/8.48M [00:03<00:09, 742kB/s] 26%|██▌       | 2.19M/8.48M [00:03<00:08, 747kB/s] 27%|██▋       | 2.27M/8.48M [00:03<00:08, 742kB/s] 28%|██▊       | 2.34M/8.48M [00:03<00:08, 739kB/s] 29%|██▊       | 2.42M/8.48M [00:03<00:08, 744kB/s] 29%|██▉       | 2.50M/8.48M [00:03<00:08, 749kB/s] 30%|███       | 2.58M/8.48M [00:03<00:08, 744kB/s] 31%|███▏      | 2.66M/8.48M [00:03<00:08, 740kB/s] 32%|███▏      | 2.73M/8.48M [00:03<00:08, 745kB/s] 33%|███▎      | 2.81M/8.48M [00:04<00:08, 741kB/s] 34%|███▍      | 2.89M/8.48M [00:04<00:07, 746kB/s] 35%|███▌      | 2.97M/8.48M [00:04<00:07, 750kB/s] 36%|███▌      | 3.05M/8.48M [00:04<00:07, 744kB/s] 37%|███▋      | 3.12M/8.48M [00:04<00:07, 740kB/s] 38%|███▊      | 3.20M/8.48M [00:04<00:07, 746kB/s] 39%|███▊      | 3.28M/8.48M [00:04<00:07, 741kB/s] 40%|███▉      | 3.36M/8.48M [00:04<00:07, 746kB/s] 41%|████      | 3.44M/8.48M [00:04<00:07, 742kB/s] 41%|████▏     | 3.52M/8.48M [00:05<00:07, 739kB/s] 42%|████▏     | 3.59M/8.48M [00:05<00:06, 745kB/s] 43%|████▎     | 3.67M/8.48M [00:05<00:06, 749kB/s] 44%|████▍     | 3.75M/8.48M [00:05<00:06, 743kB/s] 45%|████▌     | 3.83M/8.48M [00:05<00:06, 739kB/s] 46%|████▌     | 3.91M/8.48M [00:05<00:06, 745kB/s] 47%|████▋     | 3.98M/8.48M [00:05<00:06, 741kB/s] 48%|████▊     | 4.06M/8.48M [00:05<00:06, 747kB/s] 49%|████▉     | 4.14M/8.48M [00:05<00:06, 741kB/s] 50%|████▉     | 4.22M/8.48M [00:06<00:05, 746kB/s] 51%|█████     | 4.30M/8.48M [00:06<00:05, 742kB/s] 52%|█████▏    | 4.38M/8.48M [00:06<00:05, 747kB/s] 53%|█████▎    | 4.45M/8.48M [00:06<00:05, 742kB/s] 55%|█████▍    | 4.66M/8.48M [00:06<00:03, 1.11MB/s] 56%|█████▌    | 4.77M/8.48M [00:06<00:04, 964kB/s]  58%|█████▊    | 4.88M/8.48M [00:06<00:04, 884kB/s] 59%|█████▊    | 4.97M/8.48M [00:06<00:04, 843kB/s] 60%|█████▉    | 5.06M/8.48M [00:07<00:04, 813kB/s] 61%|██████    | 5.16M/8.48M [00:07<00:04, 793kB/s] 62%|██████▏   | 5.23M/8.48M [00:07<00:04, 784kB/s] 63%|██████▎   | 5.31M/8.48M [00:07<00:04, 769kB/s] 64%|██████▎   | 5.39M/8.48M [00:07<00:04, 759kB/s] 65%|██████▍   | 5.47M/8.48M [00:07<00:04, 759kB/s] 65%|██████▌   | 5.55M/8.48M [00:07<00:04, 751kB/s] 66%|██████▋   | 5.62M/8.48M [00:07<00:03, 753kB/s] 67%|██████▋   | 5.70M/8.48M [00:07<00:03, 746kB/s] 68%|██████▊   | 5.78M/8.48M [00:08<00:03, 742kB/s] 69%|██████▉   | 5.86M/8.48M [00:08<00:03, 746kB/s] 70%|███████   | 5.94M/8.48M [00:08<00:03, 750kB/s] 71%|███████   | 6.02M/8.48M [00:08<00:03, 745kB/s] 72%|███████▏  | 6.09M/8.48M [00:08<00:03, 749kB/s] 73%|███████▎  | 6.17M/8.48M [00:08<00:03, 743kB/s] 74%|███████▎  | 6.25M/8.48M [00:08<00:03, 740kB/s] 78%|███████▊  | 6.58M/8.48M [00:08<00:01, 1.46MB/s] 79%|███████▉  | 6.72M/8.48M [00:09<00:01, 1.14MB/s] 81%|████████  | 6.84M/8.48M [00:09<00:03, 550kB/s]  83%|████████▎ | 7.00M/8.48M [00:09<00:02, 691kB/s] 84%|████████▍ | 7.16M/8.48M [00:09<00:01, 823kB/s] 87%|████████▋ | 7.36M/8.48M [00:09<00:01, 1.06MB/s] 88%|████████▊ | 7.50M/8.48M [00:10<00:01, 953kB/s]  90%|████████▉ | 7.62M/8.48M [00:10<00:01, 884kB/s] 91%|█████████ | 7.73M/8.48M [00:10<00:00, 843kB/s] 93%|█████████▎| 7.84M/8.48M [00:10<00:00, 818kB/s] 94%|█████████▎| 7.94M/8.48M [00:10<00:00, 793kB/s] 95%|█████████▍| 8.03M/8.48M [00:10<00:00, 787kB/s] 96%|█████████▌| 8.12M/8.48M [00:11<00:00, 769kB/s] 97%|█████████▋| 8.20M/8.48M [00:11<00:00, 766kB/s] 98%|█████████▊| 8.28M/8.48M [00:11<00:00, 764kB/s] 99%|█████████▊| 8.36M/8.48M [00:11<00:00, 755kB/s]100%|█████████▉| 8.44M/8.48M [00:11<00:00, 748kB/s]100%|██████████| 8.48M/8.48M [00:12<00:00, 689kB/s]
+Upload successful: train_hd.csv (8MB)
+Dataset version is being created. Please check progress at https://www.kaggle.com/datasets/haoping6028/aicup2026-go-permove-src
+2026-11-21 08:08:07 dataset status: ready
+2026-11-21 08:08:38 3. push s1
+2026-11-21 08:08:45 push kernel-d20-s1: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/haoping6028/aicup2026-go-permove-d20-s1
+2026-11-21 08:10:45 4. wait for s1
+2026-11-21 08:10:51 haoping6028/aicup2026-go-permove-d20-s1 has status "KernelWorkerStatus.RUNNING"
+2026-11-21 18:46:02 haoping6028/aicup2026-go-permove-d20-s1 has status "KernelWorkerStatus.COMPLETE"
+Downloading bench.log to .
+  0%|          | 0.00/592 [00:00<?, ?B/s]100%|██████████| 592/592 [00:00<00:00, 30.8kB/s]
+
+Output file downloaded to .\bench.log
+Downloading history.json to .\run
+  0%|          | 0.00/8.94k [00:00<?, ?B/s]100%|██████████| 8.94k/8.94k [00:00<00:00, 391kB/s]
+
+Output file downloaded to .\run/history.json
+Downloading session.json to .\run
+  0%|          | 0.00/373 [00:00<?, ?B/s]100%|██████████| 373/373 [00:00<00:00, 9.89kB/s]
+
+Output file downloaded to .\run/session.json
+Downloading train.log to .\run
+  0%|          | 0.00/47.9k [00:00<?, ?B/s]100%|██████████| 47.9k/47.9k [00:00<00:00, 305kB/s]100%|██████████| 47.9k/47.9k [00:00<00:00, 291kB/s]
+
+Output file downloaded to .\run/train.log
+Downloading train.log to .\scaling_1gpu
+  0%|          | 0.00/1.45k [00:00<?, ?B/s]100%|██████████| 1.45k/1.45k [00:00<00:00, 73.2kB/s]
+
+Output file downloaded to .\scaling_1gpu/train.log
+Downloading train.log to .\scaling_2gpu
+  0%|          | 0.00/1.45k [00:00<?, ?B/s]100%|██████████| 1.45k/1.45k [00:00<00:00, 78.1kB/s]
+
+Output file downloaded to .\scaling_2gpu/train.log
+Downloading scaling_decision.txt to .
+  0%|          | 0.00/88.0 [00:00<?, ?B/s]100%|██████████| 88.0/88.0 [00:00<00:00, 4.90kB/s]
+
+Output file downloaded to .\scaling_decision.txt
+Kernel log downloaded to .\aicup2026-go-permove-d20-s1.log 
+/c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-028-permove-d20/s1:
+total 106
+drwxr-xr-x 1 ttsh1 197609     0 Nov 21 18:46 .
+drwxr-xr-x 1 ttsh1 197609     0 Nov 21 18:46 ..
+-rw-r--r-- 1 ttsh1 197609 93616 Nov 21 18:46 aicup2026-go-permove-d20-s1.log
+-rw-r--r-- 1 ttsh1 197609   592 Nov 21 10:44 bench.log
+drwxr-xr-x 1 ttsh1 197609     0 Nov 21 18:46 run
+drwxr-xr-x 1 ttsh1 197609     0 Nov 21 18:46 scaling_1gpu
+drwxr-xr-x 1 ttsh1 197609     0 Nov 21 18:46 scaling_2gpu
+-rw-r--r-- 1 ttsh1 197609    88 Nov 21 10:44 scaling_decision.txt
+
+/c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-028-permove-d20/s1/run:
+total 69
+drwxr-xr-x 1 ttsh1 197609     0 Nov 21 18:46 .
+drwxr-xr-x 1 ttsh1 197609     0 Nov 21 18:46 ..
+-rw-r--r-- 1 ttsh1 197609  9157 Nov 21 10:44 history.json
+-rw-r--r-- 1 ttsh1 197609   373 Nov 21 10:44 session.json
+-rw-r--r-- 1 ttsh1 197609 49042 Nov 21 10:44 train.log
+{
+ "complete": false,
+ "step": 73948,
+ "seen": 75722752,
+ "train_min": 620.0005701382955,
+ "budget_min": 620.0,
+ "schedule_min": 1160.0,
+ "lr_last": 0.0004737969088294799,
+ "lr_next": 0.0004737854920784337,
+ "lr_peak": 0.001,
+ "sessions": 1,
+ "world": 2,
+ "amp": 1,
+ "channels_last": 1,
+ "best_rce": 1.9826586041599512,
+ "best_step": 73948,
+ "time": "2026-11-21 10:44:19"
+}2026-11-21 18:46:52 5. push s2
+2026-11-21 18:47:29 push kernel-d20-s2: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/haoping6028/aicup2026-go-permove-d20-s2
+2026-11-21 18:49:31 6. wait for s2
+2026-11-21 18:50:07 haoping6028/aicup2026-go-permove-d20-s2 has status "KernelWorkerStatus.QUEUED"
+2026-11-21 22:39:00 haoping6028/aicup2026-go-permove-d20-s2 has status "KernelWorkerStatus.RUNNING"
+2026-11-22 07:50:46 no COMPLETE / ERROR after 13 h: giving up on aicup2026-go-permove-d20-s2
+ls: cannot access '/c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/d20/run': No such file or directory
+ls: cannot access '/c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/d20/feats': No such file or directory
+ls: cannot access '/c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/d20/feats_opp': No such file or directory
+/c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/d20:
+total 12
+drwxr-xr-x 1 ttsh1 197609 0 Nov 22 07:50 .
+drwxr-xr-x 1 ttsh1 197609 0 Nov 22 07:50 ..
+2026-11-22 07:50:51 s2 did not complete (output in /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/d20)

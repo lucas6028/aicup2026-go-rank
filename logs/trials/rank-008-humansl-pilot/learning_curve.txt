@@ -1,0 +1,5 @@
+learning curve, primary humanSL LR, 400 questions, 5-fold CV x 5 seeds
+  train 80   questions: argmax 0.4952 (seed sd 0.0100)  balanced 0.5113 (seed sd 0.0145)
+  train 160  questions: argmax 0.4982 (seed sd 0.0169)  balanced 0.5162 (seed sd 0.0064)
+  train 240  questions: argmax 0.4981 (seed sd 0.0118)  balanced 0.5206 (seed sd 0.0157)
+  train ~320 questions: argmax 0.5026 (seed sd 0.0157)  balanced 0.5168 (seed sd 0.0131)

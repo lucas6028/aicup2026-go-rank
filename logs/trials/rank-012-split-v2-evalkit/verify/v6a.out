@@ -1,0 +1,16 @@
+test questions 800 multi-colour questions 0
+draws_dev_core_200_0.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 5 20 mean 12.5
+draws_dev_core_200_0_n10.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 10 10 mean 10.0
+draws_dev_core_200_0_n15.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 15 15 mean 15.0
+draws_dev_core_200_0_n20.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 20 20 mean 20.0
+draws_dev_core_200_0_n5.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 5 5 mean 5.0
+draws_dev_full_200_0.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 5 20 mean 12.5
+draws_dev_full_200_0_n10.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 10 10 mean 10.0
+draws_dev_full_200_0_n15.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 15 15 mean 15.0
+draws_dev_full_200_0_n20.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 20 20 mean 20.0
+draws_dev_full_200_0_n5.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 5 5 mean 5.0
+draws_holdout_core_200_0.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 5 20 mean 12.5
+draws_holdout_core_200_0_n10.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 10 10 mean 10.0
+draws_holdout_core_200_0_n15.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 15 15 mean 15.0
+draws_holdout_core_200_0_n20.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 20 20 mean 20.0
+draws_holdout_core_200_0_n5.npz R 200 Q 400 sampled-check True all draws distinct/40perlevel True n range 5 5 mean 5.0

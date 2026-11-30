@@ -1,0 +1,49 @@
+{
+ "budget_h": 0.1,
+ "max_epochs": 6.0,
+ "hard_stop_h": 0.11,
+ "use_hd": true,
+ "probe": true,
+ "train_extra": [
+  "--batch",
+  "256"
+ ],
+ "sha256_meta": {
+  "players_v2.csv": "d700699b7605ed8e0a910223f3b4008ced0108c5d4a7986c5d5c36e11a2eb867",
+  "pools_v2.csv": "ad83752b9318bb95c76b4026f756b3da6ef014244e48341c26ca2bb7d8dd594d",
+  "train_drop.csv": "3b57c63e4d8ac1ae70064ef40bf86adc20990454b4e5496a7f20d78397300cdb",
+  "train_hd.csv": "4e58dcd3eb6312f9f4d8b1def4f89fcc309d368ab514e992f620a9ff191807d2"
+ },
+ "staged": "2026-11-09 09:46:47"
+}
+staged C:\Users\ttsh1\AppData\Local\Temp\kaggle_ka7zefy7\aicup2026-go-cnnv2-src: 14 files, 10.2 MB
+$ uvx --with six kaggle datasets create -p aicup2026-go-cnnv2-src
+Starting upload for file bench.py
+Upload successful: bench.py (3KB)
+Starting upload for file common.py
+Upload successful: common.py (13KB)
+Starting upload for file evalkit.py
+Upload successful: evalkit.py (28KB)
+Starting upload for file go_data.py
+Upload successful: go_data.py (11KB)
+Starting upload for file infer.py
+Upload successful: infer.py (5KB)
+Starting upload for file players_v2.csv
+Upload successful: players_v2.csv (245KB)
+Starting upload for file pools_v2.csv
+Upload successful: pools_v2.csv (959KB)
+Starting upload for file run_config.json
+Upload successful: run_config.json (558B)
+Starting upload for file selftest.py
+Upload successful: selftest.py (4KB)
+Starting upload for file train.py
+Upload successful: train.py (12KB)
+Starting upload for file train_drop.csv
+Upload successful: train_drop.csv (11B)
+Starting upload for file train_hd.csv
+Upload successful: train_hd.csv (8MB)
+Starting upload for file __init__.py
+0.00B [00:00, ?B/s]0.00B [00:00, ?B/s]0.00B [00:01, ?B/s]
+Upload successful: __init__.py (0B)
+Your private Dataset is being created. Please check progress at https://www.kaggle.com/datasets/haoping6028/aicup2026-go-cnnv2-src
+took 1.5 min

@@ -1,0 +1,3 @@
+GUARD ok: val/dev: all 14085 query games belong to part dev, none to a gallery player
+GUARD ok: val/calib: all 11490 query games belong to part calib, none to a gallery player
+val: 25575 query rows -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\oppid\val\query_rows.npy

@@ -1,0 +1,15 @@
+=== --sources humansl --variant lr_tau
+devcv lr_tau|humansl split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5402 +/- 0.0100 (player-bootstrap SE)   draw0 0.5475   exact 0.3867
+  secondary expscore 0.5399 +/- 0.0100 (player-bootstrap SE)   draw0 0.5640   exact 0.3860
+  secondary argmax   0.5251 +/- 0.0097 (player-bootstrap SE)   draw0 0.5415   exact 0.3742
+  per-level (balanced): D 0.760  C 0.575  B 0.493  A 0.481  1D 0.442  2D 0.409  3D 0.449  4D 0.470  5D 0.573  6D 0.750
+  lambda per fold [0.001, 0.001, 0.001, 0.001, 0.001] | alpha ['0.44', '0.43', '0.42', '0.44', '0.45'] | F=13 | 1512 s
+=== --sources cnn_pilot,permove_pilot,humansl,hand --variant ord_tau
+devcv ord_tau|cnn_pilot+permove_pilot+humansl+hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5800 +/- 0.0097 (player-bootstrap SE)   draw0 0.5748   exact 0.4151
+  secondary expscore 0.5797 +/- 0.0100 (player-bootstrap SE)   draw0 0.5867   exact 0.4131
+  secondary argmax   0.5804 +/- 0.0098 (player-bootstrap SE)   draw0 0.5910   exact 0.4156
+  per-level (balanced): D 0.780  C 0.584  B 0.579  A 0.537  1D 0.464  2D 0.443  3D 0.507  4D 0.521  5D 0.612  6D 0.772
+  lambda per fold [0.001, 0.01, 0.01, 0.01, 0.01] | alpha ['0.07', '0.06', '0.07', '0.06', '0.07'] | F=42 | 2503 s
+=== --sources cnn_pilot,permove_pilot,humansl,hand --variant pool_tau

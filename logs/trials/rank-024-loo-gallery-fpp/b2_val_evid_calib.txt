@@ -1,0 +1,4 @@
+GUARD ok: val b2: ens_lab_poolB rows are pool B
+[     7s] wrote data\oppid\val\LLb2_calib.npz {'LLb': (8, 400, 10), 'pid': (8, 400)}
+[     7s] val b2 evid calib (label-free): kept sides with weight: expected 1.05 per question, > 0.5: 0.35
+[     7s] done

@@ -1,0 +1,402 @@
+=== devcv --sources cnn,humansl,hand --variant ord_tau --stage F1 --curve --note cnn_full+humanSL+hand; loose tol
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn+humansl+hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6191 +/- 0.0100 (player-bootstrap SE)   draw0 0.6124   exact 0.4613
+  secondary expscore 0.6176 +/- 0.0101 (player-bootstrap SE)   draw0 0.6064   exact 0.4592
+  secondary argmax   0.6179 +/- 0.0100 (player-bootstrap SE)   draw0 0.6138   exact 0.4609
+  per-level (balanced): D 0.808  C 0.631  B 0.627  A 0.564  1D 0.503  2D 0.478  3D 0.517  4D 0.578  5D 0.672  6D 0.813
+  lambda per fold [0.001, 0.001, 0.001, 0.001, 0.0001] | alpha ['0.05', '0.05', '0.05', '0.04', '0.06'] | F=31 | 2655 s
+  curve (balanced/expscore): n5=0.5678/0.5665 n10=0.6202/0.6183 n15=0.6398/0.6381 n20=0.6503/0.6502
+--- exit 0
+=== calib2dev --sources cnn,humansl,hand --variant ord_tau --stage F1 --note calib games were in cnn ival (epoch choice only); permove n/a
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+calib2dev ord_tau|cnn+humansl+hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6231 +/- 0.0096 (player-bootstrap SE)   draw0 0.6258   exact 0.4669
+  secondary expscore 0.6189 +/- 0.0101 (player-bootstrap SE)   draw0 0.6270   exact 0.4595
+  secondary argmax   0.6214 +/- 0.0100 (player-bootstrap SE)   draw0 0.6241   exact 0.4646
+  per-level (balanced): D 0.826  C 0.652  B 0.631  A 0.572  1D 0.508  2D 0.486  3D 0.526  4D 0.561  5D 0.664  6D 0.806
+  lambda 0.0001 | alpha 0.04 | beta None | F=31 | 1304 s
+--- exit (pid 85777 finished; old queue cut per A3 after run 2)
+=== nofit --sources cnn --stage F1 --note S1 reference
+nofit_pool|cnn split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5943 +/- 0.0107 (player-bootstrap SE)   draw0 0.5929   exact 0.4409
+  secondary expscore 0.5816 +/- 0.0116 (player-bootstrap SE)   draw0 0.5743   exact 0.4152
+  secondary argmax   0.5855 +/- 0.0107 (player-bootstrap SE)   draw0 0.6045   exact 0.4394
+  per-level (balanced): D 0.822  C 0.681  B 0.631  A 0.545  1D 0.488  2D 0.420  3D 0.514  4D 0.517  5D 0.602  6D 0.723
+  per-question CE 1.6621 (aggs ['meanlogp'])
+--- exit 0
+=== devcv --sources cnn,humansl,hand --variant ord_tau --drop hand:hd1 --stage F1 --note A1 ablation of eval #17
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn+humansl+hand|-hand:hd1 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6184 +/- 0.0099 (player-bootstrap SE)   draw0 0.6176   exact 0.4608
+  secondary expscore 0.6172 +/- 0.0100 (player-bootstrap SE)   draw0 0.6186   exact 0.4581
+  secondary argmax   0.6173 +/- 0.0099 (player-bootstrap SE)   draw0 0.6200   exact 0.4598
+  per-level (balanced): D 0.809  C 0.630  B 0.628  A 0.565  1D 0.501  2D 0.478  3D 0.516  4D 0.577  5D 0.671  6D 0.810
+  lambda per fold [0.0001, 0.0001, 0.001, 0.001, 0.0001] | alpha ['0.05', '0.05', '0.05', '0.04', '0.06'] | F=30 | 2791 s
+--- exit 0
+ALLDONE_F1b
+=== devcv --sources cnn,humansl,engine,hand --variant ord_tau (A3 progress read: engine)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn+humansl+engine+hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6479 +/- 0.0096 (player-bootstrap SE)   draw0 0.6469   exact 0.4936
+  secondary expscore 0.6482 +/- 0.0097 (player-bootstrap SE)   draw0 0.6465   exact 0.4939
+  secondary argmax   0.6481 +/- 0.0096 (player-bootstrap SE)   draw0 0.6465   exact 0.4949
+  per-level (balanced): D 0.817  C 0.655  B 0.653  A 0.594  1D 0.540  2D 0.496  3D 0.574  4D 0.614  5D 0.694  6D 0.841
+  lambda per fold [0.0001, 0.001, 0.01, 0.001, 0.001] | alpha ['0.05', '0.04', '0.04', '0.04', '0.05'] | F=51 | 2400 s
+--- exit 0
+ALLDONE_ENG
+=== devcv --sources cnn,humansl,engine,permove,hand --variant ord_tau --stage A3i --note A3 progress read: +permove (2-member avg) [19:55]
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+devcv ord_tau|cnn+humansl+engine+permove+hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6490 +/- 0.0098 (player-bootstrap SE)   draw0 0.6397   exact 0.4951
+  secondary expscore 0.6481 +/- 0.0101 (player-bootstrap SE)   draw0 0.6470   exact 0.4941
+  secondary argmax   0.6483 +/- 0.0099 (player-bootstrap SE)   draw0 0.6354   exact 0.4955
+  per-level (balanced): D 0.819  C 0.658  B 0.656  A 0.602  1D 0.544  2D 0.501  3D 0.575  4D 0.604  5D 0.692  6D 0.840
+  lambda per fold [0.001, 0.001, 0.01, 0.01, 0.01] | alpha ['0.05', '0.04', '0.04', '0.03', '0.04'] | F=62 | 302 s
+--- exit 0 [20:00]
+=== devcv --sources cnn,humansl,engine,permove,permove_opp,hand --variant ord_tau --curve --stage F --note A5 progress read + stage-F V3 dev-CV (one run, both labels) [20:00]
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn+humansl+engine+permove+permove_opp+hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6726 +/- 0.0091 (player-bootstrap SE)   draw0 0.6735   exact 0.5228
+  secondary expscore 0.6735 +/- 0.0091 (player-bootstrap SE)   draw0 0.6687   exact 0.5233
+  secondary argmax   0.6739 +/- 0.0091 (player-bootstrap SE)   draw0 0.6737   exact 0.5247
+  per-level (balanced): D 0.828  C 0.671  B 0.695  A 0.615  1D 0.570  2D 0.543  3D 0.607  4D 0.647  5D 0.706  6D 0.845
+  lambda per fold [0.0001, 0.0001, 0.0001, 0.0001, 0.001] | alpha ['0.05', '0.04', '0.05', '0.04', '0.05'] | F=73 | 522 s
+  curve (balanced/expscore): n5=0.6048/0.6042 n10=0.6718/0.6713 n15=0.6995/0.6998 n20=0.7167/0.7197
+--- exit 0 [20:10]
+=== devcv --sources cnn,humansl,engine,permove,permove_opp,hand --variant lr_tau --stage F --note stage-F V1 dev-CV [20:10]
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+devcv lr_tau|cnn+humansl+engine+permove+permove_opp+hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6219 +/- 0.0099 (player-bootstrap SE)   draw0 0.6190   exact 0.4656
+  secondary expscore 0.6235 +/- 0.0099 (player-bootstrap SE)   draw0 0.6276   exact 0.4680
+  secondary argmax   0.6093 +/- 0.0100 (player-bootstrap SE)   draw0 0.6194   exact 0.4539
+  per-level (balanced): D 0.799  C 0.641  B 0.634  A 0.590  1D 0.515  2D 0.454  3D 0.551  4D 0.566  5D 0.660  6D 0.809
+  lambda per fold [0.01, 0.01, 0.01, 0.01, 0.01] | alpha ['0.14', '0.14', '0.14', '0.13', '0.13'] | F=73 | 402 s
+--- exit (pid 101621, V1 progress read, finished 20:17)
+=== A6 lever-2 progress read [21:15]
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn+humansl+engine+permove+permove_opp+hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6772 +/- 0.0090 (player-bootstrap SE)   draw0 0.6550   exact 0.5251
+  secondary expscore 0.6750 +/- 0.0091 (player-bootstrap SE)   draw0 0.6607   exact 0.5218
+  secondary argmax   0.6747 +/- 0.0091 (player-bootstrap SE)   draw0 0.6624   exact 0.5222
+  per-level (balanced): D 0.824  C 0.664  B 0.693  A 0.618  1D 0.584  2D 0.538  3D 0.620  4D 0.661  5D 0.715  6D 0.854
+  lambda per fold [0.001, 0.0001, 0.001, 0.0001, 0.001] | alpha ['0.04', '0.04', '0.04', '0.04', '0.04'] | F=73 | 406 s
+--- exit 0 [21:22] lever2
+=== A8 spread progress read [22:09]
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn+humansl+engine+permove+permove_opp+hand+spread split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6758 +/- 0.0089 (player-bootstrap SE)   draw0 0.6640   exact 0.5239
+  secondary expscore 0.6744 +/- 0.0090 (player-bootstrap SE)   draw0 0.6643   exact 0.5215
+  secondary argmax   0.6742 +/- 0.0090 (player-bootstrap SE)   draw0 0.6574   exact 0.5220
+  per-level (balanced): D 0.825  C 0.670  B 0.690  A 0.622  1D 0.582  2D 0.548  3D 0.606  4D 0.657  5D 0.706  6D 0.851
+  lambda per fold [0.01, 0.0001, 0.01, 0.0001, 0.001] | alpha ['0.05', '0.05', '0.04', '0.05', '0.05'] | F=99 | 131 s
+--- exit 0 [22:12] spread
+=== A10 step 1: A4 cnn_v2b progress read [01:34]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn+humansl+engine+permove+permove_opp+hand+spread split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6769 +/- 0.0088 (player-bootstrap SE)   draw0 0.6583   exact 0.5252
+  secondary expscore 0.6755 +/- 0.0090 (player-bootstrap SE)   draw0 0.6586   exact 0.5225
+  secondary argmax   0.6752 +/- 0.0089 (player-bootstrap SE)   draw0 0.6517   exact 0.5227
+  per-level (balanced): D 0.830  C 0.672  B 0.694  A 0.620  1D 0.588  2D 0.544  3D 0.606  4D 0.655  5D 0.709  6D 0.852
+  lambda per fold [0.01, 0.0001, 0.001, 0.0001, 0.001] | alpha ['0.04', '0.04', '0.04', '0.04', '0.04'] | F=99 | 566 s
+--- exit [01:44] A10 step 1
+=== A12 L1 engine8 progress read, chunk 1/3 folds 0,1,2 [04:47]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  stored folds [0, 1, 2] in partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (378 s); run --combine when all 5 folds are stored
+
+real	6m24.988s
+user	0m0.015s
+sys	0m0.047s
+=== A12 L1 engine8 progress read, chunk 2/3 folds 3,4 [04:54]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  stored folds [3, 4] in partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (326 s); run --combine when all 5 folds are stored
+
+real	5m32.378s
+user	0m0.031s
+sys	0m0.047s
+=== A12 L1 engine8 progress read, chunk 3/3 combine [05:01]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  combined 5 stored folds from partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (features sha 3ee8098acb85)
+devcv ord_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6762 +/- 0.0089 (player-bootstrap SE)   draw0 0.6657   exact 0.5248
+  secondary expscore 0.6747 +/- 0.0092 (player-bootstrap SE)   draw0 0.6640   exact 0.5218
+  secondary argmax   0.6746 +/- 0.0091 (player-bootstrap SE)   draw0 0.6621   exact 0.5226
+  per-level (balanced): D 0.830  C 0.672  B 0.688  A 0.619  1D 0.582  2D 0.552  3D 0.609  4D 0.655  5D 0.705  6D 0.850
+  lambda per fold [0.001, 0.0001, 0.01, 0.0001, 0.001] | alpha ['0.05', '0.04', '0.04', '0.04', '0.04'] | F=99 | 142 s
+
+real	2m26.879s
+user	0m0.077s
+sys	0m0.000s
+=== STAGE F step 1 V3 ord_tau dev-CV + curve, chunk folds 0,1,2 [08:42]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  stored folds [0, 1, 2] in partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (65 s); run --combine when all 5 folds are stored
+
+real	1m7.182s
+user	0m0.015s
+sys	0m0.000s
+=== STAGE F step 1, chunk folds 3,4 [08:44]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  stored folds [3, 4] in partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (47 s); run --combine when all 5 folds are stored
+=== STAGE F step 1, combine [08:44]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  combined 5 stored folds from partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (features sha 3ee8098acb85)
+devcv ord_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6762 +/- 0.0089 (player-bootstrap SE)   draw0 0.6657   exact 0.5248
+  secondary expscore 0.6747 +/- 0.0092 (player-bootstrap SE)   draw0 0.6640   exact 0.5218
+  secondary argmax   0.6746 +/- 0.0091 (player-bootstrap SE)   draw0 0.6621   exact 0.5226
+  per-level (balanced): D 0.830  C 0.672  B 0.688  A 0.619  1D 0.582  2D 0.552  3D 0.609  4D 0.655  5D 0.705  6D 0.850
+  lambda per fold [0.001, 0.0001, 0.01, 0.0001, 0.001] | alpha ['0.05', '0.04', '0.04', '0.04', '0.04'] | F=99 | 4 s
+  curve (balanced/expscore): n5=0.6115/0.6102 n10=0.6759/0.6745 n15=0.7019/0.7008 n20=0.7156/0.7140
+=== STAGE F step 2 V1 lr_tau dev-CV, chunk folds 0,1,2 [08:45]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  stored folds [0, 1, 2] in partial_lr_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (62 s); run --combine when all 5 folds are stored
+
+real	1m4.478s
+user	0m0.000s
+sys	0m0.000s
+=== STAGE F step 2, chunk folds 3,4 [08:46]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  stored folds [3, 4] in partial_lr_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (193 s); run --combine when all 5 folds are stored
+=== STAGE F step 2, combine [08:49]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  combined 5 stored folds from partial_lr_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (features sha 3ee8098acb85)
+devcv lr_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6289 +/- 0.0096 (player-bootstrap SE)   draw0 0.6322   exact 0.4767
+  secondary expscore 0.6309 +/- 0.0097 (player-bootstrap SE)   draw0 0.6331   exact 0.4788
+  secondary argmax   0.6173 +/- 0.0096 (player-bootstrap SE)   draw0 0.6228   exact 0.4660
+  per-level (balanced): D 0.816  C 0.650  B 0.644  A 0.608  1D 0.527  2D 0.476  3D 0.559  4D 0.538  5D 0.655  6D 0.815
+  lambda per fold [0.01, 0.01, 0.01, 0.01, 0.01] | alpha ['0.15', '0.16', '0.15', '0.14', '0.15'] | F=99 | 10 s
+=== STAGE F step 3 V2 pool_tau dev-CV, chunk folds 0,1 [08:50]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  stored folds [0, 1] in partial_pool_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (269 s); run --combine when all 5 folds are stored
+
+real	4m35.604s
+user	0m0.062s
+sys	0m0.031s
+=== STAGE F step 3, chunk folds 2,3 [08:55]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  stored folds [2, 3] in partial_pool_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (271 s); run --combine when all 5 folds are stored
+
+real	4m37.450s
+user	0m0.062s
+sys	0m0.030s
+=== STAGE F step 3, chunk fold 4 [09:00]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  stored folds [4] in partial_pool_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (151 s); run --combine when all 5 folds are stored
+
+real	2m37.192s
+user	0m0.030s
+sys	0m0.031s
+=== STAGE F step 3, combine [09:03]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  combined 5 stored folds from partial_pool_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz (features sha 3ee8098acb85)
+devcv pool_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6285 +/- 0.0102 (player-bootstrap SE)   draw0 0.6289   exact 0.4724
+  secondary expscore 0.6298 +/- 0.0104 (player-bootstrap SE)   draw0 0.6338   exact 0.4725
+  secondary argmax   0.6258 +/- 0.0102 (player-bootstrap SE)   draw0 0.6204   exact 0.4733
+  per-level (balanced): D 0.834  C 0.695  B 0.657  A 0.575  1D 0.512  2D 0.437  3D 0.571  4D 0.578  5D 0.653  6D 0.774
+  lambda per fold [1.0, 1.0, 1.0, 1.0, 1.0] | alpha ['0.37', '0.38', '0.36', '0.35', '0.37'] | F=99 | 10 s
+=== STAGE F step 4 calib->dev V3 [09:03]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+calib2dev ord_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6752 +/- 0.0088 (player-bootstrap SE)   draw0 0.6879   exact 0.5246
+  secondary expscore 0.6746 +/- 0.0091 (player-bootstrap SE)   draw0 0.6776   exact 0.5224
+  secondary argmax   0.6746 +/- 0.0090 (player-bootstrap SE)   draw0 0.6809   exact 0.5234
+  per-level (balanced): D 0.845  C 0.697  B 0.691  A 0.639  1D 0.580  2D 0.521  3D 0.607  4D 0.630  5D 0.697  6D 0.845
+  lambda 0.01 | alpha 0.03 | beta None | F=99 | 114 s
+
+real	2m0.124s
+user	0m0.016s
+sys	0m0.094s
+=== STAGE F step 4 calib->dev V1 [09:05]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+calib2dev lr_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6408 +/- 0.0097 (player-bootstrap SE)   draw0 0.6272   exact 0.4929
+  secondary expscore 0.6386 +/- 0.0101 (player-bootstrap SE)   draw0 0.6211   exact 0.4889
+  secondary argmax   0.6281 +/- 0.0100 (player-bootstrap SE)   draw0 0.6031   exact 0.4809
+  per-level (balanced): D 0.832  C 0.680  B 0.658  A 0.584  1D 0.526  2D 0.499  3D 0.562  4D 0.581  5D 0.672  6D 0.815
+  lambda 0.01 | alpha 0.18 | beta None | F=99 | 143 s
+
+real	2m29.449s
+user	0m0.030s
+sys	0m0.046s
+=== STAGE F step 4 calib->dev V2 [09:08]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+calib2dev pool_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6439 +/- 0.0094 (player-bootstrap SE)   draw0 0.6226   exact 0.4931
+  secondary expscore 0.6404 +/- 0.0096 (player-bootstrap SE)   draw0 0.6319   exact 0.4854
+  secondary argmax   0.6356 +/- 0.0095 (player-bootstrap SE)   draw0 0.6201   exact 0.4849
+  per-level (balanced): D 0.844  C 0.699  B 0.674  A 0.602  1D 0.510  2D 0.470  3D 0.579  4D 0.595  5D 0.665  6D 0.801
+  lambda 0.1 | alpha 0.33 | beta [ 3.24041539 -3.49187597 11.44853275] | F=99 | 212 s
+
+real	3m38.597s
+user	0m0.046s
+sys	0m0.015s
+=== STAGE F step 5 no-fit pool cnn+permove [09:12]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+nofit_pool|cnn+permove split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5934 +/- 0.0120 (player-bootstrap SE)   draw0 0.6017   exact 0.4420
+  secondary expscore 0.5906 +/- 0.0122 (player-bootstrap SE)   draw0 0.5933   exact 0.4345
+  secondary argmax   0.5893 +/- 0.0123 (player-bootstrap SE)   draw0 0.5924   exact 0.4392
+  per-level (balanced): D 0.813  C 0.682  B 0.638  A 0.551  1D 0.483  2D 0.402  3D 0.524  4D 0.502  5D 0.625  6D 0.714
+  per-question CE 1.3262 (aggs ['meanlogp', 'sumlogp'])
+=== STAGE F step 7 ablation V3 cnn alone [09:14]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6029 +/- 0.0102 (player-bootstrap SE)   draw0 0.5977   exact 0.4513
+  secondary expscore 0.6028 +/- 0.0104 (player-bootstrap SE)   draw0 0.5913   exact 0.4512
+  secondary argmax   0.6018 +/- 0.0103 (player-bootstrap SE)   draw0 0.5930   exact 0.4519
+  per-level (balanced): D 0.827  C 0.669  B 0.623  A 0.539  1D 0.495  2D 0.410  3D 0.512  4D 0.540  5D 0.643  6D 0.772
+  lambda per fold [0.0001, 0.0001, 0.0001, 0.0001, 0.0001] | alpha ['0.06', '0.05', '0.05', '0.05', '0.06'] | F=12 | 132 s
+=== STAGE F step 7 ablation V3 humansl alone [09:16]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|humansl split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5512 +/- 0.0098 (player-bootstrap SE)   draw0 0.5442   exact 0.3937
+  secondary expscore 0.5515 +/- 0.0100 (player-bootstrap SE)   draw0 0.5428   exact 0.3937
+  secondary argmax   0.5507 +/- 0.0099 (player-bootstrap SE)   draw0 0.5423   exact 0.3941
+  per-level (balanced): D 0.760  C 0.580  B 0.507  A 0.497  1D 0.423  2D 0.434  3D 0.482  4D 0.490  5D 0.575  6D 0.764
+  lambda per fold [0.001, 0.001, 0.001, 0.0001, 0.001] | alpha ['0.11', '0.10', '0.11', '0.09', '0.11'] | F=13 | 118 s
+=== STAGE F step 7 ablation V3 engine8 alone [09:18]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+devcv ord_tau|engine8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5401 +/- 0.0088 (player-bootstrap SE)   draw0 0.5557   exact 0.3891
+  secondary expscore 0.5395 +/- 0.0092 (player-bootstrap SE)   draw0 0.5415   exact 0.3868
+  secondary argmax   0.5389 +/- 0.0090 (player-bootstrap SE)   draw0 0.5531   exact 0.3887
+  per-level (balanced): D 0.738  C 0.582  B 0.512  A 0.436  1D 0.430  2D 0.407  3D 0.462  4D 0.484  5D 0.568  6D 0.784
+  lambda per fold [0.001, 0.001, 0.001, 0.001, 0.001] | alpha ['0.14', '0.14', '0.12', '0.13', '0.14'] | F=21 | 118 s
+=== STAGE F step 7 ablation V3 permove alone [09:21]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+devcv ord_tau|permove split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5684 +/- 0.0113 (player-bootstrap SE)   draw0 0.5650   exact 0.4080
+  secondary expscore 0.5690 +/- 0.0115 (player-bootstrap SE)   draw0 0.5607   exact 0.4079
+  secondary argmax   0.5685 +/- 0.0113 (player-bootstrap SE)   draw0 0.5628   exact 0.4099
+  per-level (balanced): D 0.786  C 0.617  B 0.585  A 0.544  1D 0.477  2D 0.388  3D 0.499  4D 0.485  5D 0.586  6D 0.717
+  lambda per fold [0.01, 0.01, 0.01, 0.01, 0.01] | alpha ['0.04', '0.03', '0.04', '0.03', '0.04'] | F=12 | 106 s
+=== STAGE F step 7 ablation V3 permove_opp alone [09:23]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|permove_opp split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6170 +/- 0.0096 (player-bootstrap SE)   draw0 0.6236   exact 0.4549
+  secondary expscore 0.6163 +/- 0.0097 (player-bootstrap SE)   draw0 0.6169   exact 0.4532
+  secondary argmax   0.6155 +/- 0.0096 (player-bootstrap SE)   draw0 0.6229   exact 0.4541
+  per-level (balanced): D 0.803  C 0.648  B 0.657  A 0.578  1D 0.528  2D 0.440  3D 0.556  4D 0.582  5D 0.619  6D 0.759
+  lambda per fold [0.0001, 0.0001, 0.0001, 0.0001, 0.0001] | alpha ['0.05', '0.04', '0.04', '0.04', '0.05'] | F=12 | 152 s
+=== STAGE F step 7 ablation V3 hand alone [09:26]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.3145 +/- 0.0096 (player-bootstrap SE)   draw0 0.3310   exact 0.2094
+  secondary expscore 0.3112 +/- 0.0095 (player-bootstrap SE)   draw0 0.3275   exact 0.1958
+  secondary argmax   0.3148 +/- 0.0092 (player-bootstrap SE)   draw0 0.3311   exact 0.2150
+  per-level (balanced): D 0.554  C 0.357  B 0.247  A 0.237  1D 0.237  2D 0.226  3D 0.245  4D 0.254  5D 0.316  6D 0.471
+  lambda per fold [0.001, 0.001, 0.0001, 0.001, 0.001] | alpha ['0.37', '0.30', '0.34', '0.37', '0.35'] | F=8 | 56 s
+=== STAGE F step 7 ablation V3 spread8 alone [09:27]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+devcv ord_tau|spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.5989 +/- 0.0093 (player-bootstrap SE)   draw0 0.5890   exact 0.4370
+  secondary expscore 0.5980 +/- 0.0095 (player-bootstrap SE)   draw0 0.5873   exact 0.4347
+  secondary argmax   0.5979 +/- 0.0093 (player-bootstrap SE)   draw0 0.5870   exact 0.4360
+  per-level (balanced): D 0.807  C 0.641  B 0.613  A 0.544  1D 0.501  2D 0.464  3D 0.519  4D 0.501  5D 0.608  6D 0.791
+  lambda per fold [0.01, 0.01, 0.01, 0.01, 0.01] | alpha ['0.10', '0.09', '0.10', '0.09', '0.11'] | F=27 | 216 s
+=== STAGE F step 7 ablation V3 all minus hd1 [09:31]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8|-hand:hd1 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6788 +/- 0.0088 (player-bootstrap SE)   draw0 0.6643   exact 0.5283
+  secondary expscore 0.6777 +/- 0.0091 (player-bootstrap SE)   draw0 0.6590   exact 0.5259
+  secondary argmax   0.6775 +/- 0.0090 (player-bootstrap SE)   draw0 0.6581   exact 0.5264
+  per-level (balanced): D 0.835  C 0.674  B 0.690  A 0.621  1D 0.585  2D 0.553  3D 0.613  4D 0.655  5D 0.710  6D 0.852
+  lambda per fold [0.001, 0.0001, 0.001, 0.0001, 0.001] | alpha ['0.05', '0.04', '0.04', '0.04', '0.04'] | F=98 | 442 s
+=== STAGE F step 7 ablation V3 all minus hand [09:39]
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+  NOTE: lambda 0.0001 is at the grid boundary (0.0001, 0.001, 0.01, 0.1)
+devcv ord_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8|-hand split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6772 +/- 0.0087 (player-bootstrap SE)   draw0 0.6617   exact 0.5263
+  secondary expscore 0.6777 +/- 0.0090 (player-bootstrap SE)   draw0 0.6581   exact 0.5263
+  secondary argmax   0.6763 +/- 0.0089 (player-bootstrap SE)   draw0 0.6578   exact 0.5251
+  per-level (balanced): D 0.834  C 0.675  B 0.685  A 0.620  1D 0.584  2D 0.545  3D 0.612  4D 0.651  5D 0.710  6D 0.854
+  lambda per fold [0.001, 0.0001, 0.001, 0.0001, 0.01] | alpha ['0.05', '0.04', '0.04', '0.04', '0.04'] | F=92 | 428 s

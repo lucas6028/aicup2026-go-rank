@@ -1,0 +1,3 @@
+SET holdout | A = e2dp     | weights (stack, A) from calib + dev = (0.551, 0.791) | C6 score 0.7891 +- 0.0098 | CE 0.7686 | n=5/10/15/20: 0.739 / 0.793 / 0.805 / 0.817 | lam per draw [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+SET holdout | A = e2dp+r31s2 | weights (stack, A) from calib + dev = (0.540, 0.802) | C6 score 0.7914 +- 0.0098 | CE 0.7605 | n=5/10/15/20: 0.735 / 0.796 / 0.811 / 0.820 | lam per draw [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+paired e2dp+r31s2 - e2dp: +0.0024 +- 0.0019 (better on 0.017 of questions, worse on 0.013)

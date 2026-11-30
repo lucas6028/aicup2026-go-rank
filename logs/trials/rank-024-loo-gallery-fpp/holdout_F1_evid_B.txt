@@ -1,0 +1,4 @@
+GUARD ok: xho b2: ens_lab_poolB rows are pool B
+[     8s] wrote data\oppid\xho\LLb2_e2_holdout.npz {'LLb': (8, 460, 10), 'pid': (8, 460)}
+[     8s] xho b2 evid holdout (label-free): kept sides with weight: expected 1.48 per question, > 0.5: 0.89
+[     8s] done

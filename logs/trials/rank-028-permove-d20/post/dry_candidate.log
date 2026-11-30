@@ -1,0 +1,31 @@
+##### candidate.sh TAG=d20dry [2026-11-16 14:07:43]
+=== selfcheck_adapter [2026-11-16 14:07:44]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-028-permove-d20/post/adapter.py data/stack/test_qlogp_l1_ord_tau_full_20261110.npz C:/Users/ttsh1/AppData/Local/Temp/tmp.jwap5X5zhm/frozen.npz
+aligned test_qlogp_l1_ord_tau_full_20261110.npz to the idc qid order (identity permutation: True)
+frozen stack == idc stack exactly: True (max abs diff 0)
+wrote C:/Users/ttsh1/AppData/Local/Temp/tmp.jwap5X5zhm/frozen.npz
+--- selfcheck_adapter: exit 0, 4 s
+=== selfcheck_writer [2026-11-16 14:07:47]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-028-permove-d20/post/candidate.py frozen_selfcheck A=data/oppid/all/LL_test_e2dp.npz stack=C:/Users/ttsh1/AppData/Local/Temp/tmp.jwap5X5zhm/frozen.npz out=C:/Users/ttsh1/AppData/Local/Temp/tmp.jwap5X5zhm cmp=logs/submissions/2026-11-15_0747_rank_loo-e2dp.csv
+wrote C:\Users\ttsh1\AppData\Local\Temp\tmp.jwap5X5zhm\candidate_frozen_selfcheck.csv | sha256 8cd6393b931a6544c5011d652002b11e150b579d3cb0b5b8e440ad9e920e1df0
+answers per level (D..6D): [83, 87, 97, 98, 68, 75, 75, 78, 69, 70] | self-estimated expected score 0.8364
+vs 2026-11-15_0747_rank_loo-e2dp.csv: differs on 0 public / 0 private questions; by one level 0, by more 0
+--- selfcheck_writer: exit 0, 4 s
+8cd6393b931a6544c5011d652002b11e150b579d3cb0b5b8e440ad9e920e1df0 *C:/Users/ttsh1/AppData/Local/Temp/tmp.jwap5X5zhm/candidate_frozen_selfcheck.csv
+8cd6393b931a6544c5011d652002b11e150b579d3cb0b5b8e440ad9e920e1df0 *logs/submissions/2026-11-15_0747_rank_loo-e2dp.csv
+SELF-CHECK PASSED: frozen stack x A through adapter.py + candidate.py == S018 byte for byte
+=== adapter [2026-11-16 14:07:52]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-028-permove-d20/post/adapter.py data/stack/test_qlogp_d20dry.npz data/oppid/qlogp_test_d20dry.npz
+aligned test_qlogp_d20dry.npz to the idc qid order (identity permutation: True)
+max abs difference to the frozen stack (idc file): 0.5202
+wrote data/oppid/qlogp_test_d20dry.npz
+--- adapter: exit 0, 3 s
+=== writer [2026-11-16 14:07:56]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 /c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/logs/trials/rank-028-permove-d20/post/candidate.py 20261116_d20dry A=data/oppid/all/LL_test_e2dp.npz stack=data/oppid/qlogp_test_d20dry.npz cmp=logs/submissions/2026-11-15_0747_rank_loo-e2dp.csv
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-028-permove-d20\candidates\candidate_20261116_d20dry.csv | sha256 873b7bf547131bc9f2e307af9949013b77f911a40c078b6b1663a2ef5b95bee9
+answers per level (D..6D): [83, 89, 94, 100, 68, 75, 74, 81, 66, 70] | self-estimated expected score 0.8365
+vs 2026-11-15_0747_rank_loo-e2dp.csv: differs on 8 public / 3 private questions; by one level 11, by more 0
+--- writer: exit 0, 4 s
+edb004bfb3f228c2376c016932bcb05120061f25bb04ec83d3bd3a27d99f17e1 *data/oppid/qlogp_test_d20dry.npz
+873b7bf547131bc9f2e307af9949013b77f911a40c078b6b1663a2ef5b95bee9 *logs/trials/rank-028-permove-d20/candidates/candidate_20261116_d20dry.csv
+##### candidate.sh done [2026-11-16 14:07:59]: logs/trials/rank-028-permove-d20/candidates/candidate_20261116_d20dry.csv (NOT uploaded)

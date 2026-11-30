@@ -1,0 +1,24 @@
+channels_last 1 amp 0 train  2283.3 ms/step     224 pos/s
+channels_last 1 amp 0 fwd     694.4 ms/step     737 pos/s
+channels_last 1 amp 1 train  3041.7 ms/step     168 pos/s
+channels_last 1 amp 1 fwd     934.8 ms/step     548 pos/s
+channels_last 0 amp 0 train   570.0 ms/step     898 pos/s
+channels_last 0 amp 0 fwd     277.6 ms/step    1845 pos/s
+Traceback (most recent call last):
+  File "C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\src\permove\profile_step.py", line 76, in <module>
+    main()
+  File "C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\src\permove\profile_step.py", line 67, in main
+    with profile(activities=[ProfilerActivity.CUDA]) as prof:
+  File "C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\torch\profiler\profiler.py", line 789, in __enter__
+    self.start()
+  File "C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\torch\profiler\profiler.py", line 799, in start
+    self._transit_action(ProfilerAction.NONE, self.current_action)
+  File "C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\torch\profiler\profiler.py", line 852, in _transit_action
+    action()
+  File "C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\torch\profiler\profiler.py", line 180, in prepare_trace
+    self.profiler = prof.profile(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Lib\site-packages\torch\autograd\profiler.py", line 281, in __init__
+    assert self.use_cpu, "Legacy CUDA profiling requires use_cpu=True"
+           ^^^^^^^^^^^^
+AssertionError: Legacy CUDA profiling requires use_cpu=True

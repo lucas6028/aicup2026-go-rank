@@ -1,0 +1,5 @@
+dev, level mix exactly balanced (the dev draw as it is)  : balanced 0.7454 | free 0.7488 | capped 0.7488
+dev, level mix multinomial, equal chances                : balanced 0.7300 | free 0.7492 | capped 0.7492
+dev, level mix kyu-heavy (close to the test estimate)    : balanced 0.6993 | free 0.7494 | capped 0.7496
+test free  : answers per level [81, 89, 100, 93, 76, 70, 75, 79, 67, 70] (public [49, 41, 51, 42, 46, 31, 39, 38, 29, 34]) | differs from S012 on 59 of 400 public, 78 of 400 private | wrote candidate_20261111_idc_allgal_stack_x_AB_free.csv
+test capped: answers per level [81, 89, 100, 93, 76, 70, 75, 79, 67, 70] (public [49, 41, 51, 42, 46, 31, 39, 38, 29, 34]) | differs from S012 on 59 of 400 public, 78 of 400 private | wrote candidate_20261111_idc_allgal_stack_x_AB_capped.csv

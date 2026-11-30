@@ -1,0 +1,48 @@
+=== thr=0.8 dirs=own,other
+  held-out own sides, true player in the gallery  : top p >= 0.80 on 0.141 of the sides (right: 0.974)
+  held-out own sides, true player removed         : top p >= 0.80 on 0.007 of the sides
+confident opponent sides: 66039 of 726607 (0.091) | directions ['own', 'other'] | known labelled opponents per gallery player: median 4.5, quartiles 1.8 / 15.1, none: 0.109
+  kappa 1e+09 : stack x A CE 0.8515 score 0.7647 | halves 0.8537 / 0.8491 | n=5/10/15/20: 0.681 / 0.765 / 0.786 / 0.825
+  kappa 100   : stack x A CE 0.8238 score 0.7705 | halves 0.8159 / 0.8326 | n=5/10/15/20: 0.689 / 0.770 / 0.791 / 0.829
+  kappa 50    : stack x A CE 0.8200 score 0.7730 | halves 0.8094 / 0.8317 | n=5/10/15/20: 0.690 / 0.775 / 0.790 / 0.834
+  kappa 30    : stack x A CE 0.8191 score 0.7733 | halves 0.8069 / 0.8325 | n=5/10/15/20: 0.690 / 0.773 / 0.791 / 0.837
+  kappa 20    : stack x A CE 0.8196 score 0.7735 | halves 0.8065 / 0.8341 | n=5/10/15/20: 0.690 / 0.773 / 0.791 / 0.837
+  kappa 10    : stack x A CE 0.8229 score 0.7731 | halves 0.8088 / 0.8384 | n=5/10/15/20: 0.690 / 0.773 / 0.791 / 0.836
+  kappa 5     : stack x A CE 0.8288 score 0.7722 | halves 0.8145 / 0.8446 | n=5/10/15/20: 0.688 / 0.767 / 0.790 / 0.840
+kappa chosen on half 1: 20 -> half 2 CE 0.8341 (today 0.8491) | chosen on half 2: 50 -> half 1 CE 0.8094 (today 0.8537)
+=== thr=0.8 dirs=own
+  held-out own sides, true player in the gallery  : top p >= 0.80 on 0.141 of the sides (right: 0.974)
+  held-out own sides, true player removed         : top p >= 0.80 on 0.007 of the sides
+confident opponent sides: 66039 of 726607 (0.091) | directions ['own'] | known labelled opponents per gallery player: median 3.7, quartiles 1.0 / 10.3, none: 0.124
+  kappa 1e+09 : stack x A CE 0.8515 score 0.7647 | halves 0.8537 / 0.8491 | n=5/10/15/20: 0.681 / 0.765 / 0.786 / 0.825
+  kappa 100   : stack x A CE 0.8401 score 0.7675 | halves 0.8423 / 0.8377 | n=5/10/15/20: 0.684 / 0.768 / 0.791 / 0.824
+  kappa 50    : stack x A CE 0.8354 score 0.7697 | halves 0.8374 / 0.8333 | n=5/10/15/20: 0.685 / 0.773 / 0.792 / 0.825
+  kappa 30    : stack x A CE 0.8327 score 0.7727 | halves 0.8343 / 0.8310 | n=5/10/15/20: 0.687 / 0.776 / 0.796 / 0.830
+  kappa 20    : stack x A CE 0.8317 score 0.7723 | halves 0.8328 / 0.8305 | n=5/10/15/20: 0.685 / 0.775 / 0.795 / 0.831
+  kappa 10    : stack x A CE 0.8342 score 0.7724 | halves 0.8348 / 0.8336 | n=5/10/15/20: 0.684 / 0.767 / 0.804 / 0.832
+  kappa 5     : stack x A CE 0.8445 score 0.7712 | halves 0.8457 / 0.8432 | n=5/10/15/20: 0.683 / 0.765 / 0.802 / 0.831
+kappa chosen on half 1: 20 -> half 2 CE 0.8305 (today 0.8491) | chosen on half 2: 20 -> half 1 CE 0.8328 (today 0.8537)
+=== thr=0.8 dirs=other
+  held-out own sides, true player in the gallery  : top p >= 0.80 on 0.141 of the sides (right: 0.974)
+  held-out own sides, true player removed         : top p >= 0.80 on 0.007 of the sides
+confident opponent sides: 66039 of 726607 (0.091) | directions ['other'] | known labelled opponents per gallery player: median 0.0, quartiles 0.0 / 1.7, none: 0.686
+  kappa 1e+09 : stack x A CE 0.8515 score 0.7647 | halves 0.8537 / 0.8491 | n=5/10/15/20: 0.681 / 0.765 / 0.786 / 0.825
+  kappa 100   : stack x A CE 0.8328 score 0.7679 | halves 0.8293 / 0.8365 | n=5/10/15/20: 0.685 / 0.768 / 0.786 / 0.831
+  kappa 50    : stack x A CE 0.8305 score 0.7671 | halves 0.8256 / 0.8360 | n=5/10/15/20: 0.687 / 0.768 / 0.784 / 0.827
+  kappa 30    : stack x A CE 0.8308 score 0.7675 | halves 0.8249 / 0.8372 | n=5/10/15/20: 0.688 / 0.770 / 0.783 / 0.825
+  kappa 20    : stack x A CE 0.8323 score 0.7680 | halves 0.8258 / 0.8394 | n=5/10/15/20: 0.688 / 0.770 / 0.783 / 0.828
+  kappa 10    : stack x A CE 0.8379 score 0.7680 | halves 0.8307 / 0.8459 | n=5/10/15/20: 0.691 / 0.765 / 0.785 / 0.828
+  kappa 5     : stack x A CE 0.8472 score 0.7641 | halves 0.8396 / 0.8556 | n=5/10/15/20: 0.693 / 0.762 / 0.776 / 0.822
+kappa chosen on half 1: 30 -> half 2 CE 0.8372 (today 0.8491) | chosen on half 2: 50 -> half 1 CE 0.8256 (today 0.8537)
+=== thr=0.5 dirs=own,other
+  held-out own sides, true player in the gallery  : top p >= 0.50 on 0.218 of the sides (right: 0.927)
+  held-out own sides, true player removed         : top p >= 0.50 on 0.026 of the sides
+confident opponent sides: 108846 of 726607 (0.150) | directions ['own', 'other'] | known labelled opponents per gallery player: median 6.3, quartiles 2.5 / 23.0, none: 0.054
+  kappa 1e+09 : stack x A CE 0.8515 score 0.7647 | halves 0.8537 / 0.8491 | n=5/10/15/20: 0.681 / 0.765 / 0.786 / 0.825
+  kappa 100   : stack x A CE 0.8217 score 0.7706 | halves 0.8128 / 0.8315 | n=5/10/15/20: 0.688 / 0.770 / 0.794 / 0.827
+  kappa 50    : stack x A CE 0.8178 score 0.7739 | halves 0.8069 / 0.8298 | n=5/10/15/20: 0.689 / 0.771 / 0.797 / 0.836
+  kappa 30    : stack x A CE 0.8165 score 0.7745 | halves 0.8048 / 0.8295 | n=5/10/15/20: 0.693 / 0.772 / 0.796 / 0.834
+  kappa 20    : stack x A CE 0.8165 score 0.7762 | halves 0.8044 / 0.8299 | n=5/10/15/20: 0.695 / 0.771 / 0.798 / 0.838
+  kappa 10    : stack x A CE 0.8185 score 0.7774 | halves 0.8061 / 0.8322 | n=5/10/15/20: 0.695 / 0.771 / 0.802 / 0.839
+  kappa 5     : stack x A CE 0.8225 score 0.7752 | halves 0.8098 / 0.8365 | n=5/10/15/20: 0.694 / 0.768 / 0.797 / 0.840
+kappa chosen on half 1: 20 -> half 2 CE 0.8299 (today 0.8491) | chosen on half 2: 30 -> half 1 CE 0.8048 (today 0.8537)

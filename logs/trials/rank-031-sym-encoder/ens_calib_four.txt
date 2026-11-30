@@ -1,0 +1,10 @@
+calib, draws 0-7; files: ['LL_calib_e2dp.npz', 'LL_calib_r31s1.npz', 'LL_calib_r31s2.npz', 'LL_calib_r25g2.npz']
+  reference alone                    w [0.588 0.845] CE 0.7801 score 0.7750 +- 0.0101
+  r31s1 alone                        w [0.582 0.849] CE 0.7736 score 0.7801 +- 0.0100 | paired +0.0051 +- 0.0023
+  r31s2 alone                        w [0.58  0.831] CE 0.7733 score 0.7778 +- 0.0101 | paired +0.0029 +- 0.0033
+  r25g2 alone                        w [0.586 0.834] CE 0.7772 score 0.7751 +- 0.0102 | paired +0.0001 +- 0.0023
+  mean of all files                  w [0.58  0.853] CE 0.7728 score 0.7773 +- 0.0101 | paired +0.0024 +- 0.0020
+  free weights                       w [ 0.578 -0.203  0.325  0.414  0.307] CE 0.7712 score 0.7783 +- 0.0101 | paired +0.0034 +- 0.0029
+  2-fold by player: reference alone        score 0.7742
+  2-fold by player: mean of all files      score 0.7781 | paired to the reference +0.0040 +- 0.0020
+  2-fold by player: free weights           score 0.7787 | paired to the reference +0.0045 +- 0.0028

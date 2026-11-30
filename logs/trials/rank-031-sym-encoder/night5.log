@@ -1,0 +1,9 @@
+[11-19 20:15:22] EPOCH 1 (step 3227): held-out games top-1 0.3881 nll 3.6144 (uniform 8.90) | s = 0 | epoch 32.8 min
+[11-19 20:45:43] EPOCH 2 (step 6454): held-out games top-1 0.4011 nll 3.5178 (uniform 8.90) | s = 0 | epoch 30.3 min
+[11-19 21:16:46] EPOCH 3 (step 9681): held-out games top-1 0.4159 nll 3.4396 (uniform 8.90) | s = 0 | epoch 31.0 min
+[11-19 21:53:48] EPOCH 4 (step 12908): held-out games top-1 0.4235 nll 3.3925 (uniform 8.90) | s = 0 | epoch 37.0 min
+[11-19 22:26:13] EPOCH 5 (step 16135): held-out games top-1 0.4236 nll 3.3858 (uniform 8.90) | s = 0 | epoch 32.3 min
+[11-19 22:27:28] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4236 / 3.3858 | mean embedding over 8 symmetries: 0.4354 / 3.3081
+[11-19 22:27:28] DONE: 16135 steps, best held-out nll 3.3858, wall 2.75 h
+11-20 00:02:48 member sid_xdev_w192_sym done
+11-20 00:02:51 sid_xdev_d20_sym: training (--exclude-parts dev --ch 128 --blocks 20 --accum 2)

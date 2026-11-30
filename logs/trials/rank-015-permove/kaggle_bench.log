@@ -1,0 +1,7 @@
+gpu Tesla T4 | torch 2.11.0+cu130 | batch 512
+board rebuild only: 1.6 ms / batch of 512 = 315134 pos/s
+10x128  fp16 NCHW 3.31M params | train 282 ms/step = 1814 pos/s (peak 2.47 GiB) | inference 5745 pos/s
+10x128  fp16 NHWC 3.31M params | train 215 ms/step = 2386 pos/s (peak 3.08 GiB) | inference 7003 pos/s
+10x128  fp32 NCHW 3.31M params | train 628 ms/step = 815 pos/s (peak 5.10 GiB) | inference 2512 pos/s
+10x128  fp32 NHWC 3.31M params | train 1005 ms/step = 509 pos/s (peak 5.27 GiB) | inference 1347 pos/s
+BEST_CONFIG 10x128 amp 1 channels_last 1 train 2386 pos/s inference 7003 pos/s

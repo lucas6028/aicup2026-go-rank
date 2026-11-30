@@ -1,0 +1,16 @@
+=== refit.sh combine TAG=d20dry MEMBER=permove_d20dry [2026-11-16 13:59:33]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 src/stacker.py devcv --sources cnn,humansl,engine8,permove,permove_opp,hand,spread8 --variant ord_tau --member=cnn=data/preds/cnn_v2b/cnn_v2b_{split}.npz --member=permove=data/preds/permove/permove_pc_{split}.npz --member=permove=data/preds/permove/permove_d20dry_{split}.npz --member=permove_opp=data/preds/permove/permove_opp_{split}.npz --member=permove_opp=data/preds/permove/permove_d20dry_opp_{split}.npz --curve --out-tag d20dry --stage R28dry --note PIPELINE DRY RUN with a FAKE member (copy of the 10x128 features), not a result --combine
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz', 'data/preds/permove/permove_d20dry_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz', 'data/preds/permove/permove_d20dry_opp_{split}.npz']
+  combined 5 stored folds from partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8__d20dry.npz (features sha 6e52f5965610)
+devcv ord_tau|cnn+humansl+engine8+permove+permove_opp+hand+spread8 split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6750 +/- 0.0090 (player-bootstrap SE)   draw0 0.6647   exact 0.5234
+  secondary expscore 0.6737 +/- 0.0092 (player-bootstrap SE)   draw0 0.6624   exact 0.5209
+  secondary argmax   0.6732 +/- 0.0091 (player-bootstrap SE)   draw0 0.6614   exact 0.5210
+  per-level (balanced): D 0.831  C 0.674  B 0.685  A 0.620  1D 0.584  2D 0.545  3D 0.609  4D 0.651  5D 0.703  6D 0.849
+  lambda per fold [0.001, 0.0001, 0.01, 0.001, 0.01] | alpha ['0.05', '0.04', '0.04', '0.04', '0.04'] | F=99 | 17 s
+  curve (balanced/expscore): n5=0.6123/0.6101 n10=0.6747/0.6728 n15=0.7005/0.6988 n20=0.7144/0.7137
+--- combine: exit 0, 38 s [2026-11-16 14:00:10]

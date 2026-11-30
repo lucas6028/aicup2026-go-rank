@@ -1,0 +1,17 @@
+[     6s] config(s) ['val'] stage enc | pool B [726607] | tag '_r31s5' fit 'r31s5' runs [['sid_val_d20_sym', 'sid_val_w192_sym2']]
+GUARD ok: val: all 6452 classes are gallery players
+[    18s] val enc: ensemble of 2 encoders (mean of the scores): ['sid_val_d20_sym', 'sid_val_w192_sym2']
+GUARD ok: val/dev: all 14085 query games belong to part dev, none to a gallery player
+GUARD ok: val/calib: all 11490 query games belong to part calib, none to a gallery player
+GUARD ok: val enc val: the held-out games belong to gallery players
+GUARD ok: val enc_lab_dev: every candidate is a gallery player
+[    24s] wrote data\oppid\val\enc_lab_dev_r31s5.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+GUARD ok: val enc_lab_calib: every candidate is a gallery player
+[    28s] wrote data\oppid\val\enc_lab_calib_r31s5.npz {'rows': (11490,), 'idx': (11490, 50), 'val': (11490, 50)}
+GUARD ok: val enc_lab_poolB: every candidate is a gallery player
+GUARD ok: val enc_lab_poolB: rows are exactly pool B (726607 games of gallery players)
+GUARD ok: val enc_lab_poolB: no side has its own owner as a candidate
+[   141s] wrote data\oppid\val\enc_lab_poolB_r31s5.npz {'rows': (726607,), 'idx': (726607, 12), 'val': (726607, 12)}
+GUARD ok: val enc_lab_val: every candidate is a gallery player
+[   150s] wrote data\oppid\val\enc_lab_val_r31s5.npz {'rows': (28045,), 'idx': (28045, 50), 'val': (28045, 50)}
+[   151s] done

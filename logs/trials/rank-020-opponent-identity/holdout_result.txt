@@ -1,0 +1,35 @@
+HOLDOUT frozen stack (final_l1), all 200 draws split=holdout  R=200 draws x 460 questions, mean games/question 12.43
+  PRIMARY   balanced 0.6924 +/- 0.0096 (player-bootstrap SE)   draw0 0.7067   exact 0.5524
+  secondary expscore 0.6910 +/- 0.0097 (player-bootstrap SE)   draw0 0.7100   exact 0.5488
+  secondary argmax   0.6907 +/- 0.0096 (player-bootstrap SE)   draw0 0.7100   exact 0.5490
+  per-level (balanced): D 0.825  C 0.744  B 0.745  A 0.667  1D 0.540  2D 0.562  3D 0.623  4D 0.652  5D 0.699  6D 0.868
+PIPELINE = stack x A x B  (B kept: True)
+HOLDOUT frozen stack, draws 0-7 split=holdout  R=8 draws x 460 questions, mean games/question 12.40
+  PRIMARY   balanced 0.6940 +/- 0.0103 (player-bootstrap SE)   draw0 0.7067   exact 0.5538
+  secondary expscore 0.6930 +/- 0.0104 (player-bootstrap SE)   draw0 0.7100   exact 0.5516
+  secondary argmax   0.6929 +/- 0.0104 (player-bootstrap SE)   draw0 0.7100   exact 0.5519
+  per-level (balanced): D 0.828  C 0.748  B 0.752  A 0.661  1D 0.564  2D 0.552  3D 0.620  4D 0.666  5D 0.691  6D 0.859
+  question CE 1.0712 (uniform 2.3026)
+HOLDOUT PIPELINE (stack x identity), draws 0-7 split=holdout  R=8 draws x 460 questions, mean games/question 12.40
+  PRIMARY   balanced 0.7691 +/- 0.0098 (player-bootstrap SE)   draw0 0.7683   exact 0.6568
+  secondary expscore 0.7698 +/- 0.0098 (player-bootstrap SE)   draw0 0.7685   exact 0.6573
+  secondary argmax   0.7698 +/- 0.0099 (player-bootstrap SE)   draw0 0.7699   exact 0.6582
+  per-level (balanced): D 0.864  C 0.788  B 0.816  A 0.728  1D 0.653  2D 0.684  3D 0.717  4D 0.761  5D 0.779  6D 0.900
+  question CE 0.8555 (uniform 2.3026)
+HOLDOUT stack x A split=holdout  R=8 draws x 460 questions, mean games/question 12.40
+  PRIMARY   balanced 0.7625 +/- 0.0099 (player-bootstrap SE)   draw0 0.7568   exact 0.6473
+  secondary expscore 0.7638 +/- 0.0097 (player-bootstrap SE)   draw0 0.7659   exact 0.6492
+  secondary argmax   0.7643 +/- 0.0096 (player-bootstrap SE)   draw0 0.7659   exact 0.6503
+  per-level (balanced): D 0.858  C 0.781  B 0.811  A 0.719  1D 0.654  2D 0.674  3D 0.707  4D 0.754  5D 0.773  6D 0.896
+  question CE 0.8708 (uniform 2.3026)
+HOLDOUT stack x (A + B) split=holdout  R=8 draws x 460 questions, mean games/question 12.40
+  PRIMARY   balanced 0.7691 +/- 0.0098 (player-bootstrap SE)   draw0 0.7683   exact 0.6568
+  secondary expscore 0.7698 +/- 0.0098 (player-bootstrap SE)   draw0 0.7685   exact 0.6573
+  secondary argmax   0.7698 +/- 0.0099 (player-bootstrap SE)   draw0 0.7699   exact 0.6582
+  per-level (balanced): D 0.864  C 0.788  B 0.816  A 0.728  1D 0.653  2D 0.684  3D 0.717  4D 0.761  5D 0.779  6D 0.900
+  question CE 0.8555 (uniform 2.3026)
+   n= 5: argmax score  stack 0.6265   pipeline 0.6974
+   n=10: argmax score  stack 0.6917   pipeline 0.7753
+   n=15: argmax score  stack 0.7174   pipeline 0.7869
+   n=20: argmax score  stack 0.7362   pipeline 0.8227
+[   39s] done

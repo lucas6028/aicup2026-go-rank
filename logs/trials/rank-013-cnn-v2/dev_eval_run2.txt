@@ -1,0 +1,6 @@
+cnn_v2b_dev.npz split=dev  R=200 draws x 380 questions, mean games/question 12.41
+  PRIMARY   balanced 0.6055 +/- 0.0109 (player-bootstrap SE)   draw0 0.6060   exact 0.4527
+  secondary expscore 0.5947 +/- 0.0117 (player-bootstrap SE)   draw0 0.6002   exact 0.4301
+  secondary argmax   0.5955 +/- 0.0109 (player-bootstrap SE)   draw0 0.6031   exact 0.4471
+  per-level (balanced): D 0.829  C 0.683  B 0.641  A 0.554  1D 0.502  2D 0.438  3D 0.530  4D 0.525  5D 0.623  6D 0.729
+EXIT 0

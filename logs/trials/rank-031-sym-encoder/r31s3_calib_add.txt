@@ -1,0 +1,4 @@
+calib, draws 0-7 | in use: ['LL_calib_e2dp.npz', 'LL_calib_r31s2.npz'] | new: LL_calib_r31s3.npz
+  in-sample weights: mean in use 0.7794 (CE 0.7732) | with the new file 0.7780 (CE 0.7748) | paired -0.0014 +- 0.0018 | new file alone 0.7721 (CE 0.7884)
+  2-fold by player:  mean in use 0.7787 | with the new file 0.7777 | paired -0.0010 +- 0.0019
+GATE (2-fold paired >= 1 paired SE and in-sample paired > 0): FAIL

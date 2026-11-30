@@ -1,0 +1,20 @@
+﻿[   157s] profiles 7040 question games 87275
+[   724s] tokens + profiles B 40114 games
+[   734s]   scored 1000 / 362748
+[  1219s]   scored 51000 / 362748
+[  1710s]   scored 101000 / 362748
+[  2205s]   scored 151000 / 362748
+[  2777s]   scored 201000 / 362748
+[  3289s]   scored 251000 / 362748
+[  3789s]   scored 301000 / 362748
+[  4291s]   scored 351000 / 362748
+[  5008s] tokens + profiles W 47161 games
+[  5018s]   scored 1000 / 363859
+[  5559s]   scored 51000 / 363859
+[  6112s]   scored 101000 / 363859
+[  6649s]   scored 151000 / 363859
+[  7193s]   scored 201000 / 363859
+[  7741s]   scored 251000 / 363859
+[  7944s]   scored 301000 / 363859
+[  7959s]   scored 351000 / 363859
+[  7964s] saved

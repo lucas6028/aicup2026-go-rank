@@ -1,0 +1,97 @@
+# Task 2 data audit (src/preprocess.py audit)
+quantiles below are 0/1/10/50/90/99/100%
+
+## 1. Format
+train: 1000000 games | official format 1000000 | black first 1000000 | alternating 1000000 | illegal 0 | passes 0 | other SGF properties 0 | suicides 0
+test: 10000 games | official format 10000 | black first 10000 | alternating 10000 | illegal 0 | passes 0 | other SGF properties 0 | suicides 0
+train HD values {-1: 1000000} | test HD values {0: 7720, 1: 2280}
+train rank column == file level: True
+
+## 2. Players
+players 8007 | in more than one level 0
+level  players  games/player: min median mean max | players with >=20 games of one colour | games W share
+D      890      5     44  112.4   965 |   559 | 0.500
+C      817      5     45  122.4  1545 |   465 | 0.500
+B     1048      1     37   95.4   674 |   555 | 0.500
+A     1582      1     24   63.2   924 |   698 | 0.500
+1D     433      1     87  230.9  1505 |   373 | 0.500
+2D     610      6     75  163.9  1467 |   471 | 0.500
+3D     618      2     64  161.8  1416 |   481 | 0.500
+4D     640      9     60  156.2  1800 |   463 | 0.500
+5D     658      3     64  152.0  1275 |   521 | 0.500
+6D     711      2     63  140.6  1442 |   555 | 0.500
+test: 800 questions | games per question 5 5 5 12.5 20 20 20 | questions with mixed colour 0 | W share 0.518
+
+## 3. Game length (moves)
+train D   100 108 156 235 284 319 445 | mean 227.8
+train C   100 108 157 234 284 318 445 | mean 227.3
+train B   100 108 154 234 285 320 380 | mean 226.6
+train A   100 108 151 230 285 321 417 | mean 223.9
+train 1D  100 108 151 230 286 324 382 | mean 224.0
+train 2D  100 107 148 227 285 322 426 | mean 221.6
+train 3D  100 106 144 222 284 323 398 | mean 218.2
+train 4D  100 106 142 221 285 325 396 | mean 217.5
+train 5D  100 106 143 221 289 328 397 | mean 218.5
+train 6D  100 105 138 213 287 328 383 | mean 213.5
+train all 100 107 147 228 285 323 445 | mean 221.9
+test  all 100 106 146 229 286 326.01 367 | mean 222.2
+test HD0 100 107 146 228 286 325 367 | HD1 100 105 144 230.5 286 329.21 363
+train games longer than the longest test game (367): 93 (0.0093%)
+share per 20-move bin from 100 (train | test):
+  100:0.032|0.035 120:0.045|0.049 140:0.065|0.061 160:0.085|0.084 180:0.101|0.101 200:0.118|0.111 220:0.140|0.135 240:0.154|0.154 260:0.132|0.136 280:0.080|0.082 300:0.035|0.038 320:0.011|0.012 340:0.002|0.003 360:0.000|0.000 380:0.000|0.000 400:0.000|0.000 420:0.000|0.000
+
+## 4. Captures per game (stones removed)
+train D   median  10 mean  13.4 | games with no capture 0.031
+train C   median  10 mean  13.4 | games with no capture 0.027
+train B   median  10 mean  13.4 | games with no capture 0.026
+train A   median  10 mean  13.3 | games with no capture 0.026
+train 1D  median  10 mean  13.7 | games with no capture 0.023
+train 2D  median   9 mean  13.2 | games with no capture 0.024
+train 3D  median   9 mean  12.8 | games with no capture 0.028
+train 4D  median   9 mean  13.5 | games with no capture 0.026
+train 5D  median  10 mean  13.9 | games with no capture 0.022
+train 6D  median   9 mean  13.6 | games with no capture 0.023
+test      median  10 mean  13.8 | games with no capture 0.025
+
+## 5. Duplicate games (identical move sequence)
+train: 0 games in 0 groups of identical moves
+test games with the same move sequence as a training game: 0
+test games duplicated inside the test set: 0
+(no game is listed twice, so no game appears from both sides: the opponent is never a dataset player)
+
+## 6. Simple per-game signals of level (target player's own moves)
+line1/line2: share of own moves on the 1st/2nd line | dist: mean distance (max of dx, dy) to the
+opponent's previous move | far: share of own moves >= 5 away from it (tenuki-like) | last: target made
+the last move (in resigned games usually the winner) | first move kind: own first move, from the corner
+level    n_moves n_captured  own_line1  own_line2   own_dist    own_far last_mover  first_4-4  first_3-4  first_3-3
+D          227.8       13.4      0.104      0.161       2.97      0.183      0.485      0.673      0.280      0.008
+C          227.3       13.4      0.103      0.161       2.98      0.183      0.491      0.671      0.280      0.004
+B          226.6       13.4      0.100      0.162       3.05      0.191      0.499      0.695      0.265      0.006
+A          223.9       13.3      0.096      0.162       3.09      0.195      0.498      0.702      0.239      0.009
+1D         224.0       13.7      0.094      0.162       3.10      0.195      0.518      0.717      0.216      0.012
+2D         221.6       13.2      0.092      0.162       3.15      0.201      0.501      0.680      0.258      0.006
+3D         218.2       12.8      0.091      0.165       3.19      0.206      0.504      0.673      0.257      0.018
+4D         217.5       13.5      0.089      0.162       3.20      0.207      0.497      0.670      0.257      0.005
+5D         218.5       13.9      0.087      0.164       3.25      0.213      0.508      0.677      0.263      0.009
+6D         213.5       13.6      0.082      0.165       3.26      0.213      0.504      0.609      0.276      0.012
+test       222.2       13.8      0.092      0.164       3.14      0.200      0.528      0.710      0.239      0.013
+Spearman with level, per game (1M games):
+          -0.086     -0.009     -0.141      0.035      0.193      0.181      0.010     -0.029     -0.004      0.018
+Spearman with level, per player mean (8,007 players; a question averages 5-20 games):
+          -0.244      0.010     -0.412      0.119      0.434      0.406      0.079     -0.079      0.060      0.100
+
+## 7. Board orientation (where black plays move 1, SGF coordinates)
+level  upper-right   upper-left   lower-left  lower-right  centre line | per player: share of their first 10 black games in their usual quadrant
+D            0.753        0.026        0.037        0.171        0.013 | 0.934
+C            0.783        0.037        0.041        0.125        0.014 | 0.949
+B            0.820        0.023        0.041        0.105        0.011 | 0.950
+A            0.821        0.014        0.048        0.107        0.009 | 0.954
+1D           0.839        0.013        0.053        0.082        0.014 | 0.944
+2D           0.823        0.025        0.038        0.105        0.009 | 0.952
+3D           0.825        0.018        0.043        0.107        0.007 | 0.938
+4D           0.843        0.021        0.034        0.097        0.005 | 0.938
+5D           0.827        0.009        0.035        0.121        0.007 | 0.932
+6D           0.839        0.010        0.030        0.107        0.014 | 0.938
+test         0.792        0.034        0.069        0.096        0.008
+test  questions with black target and >= 10 games: 0.957 (same 10-game measure)
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\audit.txt

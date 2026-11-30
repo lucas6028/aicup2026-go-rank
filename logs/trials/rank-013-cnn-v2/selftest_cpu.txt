@@ -1,0 +1,4 @@
+symmetries: 8 distinct bijections, identity, closed: OK
+train: 32 games (n 100..445, all syms/colours mixed) rendered == reference
+test: 32 games (n 100..367, all syms/colours mixed) rendered == reference
+model forward OK; ALL 64 renders match. SELFTEST PASS

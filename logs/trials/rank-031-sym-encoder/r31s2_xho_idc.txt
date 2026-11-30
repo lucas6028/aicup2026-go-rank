@@ -1,0 +1,8 @@
+[     6s] config(s) ['xho'] stage idc | pool B [909840] | tag '_r31s2' fit 'r31s2' runs [['sid_xho_d20_sym', 'sid_xho_w192_sym']]
+GUARD ok: xho: all 7361 classes are gallery players
+GUARD ok: xho: part holdout has zero classes
+GUARD ok: xho: the encoder trained on gallery players only (841672 games)
+GUARD ok: xho idc_lab_holdout: every candidate is a gallery player
+[     8s] wrote data\oppid\xho\idc_lab_holdout_r31s2.npz {'rows': (13458,), 'idx': (13458, 50), 'val': (13458, 50)}
+[     8s] xho idc holdout: 13458 sides | mean P(nobody) 0.295 | share top p > 0.5: 0.325, > 0.9: 0.133 (label-free)
+[     8s] done

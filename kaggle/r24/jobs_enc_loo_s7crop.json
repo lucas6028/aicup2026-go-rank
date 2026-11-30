@@ -1,0 +1,9 @@
+{
+ "jobs": {
+  "0": [["src/sid/train.py", "--out", "{W}/sid_xdev_s7crop", "--exclude-parts", "dev", "--epochs", "14", "--seed", "7", "--split-seed", "2026", "--crop", "0.5"],
+        ["src/sid/infer.py", "--run", "{W}/sid_xdev_s7crop", "--ckpt", "best.pth", "--sets", "train_own,train_opp,test_own,test_opp"]],
+  "1": [["src/sid/train.py", "--out", "{W}/sid_xho_s7crop", "--exclude-parts", "holdout", "--epochs", "14", "--seed", "7", "--split-seed", "2026", "--crop", "0.5"],
+        ["src/sid/infer.py", "--run", "{W}/sid_xho_s7crop", "--ckpt", "best.pth", "--sets", "train_own,train_opp,test_own,test_opp"]]
+ },
+ "delete": ["last.pth"]
+}

@@ -1,0 +1,65 @@
+##### post_calib.sh TAG=permove_d20 FEATDIR=data/preds/permove/d20 [2026-11-22 08:44:33]
+data/preds/permove/d20/feats:
+total 27164
+drwxr-xr-x 1 ttsh1 197609       0 Nov 22 08:43 .
+drwxr-xr-x 1 ttsh1 197609       0 Nov 22 08:44 ..
+-rw-r--r-- 1 ttsh1 197609 8021616 Nov 22 00:40 feat_calib.npz
+-rw-r--r-- 1 ttsh1 197609 9773488 Nov 22 00:40 feat_dev.npz
+-rw-r--r-- 1 ttsh1 197609 8154365 Nov 22 00:40 feat_holdout.npz
+-rw-r--r-- 1 ttsh1 197609 1849587 Nov 22 00:40 feat_test.npz
+
+data/preds/permove/d20/feats_opp:
+total 8896
+drwxr-xr-x 1 ttsh1 197609       0 Nov 22 08:43 .
+drwxr-xr-x 1 ttsh1 197609       0 Nov 22 08:44 ..
+-rw-r--r-- 1 ttsh1 197609 2132969 Nov 22 00:40 feat_calib.npz
+-rw-r--r-- 1 ttsh1 197609 2616702 Nov 22 00:40 feat_dev.npz
+-rw-r--r-- 1 ttsh1 197609 2498344 Nov 22 00:40 feat_holdout.npz
+-rw-r--r-- 1 ttsh1 197609 1850077 Nov 22 00:40 feat_test.npz
+=== own_calib [2026-11-22 08:44:33]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 src/permove/calib.py --feat-dir data/preds/permove/d20/feats --out-dir data/preds/permove --sets dev,holdout,test,calib --R 100 --tag permove_d20 --score-dev 0
+calibration pool: 400 players, games per player min 20 / median 30 (HD<=1, <= 30)
+calib fit gen  a=0.1111 c=0 ce=1.4442 | in-sample calib questions: balanced 0.5808 expscore 0.5797 argmax 0.5685
+calib fit disc a=0 c=0.003715 ce=1.2917 | in-sample calib questions: balanced 0.6161 expscore 0.6158 argmax 0.6035
+calib fit both a=0.03659 c=0.003064 ce=1.2742 | in-sample calib questions: balanced 0.6278 expscore 0.6292 argmax 0.6135
+wrote data/preds/permove\permove_d20_dev.npz 52748 games
+wrote data/preds/permove\permove_d20_holdout.npz 44062 games
+wrote data/preds/permove\permove_d20_test.npz 10000 games
+wrote data/preds/permove\permove_d20_calib.npz 43337 games
+--- own_calib: exit 0, 23 s
+=== opp_apply [2026-11-22 08:44:56]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 src/permove/calib.py --feat-dir data/preds/permove/d20/feats_opp --out-dir data/preds/permove --sets dev,holdout,test,calib --tag permove_d20_opp --apply-json data/preds/permove/permove_d20_calibration.json --score-dev 0
+applying calibrator data/preds/permove/permove_d20_calibration.json {'gen': (0.11111, 0.0), 'disc': (0.0, 0.003715), 'both': (0.03659, 0.003064)}
+wrote data/preds/permove\permove_d20_opp_dev.npz 14091 games
+wrote data/preds/permove\permove_d20_opp_holdout.npz 13471 games
+wrote data/preds/permove\permove_d20_opp_test.npz 10000 games
+wrote data/preds/permove\permove_d20_opp_calib.npz 11490 games
+--- opp_apply: exit 0, 5 s
+=== own_check [2026-11-22 08:45:01]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 src/permove/check_outputs.py --tag permove_d20
+dev      permove_d20_dev.npz   52748 games  needed  52748  missing 0  n_moves=own moves: True  finite: True  -> OK
+holdout  permove_d20_holdout.npz   44062 games  needed  44062  missing 0  n_moves=own moves: True  finite: True  -> OK
+test     permove_d20_test.npz   10000 games  needed  10000  missing 0  n_moves=own moves: True  finite: True  -> OK
+calib    permove_d20_calib.npz   43337 games  needed  43337  missing 0  n_moves=own moves: True  finite: True  -> OK
+canonical calib pool (C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\humansl\calib_pool.csv): 11490 gids
+ALL OK
+--- own_check: exit 0, 3 s
+=== opp_check [2026-11-22 08:45:04]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 src/permove/check_outputs.py --tag permove_d20_opp --opp 1
+dev      permove_d20_opp_dev.npz   14091 games  needed  14091  missing 0  n_moves=own moves: True  finite: True  -> OK
+holdout  permove_d20_opp_holdout.npz   13471 games  needed  13471  missing 0  n_moves=own moves: True  finite: True  -> OK
+test     permove_d20_opp_test.npz   10000 games  needed  10000  missing 0  n_moves=own moves: True  finite: True  -> OK
+calib    permove_d20_opp_calib.npz   11490 games  needed  11490  missing 0  n_moves=own moves: True  finite: True  -> OK
+canonical calib pool (C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\humansl\calib_pool.csv): 11490 gids
+ALL OK
+--- opp_check: exit 0, 3 s
+5bcff2afbb714d01fdf66225f99f4f95c7320581b8b1c9db2c22b0c80ebe39a4 *data/preds/permove/permove_d20_calibration.json
+b4a925fa8c3daf6a916fe095e44a825540ee0ef2e0f8e63c02176fefa913b0dc *data/preds/permove/permove_d20_dev.npz
+7fffa7bf6f6c8173b0cc5314f89da9f562a0af40392b36a27188ae7ba61b1ceb *data/preds/permove/permove_d20_opp_dev.npz
+f1c621a7ae64b39bd42dbbe7e0ad79e37ca5f9a40749fc881b506365c7e701d5 *data/preds/permove/permove_d20_holdout.npz
+d813b5d11e92f146aa4f0344e3f8164947cc314a970964b526f3c7233b1870df *data/preds/permove/permove_d20_opp_holdout.npz
+a0c3d8184cbe02a303d37c5cd339dc415f6fe40594b456619a4c22d1b16c154b *data/preds/permove/permove_d20_test.npz
+70c1f25eadffaa80ca70480722dc01d4d580d88b6b4b4351bf0a2aa38190300c *data/preds/permove/permove_d20_opp_test.npz
+82dc194ddc5bccba0e1a5e36a7851e086fbeb110650dcb4478dc518678b20ba6 *data/preds/permove/permove_d20_calib.npz
+9b212634ee5d99785204b273ae060e7b2efa24f5466fe0f1108b55e446eda541 *data/preds/permove/permove_d20_opp_calib.npz
+##### post_calib.sh done [2026-11-22 08:45:07]

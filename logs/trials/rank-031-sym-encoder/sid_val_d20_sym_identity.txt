@@ -1,0 +1,7 @@
+[11-19 09:59:38] EPOCH 1 (step 2617): held-out games top-1 0.3819 nll 3.5479 (uniform 8.77) | s = 0 | epoch 60.5 min
+[11-19 11:58:33] EPOCH 2 (step 5234): held-out games top-1 0.4016 nll 3.4510 (uniform 8.77) | s = 0 | epoch 118.8 min
+[11-19 12:57:54] EPOCH 3 (step 7851): held-out games top-1 0.4132 nll 3.3693 (uniform 8.77) | s = 0 | epoch 56.8 min
+[11-19 13:54:31] EPOCH 4 (step 10468): held-out games top-1 0.4208 nll 3.3187 (uniform 8.77) | s = 0 | epoch 56.5 min
+[11-19 14:51:37] EPOCH 5 (step 13085): held-out games top-1 0.4230 nll 3.3122 (uniform 8.77) | s = 0 | epoch 57.0 min
+[11-19 14:54:28] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4230 / 3.3122 | mean embedding over 8 symmetries: 0.4310 / 3.2458
+identity rule: base NLL 3.4676, fine-tuned NLL (s = 0) 3.3122, pass=1

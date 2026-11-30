@@ -1,0 +1,27 @@
+09:50:16 args {"root": "C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task2_Project", "data_dir": null, "trial_dir": null, "out": "C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/pilot", "device": "cuda", "budget_min": 24.0, "batch": 512, "ch": 96, "blocks": 6, "pch": 64, "lr": 0.001, "wd": 0.01, "lam": 1.0, "max_train_games": 200000, "eval_every_min": 4.0, "ckpt_every_min": 60.0, "mon_positions": 8192, "seed": 0, "use_hd": 1, "hd_csv": "C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task2_Project\\data\\train_hd.csv", "channels_last": 0, "amp": 0, "bench": 0} | world 1
+09:50:18 gpu NVIDIA GeForce GTX 1660 Ti x 1, torch 2.6.0+cu124
+09:50:28 calib_players.csv sha256 53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c
+09:50:29 leak guard: training games 698408 of 6559 players; calib games 76047 of 400 players; train∩dev 0, train∩holdout 0, train∩calib 0, calib∩(dev∪holdout) 0
+09:50:37 evalkit.assert_no_leak(train gids, dev/holdout) and (calib gids, dev): OK; train gids ⊂ evalkit.train_gids()
+09:50:40 pilot subset: 200000 training games
+09:50:46 training positions (own moves) 22283136 in 200000 games
+09:50:48 model {"cin": 26, "ch": 96, "blocks": 6, "pch": 64, "khid": 8, "rhid": 256, "gpool_every": 4}, 1.26M params
+09:51:01 eval step 0: {"ce_true": 5.4724, "ce_other": 5.4721, "top1": 0.0088, "rce": 2.301, "racc": 0.0961, "gacc": 0.1089, "adv": -0.0003}
+09:51:06 step 5 seen 0.00M lr 2.00e-05 gen 5.5288 rank 2.3105 | 265 pos/s (train time 0.0 min of 24.0)
+09:53:40 step 200 seen 0.10M lr 9.85e-04 gen 3.4136 rank 2.2828 | 648 pos/s (train time 2.6 min of 24.0)
+09:55:03 eval: {"ce_true": 2.4883, "ce_other": 2.4904, "top1": 0.3781, "rce": 2.4918, "racc": 0.1042, "gacc": 0.0997, "adv": 0.0021, "step": 275, "seen": 140800, "train_min": 3.8475}
+09:56:36 step 400 seen 0.20M lr 9.05e-04 gen 2.4158 rank 2.2283 | 582 pos/s (train time 5.4 min of 24.0)
+09:59:09 eval: {"ce_true": 2.2682, "ce_other": 2.2741, "top1": 0.4121, "rce": 2.2499, "racc": 0.1294, "gacc": 0.1107, "adv": 0.0059, "step": 596, "seen": 305152, "train_min": 7.8502}
+09:59:12 step 600 seen 0.31M lr 7.86e-04 gen 2.3063 rank 2.2014 | 658 pos/s (train time 7.9 min of 24.0)
+10:01:38 step 800 seen 0.41M lr 6.39e-04 gen 2.2256 rank 2.1830 | 699 pos/s (train time 10.3 min of 24.0)
+10:03:15 eval: {"ce_true": 2.1853, "ce_other": 2.1894, "top1": 0.428, "rce": 2.3879, "racc": 0.1204, "gacc": 0.1102, "adv": 0.0041, "step": 919, "seen": 470528, "train_min": 11.8499}
+10:04:19 step 1000 seen 0.51M lr 4.69e-04 gen 2.1598 rank 2.1703 | 636 pos/s (train time 12.9 min of 24.0)
+10:07:12 step 1200 seen 0.61M lr 2.84e-04 gen 2.0995 rank 2.1574 | 592 pos/s (train time 15.8 min of 24.0)
+10:07:21 eval: {"ce_true": 2.078, "ce_other": 2.0857, "top1": 0.4445, "rce": 2.1634, "racc": 0.1439, "gacc": 0.108, "adv": 0.0077, "step": 1204, "seen": 616448, "train_min": 15.8468}
+10:09:51 step 1400 seen 0.72M lr 1.48e-04 gen 2.0574 rank 2.1448 | 646 pos/s (train time 18.3 min of 24.0)
+10:11:26 eval: {"ce_true": 2.0227, "ce_other": 2.0306, "top1": 0.4512, "rce": 2.1496, "racc": 0.1527, "gacc": 0.1049, "adv": 0.0079, "step": 1528, "seen": 782336, "train_min": 19.8502}
+10:12:32 step 1600 seen 0.82M lr 5.21e-05 gen 2.0238 rank 2.1361 | 635 pos/s (train time 20.9 min of 24.0)
+10:15:25 step 1800 seen 0.92M lr 1.01e-05 gen 2.0065 rank 2.1349 | 589 pos/s (train time 23.8 min of 24.0)
+10:15:34 eval: {"ce_true": 2.0025, "ce_other": 2.0105, "top1": 0.4561, "rce": 2.1492, "racc": 0.1548, "gacc": 0.1096, "adv": 0.008, "step": 1801, "seen": 922112, "train_min": 23.8505}
+10:15:51 final eval: {"ce_true": 2.0029, "ce_other": 2.011, "top1": 0.4567, "rce": 2.148, "racc": 0.1555, "gacc": 0.1101, "adv": 0.0081, "step": 1811, "seen": 927232, "train_min": 24.006}
+10:15:51 saved model.pt; 1811 steps, 0.93M samples, 24.0 train-min

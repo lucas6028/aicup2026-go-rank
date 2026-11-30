@@ -1,0 +1,7 @@
+REGRESS test_moves.npy byte-equal to data/test_moves.npy: True
+REGRESS test_cap.npy byte-equal to data/test_cap.npy: True
+REGRESS test_games.csv byte-equal to data/test_games.csv: True
+packed 2000 units ({('priv2', 'candidate'): 600, ('priv2', 'question'): 400, ('pub2', 'candidate'): 600, ('pub2', 'question'): 400}), 14200 games, 3107501 moves -> C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\t1test2
+games outside the official format / not black-first alternating / illegal: 0
+HD values {0: 10838, 1: 3362} | colours {'W': 7222, 'B': 6978} | n_moves min 100 max 369
+units per n_games: {('candidate', 10): 1200, ('question', 1): 200, ('question', 2): 200, ('question', 3): 200, ('question', 5): 200}

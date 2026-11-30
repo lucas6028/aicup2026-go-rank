@@ -1,0 +1,15 @@
+ckpt data/preds/cnn_v2/run/best.pth | epoch 12 | use_hd True | OPPONENT view (colours swapped)
+  predict 128 / 14091
+  predict 6528 / 14091
+  predict 12928 / 14091
+dev: 14091 opponent sides -> data/preds/cnn_v2\cnn_v2_opp_dev.npz (2.6 min)
+  predict 128 / 13471
+  predict 6528 / 13471
+  predict 12928 / 13471
+holdout: 13471 opponent sides -> data/preds/cnn_v2\cnn_v2_opp_holdout.npz (2.7 min)
+  predict 128 / 11490
+  predict 6528 / 11490
+calib: 11490 opponent sides -> data/preds/cnn_v2\cnn_v2_opp_calib.npz (3.4 min)
+  predict 128 / 10000
+  predict 6528 / 10000
+test: 10000 opponent sides -> data/preds/cnn_v2\cnn_v2_opp_test.npz (2.5 min)

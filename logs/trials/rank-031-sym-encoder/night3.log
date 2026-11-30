@@ -1,0 +1,47 @@
+11-19 16:18:03 one-pass rows restored in data/sid/sid_val_d20_sym
+11-19 16:18:05 sid_val_w192_sym: training ( --ch 192 --blocks 10)
+[11-19 16:42:51] EPOCH 1 (step 2617): held-out games top-1 0.3811 nll 3.5742 (uniform 8.77) | s = 0 | epoch 24.7 min
+[11-19 17:09:42] EPOCH 2 (step 5234): held-out games top-1 0.3955 nll 3.4701 (uniform 8.77) | s = 0 | epoch 26.9 min
+[11-19 17:39:57] EPOCH 3 (step 7851): held-out games top-1 0.4077 nll 3.3932 (uniform 8.77) | s = 0 | epoch 30.2 min
+[11-19 18:12:53] EPOCH 4 (step 10468): held-out games top-1 0.4168 nll 3.3464 (uniform 8.77) | s = 0 | epoch 32.8 min
+[11-19 18:39:01] EPOCH 5 (step 13085): held-out games top-1 0.4176 nll 3.3404 (uniform 8.77) | s = 0 | epoch 26.1 min
+[11-19 18:40:16] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4176 / 3.3404 | mean embedding over 8 symmetries: 0.4252 / 3.2711
+[11-19 18:40:16] DONE: 13085 steps, best held-out nll 3.3404, wall 2.37 h
+11-19 18:40:17 sid_val_w192_sym: embeddings (train_own,train_opp)
+11-19 19:11:11 member sid_val_w192_sym done
+19:13:51 r31s2 enc: 10 GUARD ok lines
+19:37:07 r31s2 ex: 5 GUARD ok lines
+19:37:12 r31s2 fit_beta: 1 GUARD ok lines
+19:37:37 r31s2 fit_idc: 1 GUARD ok lines
+19:37:55 r31s2 ens: 6 GUARD ok lines
+19:37:58 r31s2 idc: 4 GUARD ok lines
+19:38:06 r31s2 fit_a: 2 GUARD ok lines
+19:38:12 r31s2 fit_pp: 6 GUARD ok lines
+19:38:22 r31s2 evid: 16 GUARD ok lines
+SET calib, draws 0-7, 400 questions per draw, 400 players
+  stack alone            expscore 0.6749 +- 0.0111 | balanced 0.6722 | CE 1.0853 | n=5/10/15/20: 0.614 / 0.669 / 0.698 / 0.718
+reference data/oppid/val/LL_calib_e2dp.npz: expscore 0.7757
+data/oppid/val/LL_calib_r31s2.npz
+  stack x A              expscore 0.7747 +- 0.0103 | balanced 0.7718 | CE 0.8143 | n=5/10/15/20: 0.693 / 0.771 / 0.796 / 0.838
+  stack x A x B          expscore 0.7741 +- 0.0103 | balanced 0.7775 | CE 0.8097 | n=5/10/15/20: 0.703 / 0.767 / 0.792 / 0.834
+  A alone                expscore 0.7489 +- 0.0108 | balanced 0.7491 | CE 0.9183 | n=5/10/15/20: 0.659 / 0.739 / 0.769 / 0.829
+  B alone                expscore 0.4100 +- 0.0153 | balanced 0.4545 | CE 2.0585 | n=5/10/15/20: 0.356 / 0.408 / 0.443 / 0.431
+  paired difference to the reference: -0.0016 +- 0.0028 (player bootstrap); better on 0.027 of questions, worse on 0.030
+19:38:27 gate r31s2 done
+SET calib, draws 0-7, 400 questions per draw, 400 players | fixed weights (stack, A) = (0.515, 0.746)
+  stack alone                        0.6749 +- 0.0111 | CE 1.0853 | n=5/10/15/20: 0.614 / 0.669 / 0.698 / 0.718
+reference data/oppid/val/LL_calib_e2dp.npz
+  stack x A  (1, 1)                  0.7733 +- 0.0100 | CE 0.8191 | n=5/10/15/20: 0.690 / 0.774 / 0.792 / 0.837
+  stack x A  fixed weights           0.7754 +- 0.0102 | CE 0.7843 | n=5/10/15/20: 0.693 / 0.776 / 0.795 / 0.837
+  A alone                            0.7439 +- 0.0107 | CE 0.9334 | n=5/10/15/20: 0.636 / 0.746 / 0.762 / 0.831
+data/oppid/val/LL_calib_r31s2.npz
+  stack x A  (1, 1)                  0.7747 +- 0.0103 | CE 0.8143 | n=5/10/15/20: 0.693 / 0.771 / 0.796 / 0.838 | paired +0.0014 +- 0.0027 (better 0.027, worse 0.025)
+  stack x A  fixed weights           0.7781 +- 0.0101 | CE 0.7764 | n=5/10/15/20: 0.698 / 0.773 / 0.799 / 0.842 | paired +0.0027 +- 0.0034 (better 0.033, worse 0.030)
+  A alone                            0.7489 +- 0.0108 | CE 0.9183 | n=5/10/15/20: 0.659 / 0.739 / 0.769 / 0.829
+  stack x (A_ref + A_new) / 2, fixed w 0.7789 +- 0.0101 | CE 0.7773 | n=5/10/15/20: 0.696 / 0.778 / 0.799 / 0.841 | paired +0.0035 +- 0.0021 (better 0.018, worse 0.013)
+calib, draws 0-7, weights (stack, A) fitted in-sample on calib for each file
+  LL_calib_e2dp.npz (reference)                w (0.588, 0.845) CE 0.7801 score 0.7750 +- 0.0101 | n=5/10/15/20: 0.690 / 0.776 / 0.797 / 0.837
+  LL_calib_r31s1.npz                           w (0.582, 0.849) CE 0.7736 score 0.7801 +- 0.0100 | n=5/10/15/20: 0.697 / 0.783 / 0.799 / 0.841 | paired +0.0051 +- 0.0023 (better 0.024, worse 0.016)
+  LL_calib_r31s2.npz                           w (0.580, 0.831) CE 0.7733 score 0.7778 +- 0.0101 | n=5/10/15/20: 0.698 / 0.775 / 0.799 / 0.839 | paired +0.0029 +- 0.0033 (better 0.033, worse 0.029)
+11-19 19:38:35 composition that goes on: NONE
+11-19 19:38:35 no composition beats e2dp by one paired SE on calib: stopping

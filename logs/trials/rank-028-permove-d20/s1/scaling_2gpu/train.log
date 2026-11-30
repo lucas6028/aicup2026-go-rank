@@ -1,0 +1,11 @@
+00:15:47 args {"root": "/tmp/proj", "data_dir": null, "trial_dir": null, "out": "/kaggle/working/scaling_2gpu", "device": "cuda", "budget_min": 30, "batch": 512, "ch": 128, "blocks": 20, "pch": 64, "lr": 0.001, "wd": 0.01, "lam": 1.0, "rank_dropout": 0.0, "rank_ls": 0.0, "max_train_games": 0, "eval_every_min": 20.0, "ckpt_every_min": 30.0, "mon_positions": 32768, "seed": 0, "use_hd": 1, "hd_csv": "/tmp/proj/data/train_hd.csv", "channels_last": 1, "amp": 1, "bench": 300, "schedule_min": null, "resume": ""} | world 2
+00:15:47 gpu Tesla T4 x 2, torch 2.11.0+cu130
+00:15:50 calib_players.csv sha256 53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c
+00:15:50 leak guard: training games 698408 of 6559 players; calib games 76047 of 400 players; train&dev 0, train&holdout 0, train&calib 0, calib&(dev|holdout) 0
+00:15:51 evalkit.assert_no_leak(train gids, dev/holdout) and (calib gids, dev): OK; train gids subset of evalkit.train_gids()
+00:15:55 training positions (own moves) 77797968 in 698408 games
+00:15:56 model {"cin": 26, "ch": 128, "blocks": 20, "pch": 64, "khid": 8, "rhid": 256, "gpool_every": 4, "rdrop": 0.0}, 6.37M params
+00:16:00 step 5 seen 0.01M lr 2.00e-05 gen 5.5414 rank 2.3088 | 1198 pos/s (train time 0.0 min of 30.0)
+00:17:29 step 200 seen 0.20M lr 9.99e-04 gen 3.2367 rank 2.2685 | 2257 pos/s (train time 1.5 min of 30.0)
+00:18:16 step 300 seen 0.31M lr 9.95e-04 gen 2.3614 rank 2.2045 | 2166 pos/s (train time 2.3 min of 30.0)
+00:18:16 bench done

@@ -1,0 +1,8 @@
+val: 89518 of 726607 pool sides kept (p > 0.60, HD <= 1) = 13.4% on top of 670044 own training games; players that gain a side: 2455
+   classes with 5-20 own games: +1.0% sides
+   classes with 20-40 own games: +2.2% sides
+   classes with 40-80 own games: +4.6% sides
+   classes with 80-160 own games: +9.2% sides
+   classes with 160-400 own games: +14.6% sides
+   classes with 400- own games: +19.6% sides
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\oppid\val\selftrain.npz

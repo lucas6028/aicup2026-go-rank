@@ -1,0 +1,9 @@
+GUARD ok: xho: all 7361 classes are gallery players
+GUARD ok: xho: part holdout has zero classes
+GUARD ok: xho b2 holdout: every question game belongs to part holdout
+[   205s] xho b2 holdout: 454862 black pool sides against 1829 question prototypes (2 encoder(s))
+[   383s] xho b2 holdout: 454978 white pool sides against 1851 question prototypes (2 encoder(s))
+GUARD ok: xho b2 holdout: every kept side is a game of a gallery player
+GUARD ok: xho b2 holdout: every kept side has the same colour of its question
+[   383s] wrote data\oppid\xho\b2_top_e2_holdout.npz {'rows': (8, 460, 64), 'z': (8, 460, 64), 'pid': (8, 460), 'n': (8, 460), 'black': (8, 460)}
+[   384s] done

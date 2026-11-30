@@ -1,0 +1,63 @@
+{
+ "jobs": {
+  "0": [
+   [
+    "src/sid/train.py",
+    "--out",
+    "{W}/sid_xho_w192",
+    "--exclude-parts",
+    "holdout",
+    "--epochs",
+    "14",
+    "--seed",
+    "7",
+    "--split-seed",
+    "2026",
+    "--crop",
+    "0.5",
+    "--ch",
+    "192"
+   ],
+   [
+    "src/sid/infer.py",
+    "--run",
+    "{W}/sid_xho_w192",
+    "--ckpt",
+    "best.pth",
+    "--sets",
+    "train_own,train_opp,test_own,test_opp"
+   ]
+  ],
+  "1": [
+   [
+    "src/sid/train.py",
+    "--out",
+    "{W}/sid_xho_d20",
+    "--exclude-parts",
+    "holdout",
+    "--epochs",
+    "14",
+    "--seed",
+    "7",
+    "--split-seed",
+    "2026",
+    "--crop",
+    "0.5",
+    "--blocks",
+    "20"
+   ],
+   [
+    "src/sid/infer.py",
+    "--run",
+    "{W}/sid_xho_d20",
+    "--ckpt",
+    "best.pth",
+    "--sets",
+    "train_own,train_opp,test_own,test_opp"
+   ]
+  ]
+ },
+ "delete": [
+  "last.pth"
+ ]
+}

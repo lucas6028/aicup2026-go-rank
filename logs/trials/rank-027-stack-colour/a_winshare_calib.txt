@@ -1,0 +1,14 @@
+dev: 2527 questions with A spread >= 4 (of 3040); question win share sd 0.171, whole-file sd 0.101
+  question share   true - A      slope -0.104 +- 0.108 levels per unit share
+  question share   true - stack  slope -0.096 +- 0.129 levels per unit share
+  question share   A - stack     slope +0.007 +- 0.107 levels per unit share
+  whole-file share true - A      slope -0.344 +- 0.207 levels per unit share
+  whole-file share true - stack  slope -0.087 +- 0.297 levels per unit share
+  whole-file share A - stack     slope +0.258 +- 0.261 levels per unit share
+calib: 2531 questions with A spread >= 4 (of 3200); question win share sd 0.167, whole-file sd 0.092
+  question share   true - A      slope +0.213 +- 0.115 levels per unit share
+  question share   true - stack  slope +0.009 +- 0.176 levels per unit share
+  question share   A - stack     slope -0.204 +- 0.150 levels per unit share
+  whole-file share true - A      slope +0.461 +- 0.284 levels per unit share
+  whole-file share true - stack  slope +0.168 +- 0.434 levels per unit share
+  whole-file share A - stack     slope -0.292 +- 0.349 levels per unit share

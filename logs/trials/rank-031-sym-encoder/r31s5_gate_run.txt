@@ -1,0 +1,19 @@
+03:02:49 r31s5 enc: 10 GUARD ok lines
+03:33:53 r31s5 ex: 5 GUARD ok lines
+03:34:11 r31s5 fit_beta: 1 GUARD ok lines
+03:35:24 r31s5 fit_idc: 1 GUARD ok lines
+03:36:29 r31s5 ens: 6 GUARD ok lines
+03:36:44 r31s5 idc: 4 GUARD ok lines
+03:37:17 r31s5 fit_a: 2 GUARD ok lines
+03:37:43 r31s5 fit_pp: 6 GUARD ok lines
+03:38:24 r31s5 evid: 16 GUARD ok lines
+SET calib, draws 0-7, 400 questions per draw, 400 players
+  stack alone            expscore 0.6749 +- 0.0111 | balanced 0.6722 | CE 1.0853 | n=5/10/15/20: 0.614 / 0.669 / 0.698 / 0.718
+reference data/oppid/val/LL_calib_e2dp.npz: expscore 0.7757
+data/oppid/val/LL_calib_r31s5.npz
+  stack x A              expscore 0.7752 +- 0.0102 | balanced 0.7745 | CE 0.8141 | n=5/10/15/20: 0.698 / 0.772 / 0.796 / 0.834
+  stack x A x B          expscore 0.7745 +- 0.0102 | balanced 0.7792 | CE 0.8097 | n=5/10/15/20: 0.704 / 0.769 / 0.794 / 0.831
+  A alone                expscore 0.7473 +- 0.0110 | balanced 0.7483 | CE 0.9127 | n=5/10/15/20: 0.652 / 0.743 / 0.768 / 0.827
+  B alone                expscore 0.4105 +- 0.0152 | balanced 0.4530 | CE 2.0571 | n=5/10/15/20: 0.356 / 0.410 / 0.443 / 0.431
+  paired difference to the reference: -0.0012 +- 0.0028 (player bootstrap); better on 0.028 of questions, worse on 0.030
+03:38:44 gate r31s5 done

@@ -1,0 +1,7 @@
+weights and confusion matrix from dev; V1 without the calib players
+SET calib, draws 0-7, 400 questions per draw | weights (stack, A) = (0.515, 0.746) | CE: S018 0.8191, weighted 0.7843
+  S018 setup (weights 1, 1)          0.7733 +- 0.0100 | n=5/10/15/20: 0.690 / 0.774 / 0.792 / 0.837
+  weights only                       0.7754 +- 0.0102 | n=5/10/15/20: 0.693 / 0.776 / 0.795 / 0.837 | paired to S018 setup +0.0020 +- 0.0030
+  C6 = weights + prior rule          0.7754 +- 0.0102 | n=5/10/15/20: 0.693 / 0.776 / 0.795 / 0.837 | paired to S018 setup +0.0020 +- 0.0030
+  (not the setup) weights + lam = 1  0.7718 +- 0.0101 | n=5/10/15/20: 0.685 / 0.772 / 0.795 / 0.834 | paired to S018 setup -0.0016 +- 0.0047
+  lambda-hat per draw (label-free): [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]

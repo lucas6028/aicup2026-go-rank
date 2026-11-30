@@ -1,0 +1,6 @@
+GUARD ok: all: all 7858 classes are gallery players
+[    63s] all b2 test: statistics of 1000000 pool sides against 800 question prototypes, encoder final1
+GUARD ok: all b2 test: every kept side is a game of a gallery player
+GUARD ok: all b2 test: every kept side has the colour of its question
+[   174s] wrote data\oppid\all\b2_top_test.npz {'rows': (1, 800, 64), 'z': (1, 800, 64), 'pid': (1, 800), 'n': (1, 800), 'black': (1, 800)}
+[   174s] done

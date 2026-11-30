@@ -1,0 +1,3 @@
+SET calib | stack frozen x A e2dp        | weights (stack, A) from dev = (0.515, 0.746) | C6 score 0.7754 +- 0.0102 | CE 0.7843 | n=5/10/15/20: 0.693 / 0.776 / 0.795 / 0.837 | stack alone 0.6749 | lam [0.0]
+SET calib | stack v2e    x A e2dp        | weights (stack, A) from dev = (0.524, 0.744) | C6 score 0.7785 +- 0.0100 | CE 0.7802 | n=5/10/15/20: 0.689 / 0.787 / 0.798 / 0.839 | stack alone 0.6814 | lam [0.0]
+paired (v2e x e2dp) - (frozen x e2dp): +0.0032 +- 0.0018 (better on 0.017 of questions, worse on 0.012)

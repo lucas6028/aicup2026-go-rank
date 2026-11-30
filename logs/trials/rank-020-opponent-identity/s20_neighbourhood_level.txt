@@ -1,0 +1,14 @@
+﻿
+edges with p > 0.5: 105165 of 726607 pool-B sides (0.145); distinct targets 6158, distinct recognised opponents 2670
+all edges: L_X == L_G 0.451, within 1 0.857, SD of L_X - L_G 1.279, mean -0.063
+edges whose opponent has >= 5 other neighbours: 0.995 (median other neighbours 182)
+HD0: n 79665 | corr(L_G, L_X) 0.906 | corr(L_G, m_X) 0.915 | corr(L_X, m_X) 0.987 | RMSE of L_G from L_X 1.258, from m_
+X 1.174 | exact: L_X 0.457, round(m_X) 0.425
+     linear fit on half the targets: L_G ~ +0.05 +0.085 L_X +0.915 m_X | held-out RMSE 1.174 (L_X alone 1.261) | exact 
+after rounding 0.429, within 1 0.877
+HD1: n 24824 | corr(L_G, L_X) 0.906 | corr(L_G, m_X) 0.924 | corr(L_X, m_X) 0.980 | RMSE of L_G from L_X 1.319, from m_
+X 1.165 | exact: L_X 0.432, round(m_X) 0.451
+     linear fit on half the targets: L_G ~ +0.01 -0.035 L_X +1.047 m_X | held-out RMSE 1.167 (L_X alone 1.313) | exact 
+after rounding 0.451, within 1 0.887
+
+

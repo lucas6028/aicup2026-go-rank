@@ -1,0 +1,7 @@
+[     6s] config(s) ['all'] stage idc | pool B [1000000] | tag '_e2dp' fit 'e2dp' runs [['sid_all_d20', 'sid_all_w192']]
+GUARD ok: all: all 7858 classes are gallery players
+GUARD ok: all: the encoder trained on gallery players only (924631 games)
+GUARD ok: all idc_lab_test: every candidate is a gallery player
+[     8s] wrote data\oppid\all\idc_lab_test_e2dp.npz {'rows': (10000,), 'idx': (10000, 50), 'val': (10000, 50)}
+[     8s] all idc test: 10000 sides | mean P(nobody) 0.309 | share top p > 0.5: 0.288, > 0.9: 0.113 (label-free)
+[     8s] done

@@ -1,0 +1,18 @@
+sym0       per-game acc 0.2336  logprob-argmax 0.5016  logprob-balanced 0.5363
+mean8      per-game acc 0.2274  logprob-argmax 0.4716  logprob-balanced 0.5285
+mean8prob  per-game acc 0.2252  logprob-argmax 0.4755  logprob-balanced 0.5289
+
+paired vs sym0 (mean +- 1 SE over 2000 questions):
+  mean8      logprob-argmax    -0.0300 +- 0.0076
+  mean8      logprob-balanced  -0.0078 +- 0.0065
+  mean8prob  logprob-argmax    -0.0261 +- 0.0076
+  mean8prob  logprob-balanced  -0.0074 +- 0.0067
+
+per-symmetry per-game acc: 0.2336 0.2115 0.2046 0.2109 0.2145 0.2140 0.2076 0.2113
+agreement of each symmetry's argmax with the identity: 1.000 0.416 0.401 0.417 0.426 0.442 0.410 0.426
+
+test answers changed vs sym0:
+  mean8      logprob-argmax 297  logprob-balanced 264
+  mean8      balanced dist [80, 80, 80, 80, 80, 80, 80, 80, 80, 80]
+  mean8prob  logprob-argmax 306  logprob-balanced 262
+  mean8prob  balanced dist [80, 80, 80, 80, 80, 80, 80, 80, 80, 80]

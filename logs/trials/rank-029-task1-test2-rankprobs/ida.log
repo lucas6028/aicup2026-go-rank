@@ -1,0 +1,20 @@
+GUARD ok: all: all 7858 classes are gallery players
+[   182s] all enc: ensemble of 2 encoders (mean of the scores): ['sid_all_d20', 'sid_all_w192']
+GUARD ok: all enc_lab_test: every candidate is a gallery player
+[   215s] wrote data\t1test2\oppid\enc_lab_test_e2dp.npz {'rows': (14200,), 'idx': (14200, 50), 'val': (14200, 50)}
+GUARD ok: all ex: the exemplars are games of gallery players only (924631 games)
+GUARD ok: all ex test: the query sides are test games
+[  1450s] wrote data\t1test2\oppid\ex_lab_test_e2dp.npz {'rows': (14200,), 'idx': (14200, 50), 'ex': (14200, 50, 2), 'names': (2,)}
+[  1450s] all ex test: 14200 sides, mean max-cosine of the first candidate 0.635, of the others 0.501
+GUARD ok: all: the encoder trained on gallery players only (924631 games)
+GUARD ok: all idc_lab_test: every candidate is a gallery player
+[  1453s] wrote data\t1test2\oppid\idc_lab_test_e2dp.npz {'rows': (14200,), 'idx': (14200, 50), 'val': (14200, 50)}
+[  1453s] all idc test: 14200 sides | mean P(nobody) 0.308 | share top p > 0.5: 0.292, > 0.9: 0.113 (label-free)
+[  1466s] emb_test_opp read from {'sid_all_d20': 'C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task2_Project\\data\\t1test2\\sid\\sid_all_d20\\emb_test_opp.npy', 'sid_all_w192': 'C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task2_Project\\data\\t1test2\\sid\\sid_all_w192\\emb_test_opp.npy'}
+GUARD ok: all idc_lab_test (as read by evid): every candidate is a gallery player
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): every candidate is a gallery player
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): rows are exactly pool B (1000000 games of gallery players)
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): no side has its own owner as a candidate
+GUARD ok: all personal profiles: counts come from gallery files and gallery players only, never a player against himself
+[  1468s] evid: personal profiles kappa 30 from 127260 confident pool-B sides; 14200 sides; mean P(nobody) 0.719; top p > 0.5: 0.145
+[  1469s] done ida

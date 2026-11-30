@@ -1,0 +1,28 @@
+PASS calib coverage: 11490 gids, exactly the split in order
+PASS calib schema
+PASS calib all features finite
+PASS calib n_scored >= 20 (min own 20, opp 20)
+PASS calib visits == 8, not shrunk
+PASS calib signs: black-move change -2.22, white-move change 2.18
+PASS calib mean loss own 2.378 opp 2.367, own top-1 0.337
+PASS calib moves schema (gid + ['row', 'move', 'own', 'ploss', 'wrloss', 'logp', 'top1'])
+PASS calib moves: row range, own in {0,1}, finite ploss/wrloss/logp (912184 rows)
+PASS calib moves file consistent with feat (own counts and clipped mean loss)
+  info calib: 8-visit vs 1-visit own loss_mean corr 0.881, means 2.378 vs 2.459
+PASS pilot (300 games) own_loss_mean Kaggle-8 vs PC-8 corr 0.9995 >= 0.95
+  info pilot own_loss_median Kaggle-8 vs PC-8 corr 0.9944
+  info pilot own_frac_gt3 Kaggle-8 vs PC-8 corr 0.9950
+PASS dev coverage: 14091 gids, exactly the split in order
+PASS dev schema
+PASS dev all features finite
+PASS dev n_scored >= 20 (min own 20, opp 20)
+PASS dev visits == 8, not shrunk
+PASS dev signs: black-move change -2.19, white-move change 2.16
+PASS dev mean loss own 2.352 opp 2.351, own top-1 0.337
+PASS dev moves schema (gid + ['row', 'move', 'own', 'ploss', 'wrloss', 'logp', 'top1'])
+PASS dev moves: row range, own in {0,1}, finite ploss/wrloss/logp (1120276 rows)
+PASS dev moves file consistent with feat (own counts and clipped mean loss)
+  info dev: 8-visit vs 1-visit own loss_mean corr 0.878, means 2.352 vs 2.457
+PASS cross-split own mean loss within 6%: {'calib': 2.378, 'dev': 2.352}
+PASS cross-split opp mean loss within 6%: {'calib': 2.367, 'dev': 2.351}
+RESULT PASS 0 failures

@@ -1,0 +1,24 @@
+dev: 14091 games, 1574604 positions, loaded in 7 s
+  1024 / 1574604 positions, 221 pos/s
+  78848 / 1574604 positions, 1955 pos/s
+  156672 / 1574604 positions, 1969 pos/s
+  234496 / 1574604 positions, 1821 pos/s
+  312320 / 1574604 positions, 1731 pos/s
+  390144 / 1574604 positions, 1690 pos/s
+  467968 / 1574604 positions, 1693 pos/s
+  545792 / 1574604 positions, 1695 pos/s
+  623616 / 1574604 positions, 1694 pos/s
+  701440 / 1574604 positions, 1686 pos/s
+  779264 / 1574604 positions, 1682 pos/s
+  857088 / 1574604 positions, 1676 pos/s
+  934912 / 1574604 positions, 1676 pos/s
+  1012736 / 1574604 positions, 1678 pos/s
+  1090560 / 1574604 positions, 1680 pos/s
+  1168384 / 1574604 positions, 1682 pos/s
+  1246208 / 1574604 positions, 1682 pos/s
+  1324032 / 1574604 positions, 1684 pos/s
+  1401856 / 1574604 positions, 1685 pos/s
+  1479680 / 1574604 positions, 1685 pos/s
+  1557504 / 1574604 positions, 1686 pos/s
+done: 1574604 positions in 938 s = 1679 pos/s
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/full_opp/feat_dev.npz

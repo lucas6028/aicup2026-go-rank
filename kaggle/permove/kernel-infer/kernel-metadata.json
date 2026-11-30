@@ -1,0 +1,22 @@
+{
+  "id": "haoping6028/aicup2026-go-permove-infer",
+  "title": "aicup2026-go-permove-infer",
+  "code_file": "aicup2026-go-permove-infer.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "haoping6028/aicup2026-go-permove-src",
+    "haoping6028/aicup2026-go-packed"
+  ],
+  "kernel_sources": [
+    "haoping6028/aicup2026-go-permove-train"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

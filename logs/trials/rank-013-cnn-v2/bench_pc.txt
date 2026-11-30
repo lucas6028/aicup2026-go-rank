@@ -1,0 +1,5 @@
+NVIDIA GeForce GTX 1660 Ti | channels_last fp16-amp | batch 128 | ch 256 blocks 10 | per step: gather 22.5 ms, render 72.6 ms, train step 4719.1 ms -> 27 games/s, max mem 1.92 GB
+NVIDIA GeForce GTX 1660 Ti | NCHW fp16-amp | batch 128 | ch 256 blocks 10 | per step: gather 6.7 ms, render 22.7 ms, train step 3284.6 ms -> 39 games/s, max mem 1.86 GB
+NVIDIA GeForce GTX 1660 Ti | NCHW fp32 | batch 128 | ch 256 blocks 10 | per step: gather 2.9 ms, render 8.9 ms, train step 469.2 ms -> 266 games/s, max mem 2.80 GB
+
+[exited with code 0]

@@ -1,0 +1,13 @@
+train prefix hashes 1,000,000  distinct 999,608  1s
+test questions 800  games 10,000  HD[1] games 2,280
+questions with mixed HD within the question: 510 / 800
+sym 0: prefix hits 0
+sym 1: prefix hits 0
+sym 2: prefix hits 0
+sym 3: prefix hits 0
+sym 4: prefix hits 0
+sym 5: prefix hits 0
+sym 6: prefix hits 0
+sym 7: prefix hits 0
+full-sequence identical (sym 0, first 0 hits checked): 0
+done 3s

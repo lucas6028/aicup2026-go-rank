@@ -1,0 +1,130 @@
+/usr/bin/python3 -X utf8 /tmp/proj/src/permove/infer.py --root /tmp/proj --ckpt /kaggle/working/run/model.pt --set dev --pool full --opponent 0 --out /kaggle/working/feats/feat_dev.npz --batch 1024 --use-hd 1 --hd-csv /tmp/proj/data/train_hd.csv --amp 1 --channels-last 1
+dev: 52748 games, 5866837 positions, loaded in 2 s
+  1024 / 5866837 positions, 692 pos/s
+  293888 / 5866837 positions, 3084 pos/s
+  586752 / 5866837 positions, 3099 pos/s
+  879616 / 5866837 positions, 3109 pos/s
+  1172480 / 5866837 positions, 3111 pos/s
+  1465344 / 5866837 positions, 3112 pos/s
+  1758208 / 5866837 positions, 3115 pos/s
+  2051072 / 5866837 positions, 3118 pos/s
+  2343936 / 5866837 positions, 3120 pos/s
+  2636800 / 5866837 positions, 3121 pos/s
+  2929664 / 5866837 positions, 3121 pos/s
+  3222528 / 5866837 positions, 3122 pos/s
+  3515392 / 5866837 positions, 3123 pos/s
+  3808256 / 5866837 positions, 3122 pos/s
+  4101120 / 5866837 positions, 3123 pos/s
+  4393984 / 5866837 positions, 3123 pos/s
+  4686848 / 5866837 positions, 3123 pos/s
+  4979712 / 5866837 positions, 3124 pos/s
+  5272576 / 5866837 positions, 3124 pos/s
+  5565440 / 5866837 positions, 3123 pos/s
+  5858304 / 5866837 positions, 3123 pos/s
+done: 5866837 positions in 1879 s = 3122 pos/s
+wrote /kaggle/working/feats/feat_dev.npz
+job feats/feat_dev.npz exit 0
+/usr/bin/python3 -X utf8 /tmp/proj/src/permove/infer.py --root /tmp/proj --ckpt /kaggle/working/run/model.pt --set test --pool full --opponent 0 --out /kaggle/working/feats/feat_test.npz --batch 1024 --use-hd 1 --hd-csv /tmp/proj/data/train_hd.csv --amp 1 --channels-last 1
+test: 10000 games, 1111124 positions, loaded in 1 s
+  1024 / 1111124 positions, 689 pos/s
+  56320 / 1111124 positions, 3003 pos/s
+  111616 / 1111124 positions, 3021 pos/s
+  166912 / 1111124 positions, 3055 pos/s
+  222208 / 1111124 positions, 3082 pos/s
+  277504 / 1111124 positions, 3092 pos/s
+  332800 / 1111124 positions, 3094 pos/s
+  388096 / 1111124 positions, 3098 pos/s
+  443392 / 1111124 positions, 3102 pos/s
+  498688 / 1111124 positions, 3106 pos/s
+  553984 / 1111124 positions, 3109 pos/s
+  609280 / 1111124 positions, 3111 pos/s
+  664576 / 1111124 positions, 3112 pos/s
+  719872 / 1111124 positions, 3112 pos/s
+  775168 / 1111124 positions, 3112 pos/s
+  830464 / 1111124 positions, 3112 pos/s
+  885760 / 1111124 positions, 3112 pos/s
+  941056 / 1111124 positions, 3112 pos/s
+  996352 / 1111124 positions, 3112 pos/s
+  1051648 / 1111124 positions, 3113 pos/s
+  1106944 / 1111124 positions, 3114 pos/s
+done: 1111124 positions in 357 s = 3110 pos/s
+wrote /kaggle/working/feats/feat_test.npz
+job feats/feat_test.npz exit 0
+/usr/bin/python3 -X utf8 /tmp/proj/src/permove/infer.py --root /tmp/proj --ckpt /kaggle/working/run/model.pt --set dev --pool core --opponent 1 --out /kaggle/working/feats_opp/feat_dev.npz --batch 1024 --use-hd 1 --hd-csv /tmp/proj/data/train_hd.csv --amp 1 --channels-last 1
+dev: 14091 games, 1574604 positions, loaded in 2 s
+  1024 / 1574604 positions, 679 pos/s
+  78848 / 1574604 positions, 3120 pos/s
+  156672 / 1574604 positions, 3159 pos/s
+  234496 / 1574604 positions, 3195 pos/s
+  312320 / 1574604 positions, 3208 pos/s
+  390144 / 1574604 positions, 3212 pos/s
+  467968 / 1574604 positions, 3218 pos/s
+  545792 / 1574604 positions, 3223 pos/s
+  623616 / 1574604 positions, 3227 pos/s
+  701440 / 1574604 positions, 3230 pos/s
+  779264 / 1574604 positions, 3232 pos/s
+  857088 / 1574604 positions, 3233 pos/s
+  934912 / 1574604 positions, 3234 pos/s
+  1012736 / 1574604 positions, 3234 pos/s
+  1090560 / 1574604 positions, 3234 pos/s
+  1168384 / 1574604 positions, 3234 pos/s
+  1246208 / 1574604 positions, 3234 pos/s
+  1324032 / 1574604 positions, 3234 pos/s
+  1401856 / 1574604 positions, 3234 pos/s
+  1479680 / 1574604 positions, 3234 pos/s
+  1557504 / 1574604 positions, 3235 pos/s
+done: 1574604 positions in 487 s = 3230 pos/s
+wrote /kaggle/working/feats_opp/feat_dev.npz
+job feats_opp/feat_dev.npz exit 0
+/usr/bin/python3 -X utf8 /tmp/proj/src/permove/infer.py --root /tmp/proj --ckpt /kaggle/working/run/model.pt --set test --pool full --opponent 1 --out /kaggle/working/feats_opp/feat_test.npz --batch 1024 --use-hd 1 --hd-csv /tmp/proj/data/train_hd.csv --amp 1 --channels-last 1
+test: 10000 games, 1111027 positions, loaded in 0 s
+  1024 / 1111027 positions, 734 pos/s
+  56320 / 1111027 positions, 3272 pos/s
+  111616 / 1111027 positions, 3318 pos/s
+  166912 / 1111027 positions, 3349 pos/s
+  222208 / 1111027 positions, 3372 pos/s
+  277504 / 1111027 positions, 3384 pos/s
+  332800 / 1111027 positions, 3389 pos/s
+  388096 / 1111027 positions, 3392 pos/s
+  443392 / 1111027 positions, 3396 pos/s
+  498688 / 1111027 positions, 3400 pos/s
+  553984 / 1111027 positions, 3403 pos/s
+  609280 / 1111027 positions, 3406 pos/s
+  664576 / 1111027 positions, 3407 pos/s
+  719872 / 1111027 positions, 3409 pos/s
+  775168 / 1111027 positions, 3409 pos/s
+  830464 / 1111027 positions, 3410 pos/s
+  885760 / 1111027 positions, 3410 pos/s
+  941056 / 1111027 positions, 3411 pos/s
+  996352 / 1111027 positions, 3411 pos/s
+  1051648 / 1111027 positions, 3411 pos/s
+  1106944 / 1111027 positions, 3412 pos/s
+done: 1111027 positions in 326 s = 3404 pos/s
+wrote /kaggle/working/feats_opp/feat_test.npz
+job feats_opp/feat_test.npz exit 0
+/usr/bin/python3 -X utf8 /tmp/proj/src/permove/infer.py --root /tmp/proj --ckpt /kaggle/working/run/model.pt --set /kaggle/input/datasets/haoping6028/aicup2026-go-permove-src/calib_pool_gids.txt --pool full --opponent 1 --out /kaggle/working/feats_opp/feat_calib.npz --batch 1024 --use-hd 1 --hd-csv /tmp/proj/data/train_hd.csv --amp 1 --channels-last 1
+/kaggle/input/datasets/haoping6028/aicup2026-go-permove-src/calib_pool_gids.txt: 11490 games, 1275782 positions, loaded in 2 s
+  1024 / 1275782 positions, 710 pos/s
+  64512 / 1275782 positions, 3122 pos/s
+  128000 / 1275782 positions, 3146 pos/s
+  191488 / 1275782 positions, 3183 pos/s
+  254976 / 1275782 positions, 3206 pos/s
+  318464 / 1275782 positions, 3213 pos/s
+  381952 / 1275782 positions, 3215 pos/s
+  445440 / 1275782 positions, 3220 pos/s
+  508928 / 1275782 positions, 3225 pos/s
+  572416 / 1275782 positions, 3227 pos/s
+  635904 / 1275782 positions, 3229 pos/s
+  699392 / 1275782 positions, 3229 pos/s
+  762880 / 1275782 positions, 3229 pos/s
+  826368 / 1275782 positions, 3229 pos/s
+  889856 / 1275782 positions, 3229 pos/s
+  953344 / 1275782 positions, 3230 pos/s
+  1016832 / 1275782 positions, 3229 pos/s
+  1080320 / 1275782 positions, 3230 pos/s
+  1143808 / 1275782 positions, 3230 pos/s
+  1207296 / 1275782 positions, 3230 pos/s
+  1270784 / 1275782 positions, 3231 pos/s
+done: 1275782 positions in 396 s = 3225 pos/s
+wrote /kaggle/working/feats_opp/feat_calib.npz
+job feats_opp/feat_calib.npz exit 0

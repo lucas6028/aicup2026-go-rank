@@ -1,0 +1,9 @@
+['sid_all_d20_sym', 'sid_all_w192_sym']: prototypes 14513 (player x colour with >= 5 training games)
+TEST questions                               n  800 | best prototype cosine [0.535 0.601 0.687 0.743 0.802 0.878 0.937] | gap to second: median 0.020, 95% 0.099
+(+) held-out games of class players          n 2746 | best prototype cosine [0.599 0.658 0.759 0.826 0.887 0.944 0.968] | gap to second: median 0.120, 95% 0.254 | own prototype is the best: 0.927
+(-) players the encoder never saw            n  509 | best prototype cosine [0.554 0.591 0.667 0.724 0.788 0.857 0.911] | gap to second: median 0.017, 95% 0.085
+threshold 0.911: test above 0.024 | (+) above 0.156 | (-) above 0.012
+threshold 0.759: test above 0.439 | (+) above 0.750 | (-) above 0.360
+threshold 0.826: test above 0.154 | (+) above 0.500 | (-) above 0.108
+gap threshold 0.148 (99% of (-)): test above 0.018 | (+) above 0.367
+(-) control: level of the best prototype equals the true level 0.358, within one 0.692 | at gap >= 0.148: n 6, equal 0.833

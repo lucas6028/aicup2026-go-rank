@@ -1,0 +1,15 @@
+Candidate sub-units (first n of the 10 games): mean max p of the posterior, A / B
+  n= 1  A 0.575  B 0.587  | A entropy 1.00 nats
+  n= 2  A 0.562  B 0.593  | A entropy 1.04 nats
+  n= 3  A 0.554  B 0.613  | A entropy 1.05 nats
+  n= 5  A 0.553  B 0.654  | A entropy 1.05 nats
+  n=10  A 0.553  B 0.725  | A entropy 1.06 nats
+questions with 2 games: mixed colours 99 / 200; mean max p A mixed 0.578 vs one colour 0.549
+questions with 3 games: mixed colours 146 / 200; mean max p A mixed 0.540 vs one colour 0.546
+questions with 5 games: mixed colours 175 / 200; mean max p A mixed 0.542 vs one colour 0.599
+candidates: black games per candidate {0: 13, 1: 26, 2: 72, 3: 159, 4: 236, 5: 249, 6: 204, 7: 138, 8: 63, 9: 26, 10: 14}
+candidate 10 339 0.77
+question 1 174 0.954
+question 2 137 0.898
+question 3 119 0.815
+question 5 89 0.831

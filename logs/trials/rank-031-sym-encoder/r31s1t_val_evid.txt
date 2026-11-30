@@ -1,0 +1,24 @@
+[     1s] config(s) ['val'] stage evid | pool B [726607] | tag '_r31s1t' fit 'r31s1t' runs [['sid_val_d20_sym', 'sid_val_w192']]
+GUARD ok: val: all 6452 classes are gallery players
+GUARD ok: val ens_lab_poolB (as read by evid): every candidate is a gallery player
+GUARD ok: val ens_lab_poolB (as read by evid): rows are exactly pool B (726607 games of gallery players)
+GUARD ok: val ens_lab_poolB (as read by evid): no side has its own owner as a candidate
+GUARD ok: val idc_lab_dev (as read by evid): every candidate is a gallery player
+GUARD ok: val nbq_q_dev: rows are exactly pool B
+GUARD ok: val ens_lab_poolB (as read by the personal profiles): every candidate is a gallery player
+GUARD ok: val ens_lab_poolB (as read by the personal profiles): rows are exactly pool B (726607 games of gallery players)
+GUARD ok: val ens_lab_poolB (as read by the personal profiles): no side has its own owner as a candidate
+GUARD ok: val personal profiles: counts come from gallery files and gallery players only, never a player against himself
+[     2s] val evid dev: personal profiles, kappa 30, from 66905 confident pool-B sides
+[     4s] wrote data\oppid\val\LL_dev_r31s1t.npz {'LLa': (8, 380, 10), 'LLb': (8, 380, 10)}
+[     4s] val evid dev (label-free): mean P(nobody) 0.729 | share of opponent sides with top p > 0.5: 0.137 | B: expected matched sides per question 0.82, confident 0.05
+GUARD ok: val idc_lab_calib (as read by evid): every candidate is a gallery player
+GUARD ok: val nbq_q_calib: rows are exactly pool B
+GUARD ok: val ens_lab_poolB (as read by the personal profiles): every candidate is a gallery player
+GUARD ok: val ens_lab_poolB (as read by the personal profiles): rows are exactly pool B (726607 games of gallery players)
+GUARD ok: val ens_lab_poolB (as read by the personal profiles): no side has its own owner as a candidate
+GUARD ok: val personal profiles: counts come from gallery files and gallery players only, never a player against himself
+[     4s] val evid calib: personal profiles, kappa 30, from 66905 confident pool-B sides
+[     7s] wrote data\oppid\val\LL_calib_r31s1t.npz {'LLa': (8, 400, 10), 'LLb': (8, 400, 10)}
+[     7s] val evid calib (label-free): mean P(nobody) 0.721 | share of opponent sides with top p > 0.5: 0.146 | B: expected matched sides per question 0.83, confident 0.04
+[     8s] done

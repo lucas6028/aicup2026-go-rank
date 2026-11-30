@@ -1,0 +1,42 @@
+11-21 08:21:20 sid_val_w192_st: training ( --ch 192 --blocks 10 --soft data/oppid/val/teacher_e2dp.npz)
+[11-21 09:19:11] EPOCH 1 (step 3382): held-out games top-1 0.3763 nll 3.5758 (uniform 8.77) | s = 0 | epoch 57.1 min
+[11-21 09:56:37] EPOCH 2 (step 6764): held-out games top-1 0.3928 nll 3.4645 (uniform 8.77) | s = 0 | epoch 37.3 min
+[11-21 10:32:23] EPOCH 3 (step 10146): held-out games top-1 0.4097 nll 3.3557 (uniform 8.77) | s = 0 | epoch 35.8 min
+[11-21 11:08:28] EPOCH 4 (step 13528): held-out games top-1 0.4183 nll 3.3087 (uniform 8.77) | s = 0 | epoch 36.1 min
+[11-21 11:40:33] EPOCH 5 (step 16910): held-out games top-1 0.4202 nll 3.3009 (uniform 8.77) | s = 0 | epoch 32.1 min
+[11-21 11:41:50] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4202 / 3.3009 | mean embedding over 8 symmetries: 0.4249 / 3.2369
+[11-21 11:41:50] DONE: 16910 steps, best held-out nll 3.3009, wall 3.34 h
+11-21 11:41:52 sid_val_w192_st: embeddings (train_own,train_opp)
+11-21 12:06:17 member sid_val_w192_st done
+12:06:58 r31s4 enc: 10 GUARD ok lines
+12:16:27 r31s4 ex: 5 GUARD ok lines
+12:16:31 r31s4 fit_beta: 1 GUARD ok lines
+12:16:54 r31s4 fit_idc: 1 GUARD ok lines
+12:17:09 r31s4 ens: 6 GUARD ok lines
+12:17:12 r31s4 idc: 4 GUARD ok lines
+12:17:19 r31s4 fit_a: 2 GUARD ok lines
+12:17:24 r31s4 fit_pp: 6 GUARD ok lines
+12:17:32 r31s4 evid: 16 GUARD ok lines
+SET calib, draws 0-7, 400 questions per draw, 400 players
+  stack alone            expscore 0.6749 +- 0.0111 | balanced 0.6722 | CE 1.0853 | n=5/10/15/20: 0.614 / 0.669 / 0.698 / 0.718
+reference data/oppid/val/LL_calib_e2dp.npz: expscore 0.7757
+data/oppid/val/LL_calib_r31s4.npz
+  stack x A              expscore 0.7740 +- 0.0102 | balanced 0.7729 | CE 0.8182 | n=5/10/15/20: 0.689 / 0.772 / 0.792 / 0.842
+  stack x A x B          expscore 0.7748 +- 0.0102 | balanced 0.7781 | CE 0.8127 | n=5/10/15/20: 0.701 / 0.770 / 0.792 / 0.836
+  A alone                expscore 0.7518 +- 0.0108 | balanced 0.7508 | CE 0.9182 | n=5/10/15/20: 0.661 / 0.747 / 0.769 / 0.830
+  B alone                expscore 0.4091 +- 0.0155 | balanced 0.4522 | CE 2.0679 | n=5/10/15/20: 0.354 / 0.410 / 0.439 / 0.431
+  paired difference to the reference: -0.0010 +- 0.0027 (player bootstrap); better on 0.027 of questions, worse on 0.029
+12:17:36 gate r31s4 done
+calib, draws 0-7 | reference: mean(e2dp, r31s2) | candidate: mean(e2dp, r31s4)
+  in-sample weights: reference 0.7794 (CE 0.7732) | candidate 0.7785 (CE 0.7743) | paired -0.0009 +- 0.0013
+  2-fold by player:  reference 0.7787 | candidate 0.7786 | paired -0.0001 +- 0.0012
+GATE (2-fold paired >= 2 paired SE and in-sample paired > 0): FAIL
+calib, draws 0-7 | reference: mean(r31s2) | candidate: mean(r31s4)
+  in-sample weights: reference 0.7778 (CE 0.7733) | candidate 0.7793 (CE 0.7756) | paired +0.0014 +- 0.0021
+  2-fold by player:  reference 0.7772 | candidate 0.7783 | paired +0.0010 +- 0.0022
+GATE (2-fold paired >= 2 paired SE and in-sample paired > 0): FAIL
+calib, draws 0-7 | reference: mean(e2dp) | candidate: mean(e2dp, r31s4)
+  in-sample weights: reference 0.7750 (CE 0.7801) | candidate 0.7785 (CE 0.7743) | paired +0.0036 +- 0.0022
+  2-fold by player:  reference 0.7742 | candidate 0.7786 | paired +0.0044 +- 0.0022
+GATE (2-fold paired >= 2 paired SE and in-sample paired > 0): FAIL
+11-21 12:17:47 night8 pilot done

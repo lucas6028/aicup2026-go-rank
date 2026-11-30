@@ -1,0 +1,21 @@
+recall at false-match rates 1e-3 / 1e-4 per question, REPORT half of the calib players (6722 positives)
+cosine of centred prototypes       same colour: 0.406 / 0.156 | other colour: 0.030 / 0.005
+PLDA dim  32 shrink 0.0 | calib fit-half pools (5299 g same colour: 0.200 / 0.048 | other colour: 0.001 / 0.000
+PLDA dim  64 shrink 0.0 | calib fit-half pools (5299 g same colour: 0.276 / 0.077 | other colour: 0.000 / 0.000
+   lambda (between/within variance) top 8: [5.43 2.83 2.7  2.49 2.24 1.89 1.71 1.58]  median 0.459
+PLDA dim 128 shrink 0.0 | calib fit-half pools (5299 g same colour: 0.311 / 0.100 | other colour: 0.001 / 0.000
+PLDA dim  32 shrink 0.1 | calib fit-half pools (5299 g same colour: 0.217 / 0.053 | other colour: 0.001 / 0.000
+PLDA dim  64 shrink 0.1 | calib fit-half pools (5299 g same colour: 0.291 / 0.085 | other colour: 0.001 / 0.000
+PLDA dim 128 shrink 0.1 | calib fit-half pools (5299 g same colour: 0.322 / 0.106 | other colour: 0.002 / 0.000
+PLDA dim  32 shrink 0.0 | encoder held-out games of ga same colour: 0.243 / 0.061 | other colour: 0.026 / 0.003
+PLDA dim  64 shrink 0.0 | encoder held-out games of ga same colour: 0.301 / 0.088 | other colour: 0.018 / 0.002
+PLDA dim 128 shrink 0.0 | encoder held-out games of ga same colour: 0.336 / 0.113 | other colour: 0.012 / 0.001
+PLDA dim  32 shrink 0.1 | encoder held-out games of ga same colour: 0.262 / 0.068 | other colour: 0.030 / 0.004
+PLDA dim  64 shrink 0.1 | encoder held-out games of ga same colour: 0.327 / 0.097 | other colour: 0.023 / 0.003
+PLDA dim 128 shrink 0.1 | encoder held-out games of ga same colour: 0.355 / 0.117 | other colour: 0.018 / 0.002
+PLDA dim  32 shrink 0.0 | question games of draw 0, on same colour: 0.241 / 0.070 | other colour: 0.000 / 0.000
+PLDA dim  64 shrink 0.0 | question games of draw 0, on same colour: 0.309 / 0.092 | other colour: 0.001 / 0.000
+PLDA dim 128 shrink 0.0 | question games of draw 0, on same colour: 0.331 / 0.110 | other colour: 0.002 / 0.000
+PLDA dim  32 shrink 0.1 | question games of draw 0, on same colour: 0.261 / 0.077 | other colour: 0.000 / 0.000
+PLDA dim  64 shrink 0.1 | question games of draw 0, on same colour: 0.327 / 0.101 | other colour: 0.002 / 0.000
+PLDA dim 128 shrink 0.1 | question games of draw 0, on same colour: 0.350 / 0.116 | other colour: 0.003 / 0.000

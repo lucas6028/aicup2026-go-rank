@@ -1,0 +1,3 @@
+SET calib | A = e2dp     | weights (stack, A) from dev = (0.515, 0.746) | C6 score 0.7754 +- 0.0102 | CE 0.7843 | n=5/10/15/20: 0.693 / 0.776 / 0.795 / 0.837 | lam per draw [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+SET calib | A = e2dp     | weights (stack, A) from dev = (0.515, 0.746) | C6 score 0.7754 +- 0.0102 | CE 0.7843 | n=5/10/15/20: 0.693 / 0.776 / 0.795 / 0.837 | lam per draw [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+paired e2dp - e2dp: +0.0000 +- 0.0000 (better on 0.000 of questions, worse on 0.000)

@@ -1,0 +1,16 @@
+# Task2_Project environment: Python 3.11 venv at Task2_Project/.venv (see README.md「環境建置」).
+#
+# Install in two steps so PyPI packages don't come from the PyTorch index:
+#   uv venv .venv --python 3.11
+#   uv pip install --python .venv/Scripts/python.exe torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+#   uv pip install --python .venv/Scripts/python.exe -r requirements.txt
+#
+# Full pinned set (incl. torch==2.6.0+cu124): requirements-lock.txt
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+matplotlib==3.11.2
+webdataset==1.0.2
+sgfmill==1.1.1
+jupyter==1.1.1
+ipykernel==7.4.0

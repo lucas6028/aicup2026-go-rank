@@ -1,0 +1,78 @@
+[{"stream_name":"stdout","time":1.466025054,"data":"input /kaggle/input/aicup2026-go-engine-data ['calib_pool.csv', 'engine_feats.py', 'go_data.py', 'net.bin', 'pools_v2.csv', 'test_cap.npy', 'test_games.csv', 'test_moves.npy', 'train_cap.npy', 'train_games.csv', 'train_hd.csv', 'train_moves.npy']\n"}
+,{"stream_name":"stdout","time":2.409083459,"data":"candidate /kaggle/input/aicup2026-go-engine-data/net.bin/model.bin 105532578 46a623a366ef6ef423fa2055f1b094fd8f64c518c065e7d254a9e0829c192c5c\n"}
+,{"stream_name":"stdout","time":20.246861762,"data":"started worker 0 python /kaggle/input/aicup2026-go-engine-data/engine_feats.py run --split calib --shard 0/2 --chunk-evals 150000 --gate --out /kaggle/working/out/engine_calib.npz \u0026\u0026 python /kaggle/input/aicup2026-go-engine-data/engine_feats.py run --split dev --shard 0/2 --chunk-evals 150000  --out /kaggle/working/out/engine_dev.npz \u0026\u0026 python /kaggle/input/aicup2026-go-engine-data/engine_feats.py run --split holdout --shard 0/2 --chunk-evals 150000  --out /kaggle/working/out/engine_holdout.npz \u0026\u0026 python /kaggle/input/aicup2026-go-engine-data/engine_feats.py run --split test --shard 0/2 --chunk-evals 150000  --out /kaggle/working/out/engine_test.npz\n"}
+,{"stream_name":"stdout","time":20.247523539,"data":"started worker 1 python /kaggle/input/aicup2026-go-engine-data/engine_feats.py run --split calib --shard 1/2 --chunk-evals 150000 --gate --out /kaggle/working/out/engine_calib.npz \u0026\u0026 python /kaggle/input/aicup2026-go-engine-data/engine_feats.py run --split dev --shard 1/2 --chunk-evals 150000  --out /kaggle/working/out/engine_dev.npz \u0026\u0026 python /kaggle/input/aicup2026-go-engine-data/engine_feats.py run --split holdout --shard 1/2 --chunk-evals 150000  --out /kaggle/working/out/engine_holdout.npz \u0026\u0026 python /kaggle/input/aicup2026-go-engine-data/engine_feats.py run --split test --shard 1/2 --chunk-evals 150000  --out /kaggle/working/out/engine_test.npz\n"}
+,{"stream_name":"stdout","time":140.286335808,"data":"2 min worker0: ['train/calib: 5745 games, 467029 evals']\n"}
+,{"stream_name":"stdout","time":140.290528408,"data":"2 min worker1: ['train/calib: 5745 games, 467981 evals']\n"}
+,{"stream_name":"stdout","time":260.31349579,"data":"4 min worker0: ['train/calib: 5745 games, 467029 evals']\n"}
+,{"stream_name":"stdout","time":260.313870059,"data":"4 min worker1: ['train/calib: 5745 games, 467981 evals']\n"}
+,{"stream_name":"stdout","time":380.343304034,"data":"6 min worker0: ['GATE calib {\"n_games\": 1843, \"own_loss\": 2.4311769008636475, \"opp_loss\": 2.4312570095062256, \"own_top1\": 0.3353288769721985, \"opp_top1\": 0.3374466001987457, \"own_n\": 39.716766357421875, \"mean_black_view_change_black_moves\": -2.8939826488494873, \"mean_black_view_change_white_moves\": 2.8328897953033447}']\n"}
+,{"stream_name":"stdout","time":380.343368105,"data":"6 min worker1: ['GATE calib {\"n_games\": 1842, \"own_loss\": 2.50581431388855, \"opp_loss\": 2.4948642253875732, \"own_top1\": 0.33430352807044983, \"opp_top1\": 0.3373141586780548, \"own_n\": 39.72312545776367, \"mean_black_view_change_black_moves\": -3.0016117095947266, \"mean_black_view_change_white_moves\": 3.037367343902588}']\n"}
+,{"stream_name":"stdout","time":500.345868553,"data":"8 min worker0: ['GATE calib {\"n_games\": 1843, \"own_loss\": 2.4311769008636475, \"opp_loss\": 2.4312570095062256, \"own_top1\": 0.3353288769721985, \"opp_top1\": 0.3374466001987457, \"own_n\": 39.716766357421875, \"mean_black_view_change_black_moves\": -2.8939826488494873, \"mean_black_view_change_white_moves\": 2.8328897953033447}']\n"}
+,{"stream_name":"stdout","time":500.346107656,"data":"8 min worker1: ['GATE calib {\"n_games\": 1842, \"own_loss\": 2.50581431388855, \"opp_loss\": 2.4948642253875732, \"own_top1\": 0.33430352807044983, \"opp_top1\": 0.3373141586780548, \"own_n\": 39.72312545776367, \"mean_black_view_change_black_moves\": -3.0016117095947266, \"mean_black_view_change_white_moves\": 3.037367343902588}']\n"}
+,{"stream_name":"stdout","time":620.348913989,"data":"10 min worker0: ['chunk 2/4: 150010 evals in 273 s = 550 evals/s; total 557 s']\n"}
+,{"stream_name":"stdout","time":620.349136636,"data":"10 min worker1: ['chunk 2/4: 150031 evals in 287 s = 522 evals/s; total 576 s']\n"}
+,{"stream_name":"stdout","time":740.349678736,"data":"12 min worker0: ['chunk 2/4: 150010 evals in 273 s = 550 evals/s; total 557 s']\n"}
+,{"stream_name":"stdout","time":740.349998999,"data":"12 min worker1: ['chunk 2/4: 150031 evals in 287 s = 522 evals/s; total 576 s']\n"}
+,{"stream_name":"stdout","time":860.350551278,"data":"14 min worker0: ['chunk 3/4: 150059 evals in 277 s = 542 evals/s; total 834 s']\n"}
+,{"stream_name":"stdout","time":860.350720135,"data":"14 min worker1: ['chunk 2/4: 150031 evals in 287 s = 522 evals/s; total 576 s']\n"}
+,{"stream_name":"stdout","time":980.362122042,"data":"16 min worker0: ['train/dev: 7046 games, 573993 evals']\n"}
+,{"stream_name":"stdout","time":980.362964185,"data":"16 min worker1: ['train/dev: 7045 games, 574294 evals']\n"}
+,{"stream_name":"stdout","time":1100.378017511,"data":"18 min worker0: ['train/dev: 7046 games, 573993 evals']\n"}
+,{"stream_name":"stdout","time":1100.378118118,"data":"18 min worker1: ['train/dev: 7045 games, 574294 evals']\n"}
+,{"stream_name":"stdout","time":1220.378586422,"data":"20 min worker0: ['chunk 1/4: 150069 evals in 275 s = 546 evals/s; total 275 s']\n"}
+,{"stream_name":"stdout","time":1220.37928499,"data":"20 min worker1: ['train/dev: 7045 games, 574294 evals']\n"}
+,{"stream_name":"stdout","time":1340.399017125,"data":"22 min worker0: ['chunk 1/4: 150069 evals in 275 s = 546 evals/s; total 275 s']\n"}
+,{"stream_name":"stdout","time":1340.400619734,"data":"22 min worker1: ['chunk 1/4: 150004 evals in 288 s = 521 evals/s; total 288 s']\n"}
+,{"stream_name":"stdout","time":1460.401726373,"data":"24 min worker0: ['chunk 1/4: 150069 evals in 275 s = 546 evals/s; total 275 s']\n"}
+,{"stream_name":"stdout","time":1460.402237849,"data":"24 min worker1: ['chunk 1/4: 150004 evals in 288 s = 521 evals/s; total 288 s']\n"}
+,{"stream_name":"stdout","time":1580.423774611,"data":"26 min worker0: ['chunk 2/4: 150025 evals in 278 s = 540 evals/s; total 553 s']\n"}
+,{"stream_name":"stdout","time":1580.423812883,"data":"26 min worker1: ['chunk 2/4: 150071 evals in 290 s = 518 evals/s; total 577 s']\n"}
+,{"stream_name":"stdout","time":1700.436045731,"data":"28 min worker0: ['chunk 2/4: 150025 evals in 278 s = 540 evals/s; total 553 s']\n"}
+,{"stream_name":"stdout","time":1700.437598026,"data":"28 min worker1: ['chunk 2/4: 150071 evals in 290 s = 518 evals/s; total 577 s']\n"}
+,{"stream_name":"stdout","time":1820.439078068,"data":"30 min worker0: ['chunk 3/4: 150079 evals in 280 s = 536 evals/s; total 832 s']\n"}
+,{"stream_name":"stdout","time":1820.441330907,"data":"30 min worker1: ['chunk 3/4: 150025 evals in 291 s = 516 evals/s; total 868 s']\n"}
+,{"stream_name":"stdout","time":1940.45022281,"data":"32 min worker0: ['chunk 3/4: 150079 evals in 280 s = 536 evals/s; total 832 s']\n"}
+,{"stream_name":"stdout","time":1940.450681288,"data":"32 min worker1: ['chunk 3/4: 150025 evals in 291 s = 516 evals/s; total 868 s']\n"}
+,{"stream_name":"stdout","time":2060.451593497,"data":"34 min worker0: ['train/holdout: 6736 games, 547420 evals']\n"}
+,{"stream_name":"stdout","time":2060.452373273,"data":"34 min worker1: ['chunk 4/4: 124194 evals in 240 s = 518 evals/s; total 1108 s']\n"}
+,{"stream_name":"stdout","time":2180.456139949,"data":"36 min worker0: ['train/holdout: 6736 games, 547420 evals']\n"}
+,{"stream_name":"stdout","time":2180.457536834,"data":"36 min worker1: ['train/holdout: 6735 games, 547286 evals']\n"}
+,{"stream_name":"stdout","time":2300.473047405,"data":"38 min worker0: ['chunk 1/4: 150019 evals in 274 s = 547 evals/s; total 274 s']\n"}
+,{"stream_name":"stdout","time":2300.476710435,"data":"38 min worker1: ['train/holdout: 6735 games, 547286 evals']\n"}
+,{"stream_name":"stdout","time":2420.480792423,"data":"40 min worker0: ['chunk 1/4: 150019 evals in 274 s = 547 evals/s; total 274 s']\n"}
+,{"stream_name":"stdout","time":2420.4831176,"data":"40 min worker1: ['chunk 1/4: 150052 evals in 285 s = 526 evals/s; total 285 s']\n"}
+,{"stream_name":"stdout","time":2540.489457071,"data":"42 min worker0: ['chunk 1/4: 150019 evals in 274 s = 547 evals/s; total 274 s']\n"}
+,{"stream_name":"stdout","time":2540.489533192,"data":"42 min worker1: ['chunk 1/4: 150052 evals in 285 s = 526 evals/s; total 285 s']\n"}
+,{"stream_name":"stdout","time":2660.495320196,"data":"44 min worker0: ['chunk 2/4: 150079 evals in 280 s = 536 evals/s; total 554 s']\n"}
+,{"stream_name":"stdout","time":2660.495616496,"data":"44 min worker1: ['chunk 2/4: 150057 evals in 287 s = 522 evals/s; total 573 s']\n"}
+,{"stream_name":"stdout","time":2780.513933857,"data":"46 min worker0: ['chunk 2/4: 150079 evals in 280 s = 536 evals/s; total 554 s']\n"}
+,{"stream_name":"stdout","time":2780.514009308,"data":"46 min worker1: ['chunk 2/4: 150057 evals in 287 s = 522 evals/s; total 573 s']\n"}
+,{"stream_name":"stdout","time":2900.537882382,"data":"48 min worker0: ['chunk 3/4: 150055 evals in 276 s = 544 evals/s; total 830 s']\n"}
+,{"stream_name":"stdout","time":2900.53792574,"data":"48 min worker1: ['chunk 2/4: 150057 evals in 287 s = 522 evals/s; total 573 s']\n"}
+,{"stream_name":"stdout","time":3020.538401029,"data":"50 min worker0: ['chunk 4/4: 97267 evals in 183 s = 531 evals/s; total 1013 s']\n"}
+,{"stream_name":"stdout","time":3020.538908089,"data":"50 min worker1: ['chunk 3/4: 150055 evals in 287 s = 524 evals/s; total 859 s']\n"}
+,{"stream_name":"stdout","time":3140.539632263,"data":"52 min worker0: ['test/test: 5000 games, 406303 evals']\n"}
+,{"stream_name":"stdout","time":3140.539881704,"data":"52 min worker1: ['test/test: 5000 games, 406170 evals']\n"}
+,{"stream_name":"stdout","time":3260.541321167,"data":"54 min worker0: ['test/test: 5000 games, 406303 evals']\n"}
+,{"stream_name":"stdout","time":3260.541626605,"data":"54 min worker1: ['test/test: 5000 games, 406170 evals']\n"}
+,{"stream_name":"stdout","time":3380.54468505,"data":"56 min worker0: ['chunk 1/3: 150075 evals in 274 s = 547 evals/s; total 274 s']\n"}
+,{"stream_name":"stdout","time":3380.544816024,"data":"56 min worker1: ['test/test: 5000 games, 406170 evals']\n"}
+,{"stream_name":"stdout","time":3500.546314346,"data":"58 min worker0: ['chunk 1/3: 150075 evals in 274 s = 547 evals/s; total 274 s']\n"}
+,{"stream_name":"stdout","time":3500.546374994,"data":"58 min worker1: ['chunk 1/3: 150014 evals in 284 s = 528 evals/s; total 284 s']\n"}
+,{"stream_name":"stdout","time":3620.564455609,"data":"60 min worker0: ['chunk 2/3: 150048 evals in 276 s = 544 evals/s; total 550 s']\n"}
+,{"stream_name":"stdout","time":3620.564710607,"data":"60 min worker1: ['chunk 1/3: 150014 evals in 284 s = 528 evals/s; total 284 s']\n"}
+,{"stream_name":"stdout","time":3740.572105972,"data":"62 min worker0: ['chunk 2/3: 150048 evals in 276 s = 544 evals/s; total 550 s']\n"}
+,{"stream_name":"stdout","time":3740.573752212,"data":"62 min worker1: ['chunk 2/3: 150027 evals in 287 s = 522 evals/s; total 571 s']\n"}
+,{"stream_name":"stdout","time":3860.576225623,"data":"64 min worker0: ['wrote /kaggle/working/out/engine_test_s0of2.npz warnings 0']\n"}
+,{"stream_name":"stdout","time":3860.576265319,"data":"64 min worker1: ['chunk 2/3: 150027 evals in 287 s = 522 evals/s; total 571 s']\n"}
+,{"stream_name":"stdout","time":3980.576529834,"data":"66 min worker0: ['wrote /kaggle/working/out/engine_test_s0of2.npz warnings 0']\n"}
+,{"stream_name":"stdout","time":3980.577295573,"data":"66 min worker1: ['wrote /kaggle/working/out/engine_test_s1of2.npz warnings 0']\n"}
+,{"stream_name":"stdout","time":3980.577314671,"data":"exit codes [0, 0] elapsed 66.0 min (setup 0.3)\n"}
+,{"stream_name":"stderr","time":3982.608750022,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3982.608798606,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3982.846615015,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3982.846654252,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3983.734018592,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3984.603389689,"data":"[NbConvertApp] Writing 297081 bytes to __results__.html\n"}
+]

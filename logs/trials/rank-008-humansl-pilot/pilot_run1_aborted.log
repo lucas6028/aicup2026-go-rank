@@ -1,0 +1,12 @@
+400 questions, 4980 games, 12 profiles, up to 20 moves/game -> 1195200 evaluations
+  20000/1195200 evals  86 s  233 evals/s
+  40000/1195200 evals  169 s  237 evals/s
+  60000/1195200 evals  251 s  239 evals/s
+  80000/1195200 evals  330 s  243 evals/s
+  100000/1195200 evals  409 s  244 evals/s
+  120000/1195200 evals  489 s  246 evals/s
+  140000/1195200 evals  788 s  178 evals/s
+  160000/1195200 evals  1220 s  131 evals/s
+  180000/1195200 evals  1599 s  113 evals/s
+  200000/1195200 evals  1914 s  105 evals/s
+exit=1

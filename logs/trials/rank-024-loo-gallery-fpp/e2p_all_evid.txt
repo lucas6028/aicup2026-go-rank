@@ -1,0 +1,15 @@
+[     1s] config(s) ['all'] stage evid | pool B [1000000] | tag '_e2p' fit 'e2p' runs [['final1', 'sid_all_s7crop']]
+GUARD ok: all: all 7858 classes are gallery players
+GUARD ok: all ens_lab_poolB (as read by evid): every candidate is a gallery player
+GUARD ok: all ens_lab_poolB (as read by evid): rows are exactly pool B (1000000 games of gallery players)
+GUARD ok: all ens_lab_poolB (as read by evid): no side has its own owner as a candidate
+GUARD ok: all idc_lab_test (as read by evid): every candidate is a gallery player
+GUARD ok: all nbq_q_test: rows are exactly pool B
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): every candidate is a gallery player
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): rows are exactly pool B (1000000 games of gallery players)
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): no side has its own owner as a candidate
+GUARD ok: all personal profiles: counts come from gallery files and gallery players only, never a player against himself
+[     2s] all evid test: personal profiles, kappa 30, from 122099 confident pool-B sides
+[     2s] wrote data\oppid\all\LL_test_e2p.npz {'qid': (800,), 'LLa': (800, 10), 'LLb': (800, 10)}
+[     2s] all evid test (label-free): mean P(nobody) 0.721 | share of opponent sides with top p > 0.5: 0.139 | B: expected matched sides per question 0.65, confident 0.01
+[     2s] done

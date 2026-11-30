@@ -1,0 +1,27 @@
+SET calib, draws 0-7, 400 questions per draw, 400 players
+  stack alone            expscore 0.6749 +- 0.0111 | balanced 0.6722 | CE 1.0853 | n=5/10/15/20: 0.614 / 0.669 / 0.698 / 0.718
+reference data/oppid/val/LL_calib_e2.npz: expscore 0.7543
+data/oppid/val/LL_calib_e2.npz
+  stack x A              expscore 0.7513 +- 0.0103 | balanced 0.7546 | CE 0.8805 | n=5/10/15/20: 0.674 / 0.757 / 0.762 / 0.812
+  stack x A x B          expscore 0.7543 +- 0.0103 | balanced 0.7600 | CE 0.8746 | n=5/10/15/20: 0.678 / 0.760 / 0.765 / 0.814
+  paired difference to the reference: +0.0000 +- 0.0000 (player bootstrap); better on 0.000 of questions, worse on 0.000
+data/oppid/val/LL_calib_e3.npz
+  stack x A              expscore 0.7543 +- 0.0102 | balanced 0.7581 | CE 0.8737 | n=5/10/15/20: 0.675 / 0.758 / 0.767 / 0.818
+  stack x A x B          expscore 0.7567 +- 0.0101 | balanced 0.7631 | CE 0.8676 | n=5/10/15/20: 0.681 / 0.759 / 0.768 / 0.817
+  paired difference to the reference: +0.0024 +- 0.0017 (player bootstrap); better on 0.013 of questions, worse on 0.009
+data/oppid/val/LL_calib_e3d.npz
+  stack x A              expscore 0.7526 +- 0.0103 | balanced 0.7617 | CE 0.8718 | n=5/10/15/20: 0.676 / 0.754 / 0.765 / 0.815
+  stack x A x B          expscore 0.7580 +- 0.0102 | balanced 0.7640 | CE 0.8666 | n=5/10/15/20: 0.682 / 0.762 / 0.773 / 0.815
+  paired difference to the reference: +0.0038 +- 0.0019 (player bootstrap); better on 0.017 of questions, worse on 0.011
+data/oppid/val/LL_calib_e4.npz
+  stack x A              expscore 0.7568 +- 0.0102 | balanced 0.7623 | CE 0.8658 | n=5/10/15/20: 0.677 / 0.759 / 0.773 / 0.818
+  stack x A x B          expscore 0.7605 +- 0.0103 | balanced 0.7684 | CE 0.8603 | n=5/10/15/20: 0.682 / 0.763 / 0.778 / 0.818
+  paired difference to the reference: +0.0062 +- 0.0021 (player bootstrap); better on 0.020 of questions, worse on 0.010
+data/oppid/val/LL_calib_e5.npz
+  stack x A              expscore 0.7572 +- 0.0103 | balanced 0.7634 | CE 0.8644 | n=5/10/15/20: 0.680 / 0.758 / 0.772 / 0.818
+  stack x A x B          expscore 0.7589 +- 0.0102 | balanced 0.7679 | CE 0.8588 | n=5/10/15/20: 0.683 / 0.764 / 0.772 / 0.816
+  paired difference to the reference: +0.0046 +- 0.0021 (player bootstrap); better on 0.021 of questions, worse on 0.013
+data/oppid/val/LL_calib_e2d.npz
+  stack x A              expscore 0.7589 +- 0.0102 | balanced 0.7658 | CE 0.8593 | n=5/10/15/20: 0.675 / 0.758 / 0.782 / 0.820
+  stack x A x B          expscore 0.7641 +- 0.0101 | balanced 0.7688 | CE 0.8534 | n=5/10/15/20: 0.687 / 0.761 / 0.788 / 0.819
+  paired difference to the reference: +0.0098 +- 0.0032 (player bootstrap); better on 0.038 of questions, worse on 0.022

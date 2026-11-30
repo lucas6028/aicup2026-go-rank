@@ -1,0 +1,16 @@
+[     6s] config(s) ['val'] stage fit_beta | pool B [726607] | tag '_e3d' fit 'e3d' runs [['run1', 'sid_val_s7_crop', 'sid_val_d20']]
+GUARD ok: val: all 6452 classes are gallery players
+[     8s] held-out identity queries 28045; true player among the encoder top-50: 0.8290; score sd encoder 1.171 NB 20.426
+[     9s]   beta  0.0000 (= 0.00 x sd ratio): top-1 0.4258  mean log p(true player | candidates) -1.9996
+[     9s]   beta  0.0057 (= 0.10 x sd ratio): top-1 0.4322  mean log p(true player | candidates) -1.9626
+[    10s]   beta  0.0115 (= 0.20 x sd ratio): top-1 0.4379  mean log p(true player | candidates) -1.9361
+[    10s]   beta  0.0201 (= 0.35 x sd ratio): top-1 0.4448  mean log p(true player | candidates) -1.8899
+[    11s]   beta  0.0287 (= 0.50 x sd ratio): top-1 0.4481  mean log p(true player | candidates) -1.8615
+[    11s]   beta  0.0430 (= 0.75 x sd ratio): top-1 0.4521  mean log p(true player | candidates) -1.8471
+[    12s]   beta  0.0573 (= 1.00 x sd ratio): top-1 0.4510  mean log p(true player | candidates) -1.8666
+[    12s]   beta  0.0860 (= 1.50 x sd ratio): top-1 0.4386  mean log p(true player | candidates) -1.9357
+[    13s]   beta  0.1433 (= 2.50 x sd ratio): top-1 0.4112  mean log p(true player | candidates) -2.1003
+[    13s]   NB alone inside the candidate list: top-1 0.2705
+[    13s] beta chosen 0.04299687052758566
+[    13s] updated logs\trials\rank-024-loo-gallery-fpp\fit_e3d.json ['beta', 'beta_grid']
+[    13s] done

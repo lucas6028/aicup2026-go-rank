@@ -1,0 +1,20 @@
+dev, all 200 draws, all players: t0 +0.1469 t1 -0.2951 | CE 1.1010 -> 1.0947
+  fold 0: t0 +0.1885 t1 -0.3077 (fitted on 60422 questions)
+  fold 1: t0 +0.1436 t1 -0.3019 (fitted on 60324 questions)
+  fold 2: t0 +0.1078 t1 -0.2548 (fitted on 60809 questions)
+  fold 3: t0 +0.1144 t1 -0.2845 (fitted on 61020 questions)
+  fold 4: t0 +0.1785 t1 -0.3244 (fitted on 61425 questions)
+
+Dev, draws 0-7, cross-fitted correction:
+  dev   stack alone expscore 0.6774 -> 0.6764 | paired -0.0010 +- 0.0029 | CE 1.0941 -> 1.0889 | changed answers 0.065 | by n new: 0.615 / 0.677 / 0.696 / 0.721
+  dev   stack x A   expscore 0.7754 -> 0.7757 | paired +0.0003 +- 0.0020 | CE 0.8745 -> 0.8688 | changed answers 0.034 | by n new: 0.707 / 0.777 / 0.807 / 0.818
+  residual true - stack mean level, before: black -0.083, white +0.097
+  residual true - stack mean level, after: black +0.001, white +0.012
+
+Calib, draws 0-7, numbers fitted on all dev (black share 0.458):
+  calib stack alone expscore 0.6749 -> 0.6717 | paired -0.0032 +- 0.0035 | CE 1.0853 -> 1.0904 | changed answers 0.075 | by n new: 0.609 / 0.663 / 0.698 / 0.717
+  calib stack x A   expscore 0.7733 -> 0.7704 | paired -0.0030 +- 0.0022 | CE 0.8191 -> 0.8253 | changed answers 0.038 | by n new: 0.683 / 0.771 / 0.793 / 0.833
+  residual true - stack mean level, before: black +0.022, white +0.030
+  residual true - stack mean level, after: black +0.103, white -0.054
+
+PASS RULE (stack x A paired > 0 and CE lower, on dev cross-fitted AND calib): FAIL

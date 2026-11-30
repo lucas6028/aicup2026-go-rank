@@ -1,0 +1,15 @@
+[     6s] config(s) ['all'] stage evid | pool B [1000000] | tag '_r31s2' fit 'r31s2' runs [['sid_all_d20_sym', 'sid_all_w192_sym']]
+GUARD ok: all: all 7858 classes are gallery players
+GUARD ok: all ens_lab_poolB (as read by evid): every candidate is a gallery player
+GUARD ok: all ens_lab_poolB (as read by evid): rows are exactly pool B (1000000 games of gallery players)
+GUARD ok: all ens_lab_poolB (as read by evid): no side has its own owner as a candidate
+GUARD ok: all idc_lab_test (as read by evid): every candidate is a gallery player
+GUARD ok: all nbq_q_test: rows are exactly pool B
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): every candidate is a gallery player
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): rows are exactly pool B (1000000 games of gallery players)
+GUARD ok: all ens_lab_poolB (as read by the personal profiles): no side has its own owner as a candidate
+GUARD ok: all personal profiles: counts come from gallery files and gallery players only, never a player against himself
+[     9s] all evid test: personal profiles, kappa 30, from 129384 confident pool-B sides
+[    12s] wrote data\oppid\all\LL_test_r31s2.npz {'qid': (800,), 'LLa': (800, 10), 'LLb': (800, 10)}
+[    12s] all evid test (label-free): mean P(nobody) 0.711 | share of opponent sides with top p > 0.5: 0.158 | B: expected matched sides per question 0.65, confident 0.01
+[    12s] done

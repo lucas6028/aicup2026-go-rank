@@ -1,0 +1,7 @@
+[11-21 19:03:40] EPOCH 1 (step 2617): held-out games top-1 0.3643 nll 3.7041 (uniform 8.77) | s = 0 | epoch 36.4 min
+[11-21 19:40:35] EPOCH 2 (step 5234): held-out games top-1 0.3723 nll 3.6470 (uniform 8.77) | s = 0 | epoch 36.9 min
+[11-21 20:18:22] EPOCH 3 (step 7851): held-out games top-1 0.3944 nll 3.5197 (uniform 8.77) | s = 0 | epoch 37.7 min
+[11-21 20:55:02] EPOCH 4 (step 10468): held-out games top-1 0.3955 nll 3.4858 (uniform 8.77) | s = 0 | epoch 36.6 min
+[11-21 21:22:14] EPOCH 5 (step 13085): held-out games top-1 0.4002 nll 3.4754 (uniform 8.77) | s = 0 | epoch 27.1 min
+[11-21 21:23:08] BEST checkpoint (epoch 5): held-out top-1 / nll with s = 0: 0.4002 / 3.4754 | mean embedding over 8 symmetries: 0.4063 / 3.4126
+[11-21 21:23:08] DONE: 13085 steps, best held-out nll 3.4754, wall 2.94 h

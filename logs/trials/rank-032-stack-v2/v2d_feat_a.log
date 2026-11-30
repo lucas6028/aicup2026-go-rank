@@ -1,0 +1,9 @@
+=== refit2.sh feat_a VARIANT=v2d [2026-11-21 10:01:37]
++ /c/Users/ttsh1/code/ai-cup/ai-cup-go/.venv/Scripts/python.exe -X utf8 src/stacker.py cachefeat --sources cnn,humansl,humansl_opp,engine8,permove,permove_opp,hand,spread8 --member=cnn=data/preds/cnn_v2b/cnn_v2b_{split}.npz --member=permove=data/preds/permove/permove_pc_{split}.npz --member=permove_opp=data/preds/permove/permove_opp_{split}.npz --sets dev,n5,n10
+A3 members of cnn: ['data/preds/cnn_v2/cnn_v2_{split}.npz', 'data/preds/cnn_v2b/cnn_v2b_{split}.npz']
+A3 members of permove: ['data/preds/permove/permove_{split}.npz', 'data/preds/permove/permove_pc_{split}.npz']
+A3 members of permove_opp: ['data/preds/permove/permove_pc_opp_{split}.npz', 'data/preds/permove/permove_opp_{split}.npz']
+cachefeat dev: (76000, 111), 111 features, finite True, 31 s
+cachefeat n5: (76000, 111), 111 features, finite True, 24 s
+cachefeat n10: (76000, 111), 111 features, finite True, 28 s
+--- feat_a: exit 0, 83 s [2026-11-21 10:03:00]

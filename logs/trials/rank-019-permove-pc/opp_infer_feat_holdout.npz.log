@@ -1,0 +1,24 @@
+holdout: 13471 games, 1487933 positions, loaded in 7 s
+  1024 / 1487933 positions, 279 pos/s
+  74752 / 1487933 positions, 2866 pos/s
+  148480 / 1487933 positions, 2839 pos/s
+  222208 / 1487933 positions, 2837 pos/s
+  295936 / 1487933 positions, 2831 pos/s
+  369664 / 1487933 positions, 2812 pos/s
+  443392 / 1487933 positions, 2813 pos/s
+  517120 / 1487933 positions, 2813 pos/s
+  590848 / 1487933 positions, 2811 pos/s
+  664576 / 1487933 positions, 2812 pos/s
+  738304 / 1487933 positions, 2807 pos/s
+  812032 / 1487933 positions, 2798 pos/s
+  885760 / 1487933 positions, 2794 pos/s
+  959488 / 1487933 positions, 2780 pos/s
+  1033216 / 1487933 positions, 2771 pos/s
+  1106944 / 1487933 positions, 2775 pos/s
+  1180672 / 1487933 positions, 2778 pos/s
+  1254400 / 1487933 positions, 2780 pos/s
+  1328128 / 1487933 positions, 2780 pos/s
+  1401856 / 1487933 positions, 2782 pos/s
+  1475584 / 1487933 positions, 2784 pos/s
+done: 1487933 positions in 536 s = 2777 pos/s
+wrote C:/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/preds/permove/pc_opp/feat_holdout.npz

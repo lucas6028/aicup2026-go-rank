@@ -1,0 +1,7 @@
+[08:50:41] args {"out": "data/preds/cnn_v2/pilot", "data_dir": "C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task2_Project\\data", "meta_dir": "C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task2_Project\\data", "hd_csv": null, "player_frac": 0.05, "ival_frac": 0.05, "ival_max_games": 10000, "seed": 2026, "batch": 256, "lr": 0.001, "wd": 0.05, "smooth": 0.1, "ch": 256, "blocks": 10, "warmup": 100, "measure_at": 120, "max_epochs": 6.0, "budget_h": 0.42, "hard_stop_h": null}
+[08:50:43] device NVIDIA GeForce GTX 1660 Ti | torch 2.6.0+cu124
+[08:51:01] LEAK GUARD: train games 38498, players 333 | dev+holdout players 1015 | player overlap 0 | move-sequence (h64) overlap 0
+[08:51:07] LEAK GUARD: evalkit.assert_no_leak(train gids, dev) and (.., holdout) passed; train gids are a subset of evalkit.train_gids(): True
+[08:51:08] train: 38498 games, 333 players | ival: 10000 games of 347 players (350 in the full slice) | HD plane: False
+[08:51:08] train games per level: {'D': 5472, 'C': 3084, 'B': 4169, 'A': 4997, '1D': 3281, '2D': 2949, '3D': 3613, '4D': 3510, '5D': 2718, '6D': 4705}
+[08:51:11] model {'cin': 260, 'ch': 256, 'blocks': 10, 'head': 64, 'hidden': 256, 'drop': 0.3, 'ncls': 10} | params 12.46M

@@ -1,0 +1,379 @@
+2026-11-21 08:16:01 push humansl_opp: Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/haoping6028/aicup2026-go-humansl-opp
+2026-11-21 08:18:07 haoping6028/aicup2026-go-humansl-opp has status "KernelWorkerStatus.RUNNING"
+2026-11-21 09:59:30 haoping6028/aicup2026-go-humansl-opp has status "KernelWorkerStatus.COMPLETE"
+Downloading cfg0.cfg to .
+  0%|          | 0.00/388 [00:00<?, ?B/s]100%|██████████| 388/388 [00:00<00:00, 675kB/s]
+
+Output file downloaded to .\cfg0.cfg
+Downloading cfg1.cfg to .
+  0%|          | 0.00/388 [00:00<?, ?B/s]100%|██████████| 388/388 [00:00<00:00, 451kB/s]
+
+Output file downloaded to .\cfg1.cfg
+Downloading 20261121-001657-B955945B.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.67MB/s]
+
+Output file downloaded to .\kglogs0/20261121-001657-B955945B.log
+Downloading 20261121-002015-D985A45A.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 244kB/s]
+
+Output file downloaded to .\kglogs0/20261121-002015-D985A45A.log
+Downloading 20261121-002336-D1F70DA1.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 1.91MB/s]
+
+Output file downloaded to .\kglogs0/20261121-002336-D1F70DA1.log
+Downloading 20261121-002659-2448C9A3.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 1.41MB/s]
+
+Output file downloaded to .\kglogs0/20261121-002659-2448C9A3.log
+Downloading 20261121-003023-25003200.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.95MB/s]
+
+Output file downloaded to .\kglogs0/20261121-003023-25003200.log
+Downloading 20261121-003345-0D583E31.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.58MB/s]
+
+Output file downloaded to .\kglogs0/20261121-003345-0D583E31.log
+Downloading 20261121-003709-B7C00F69.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.84MB/s]
+
+Output file downloaded to .\kglogs0/20261121-003709-B7C00F69.log
+Downloading 20261121-004034-CF6A832A.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.67MB/s]
+
+Output file downloaded to .\kglogs0/20261121-004034-CF6A832A.log
+Downloading 20261121-004358-E6E8C161.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.65MB/s]
+
+Output file downloaded to .\kglogs0/20261121-004358-E6E8C161.log
+Downloading 20261121-004539-524CD43E.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 4.48MB/s]
+
+Output file downloaded to .\kglogs0/20261121-004539-524CD43E.log
+Downloading 20261121-004903-3CE9EB6C.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.94MB/s]
+
+Output file downloaded to .\kglogs0/20261121-004903-3CE9EB6C.log
+Downloading 20261121-005227-73E006F8.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.24MB/s]
+
+Output file downloaded to .\kglogs0/20261121-005227-73E006F8.log
+Downloading 20261121-005552-A4F8CD96.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.60MB/s]
+
+Output file downloaded to .\kglogs0/20261121-005552-A4F8CD96.log
+Downloading 20261121-005917-C65C8192.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.97MB/s]
+
+Output file downloaded to .\kglogs0/20261121-005917-C65C8192.log
+Downloading 20261121-010241-A31DD8DB.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 229kB/s]
+
+Output file downloaded to .\kglogs0/20261121-010241-A31DD8DB.log
+Downloading 20261121-010605-72C7C162.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 4.18MB/s]
+
+Output file downloaded to .\kglogs0/20261121-010605-72C7C162.log
+Downloading 20261121-010930-A4051EFA.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.81MB/s]
+
+Output file downloaded to .\kglogs0/20261121-010930-A4051EFA.log
+Downloading 20261121-011251-E3034962.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.55MB/s]
+
+Output file downloaded to .\kglogs0/20261121-011251-E3034962.log
+Downloading 20261121-011320-4E1D4680.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.52MB/s]
+
+Output file downloaded to .\kglogs0/20261121-011320-4E1D4680.log
+Downloading 20261121-011644-4CF0F9FD.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.66MB/s]
+
+Output file downloaded to .\kglogs0/20261121-011644-4CF0F9FD.log
+Downloading 20261121-012009-9C88F34D.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 4.63MB/s]
+
+Output file downloaded to .\kglogs0/20261121-012009-9C88F34D.log
+Downloading 20261121-012334-868AAB65.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 4.47MB/s]
+
+Output file downloaded to .\kglogs0/20261121-012334-868AAB65.log
+Downloading 20261121-012658-ADEBE5C4.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.56MB/s]
+
+Output file downloaded to .\kglogs0/20261121-012658-ADEBE5C4.log
+Downloading 20261121-013023-0166EFB2.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 235kB/s]
+
+Output file downloaded to .\kglogs0/20261121-013023-0166EFB2.log
+Downloading 20261121-013348-0826AA7A.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.17MB/s]
+
+Output file downloaded to .\kglogs0/20261121-013348-0826AA7A.log
+Downloading 20261121-013656-1E05FB45.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.78MB/s]
+
+Output file downloaded to .\kglogs0/20261121-013656-1E05FB45.log
+Downloading 20261121-014020-4290680D.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.43MB/s]
+
+Output file downloaded to .\kglogs0/20261121-014020-4290680D.log
+Downloading 20261121-014346-EADB58B5.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.63MB/s]
+
+Output file downloaded to .\kglogs0/20261121-014346-EADB58B5.log
+Downloading 20261121-014710-C69CFEFF.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.79MB/s]
+
+Output file downloaded to .\kglogs0/20261121-014710-C69CFEFF.log
+Downloading 20261121-015031-4CCE4570.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.69MB/s]
+
+Output file downloaded to .\kglogs0/20261121-015031-4CCE4570.log
+Downloading 20261121-015352-AA4A1D13.log to .\kglogs0
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.86MB/s]
+
+Output file downloaded to .\kglogs0/20261121-015352-AA4A1D13.log
+Downloading 20261121-001657-D9A4EA2E.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 4.67MB/s]
+
+Output file downloaded to .\kglogs1/20261121-001657-D9A4EA2E.log
+Downloading 20261121-002015-56A75FE7.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 227kB/s]
+
+Output file downloaded to .\kglogs1/20261121-002015-56A75FE7.log
+Downloading 20261121-002331-2FA671C4.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 1.82MB/s]
+
+Output file downloaded to .\kglogs1/20261121-002331-2FA671C4.log
+Downloading 20261121-002645-9376AD03.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.30MB/s]
+
+Output file downloaded to .\kglogs1/20261121-002645-9376AD03.log
+Downloading 20261121-003002-4CFC9517.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 4.32MB/s]
+
+Output file downloaded to .\kglogs1/20261121-003002-4CFC9517.log
+Downloading 20261121-003321-92F0F839.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.61MB/s]
+
+Output file downloaded to .\kglogs1/20261121-003321-92F0F839.log
+Downloading 20261121-003636-F533643F.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 238kB/s]
+
+Output file downloaded to .\kglogs1/20261121-003636-F533643F.log
+Downloading 20261121-003953-D3D3CD39.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.38MB/s]
+
+Output file downloaded to .\kglogs1/20261121-003953-D3D3CD39.log
+Downloading 20261121-004311-BEF38102.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 246kB/s]
+
+Output file downloaded to .\kglogs1/20261121-004311-BEF38102.log
+Downloading 20261121-004447-82EE460F.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 4.71MB/s]
+
+Output file downloaded to .\kglogs1/20261121-004447-82EE460F.log
+Downloading 20261121-004802-7E4C8900.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 246kB/s]
+
+Output file downloaded to .\kglogs1/20261121-004802-7E4C8900.log
+Downloading 20261121-005119-6209235A.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 4.04MB/s]
+
+Output file downloaded to .\kglogs1/20261121-005119-6209235A.log
+Downloading 20261121-005437-F53FB2C4.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.92MB/s]
+
+Output file downloaded to .\kglogs1/20261121-005437-F53FB2C4.log
+Downloading 20261121-005754-FF79B441.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 248kB/s]
+
+Output file downloaded to .\kglogs1/20261121-005754-FF79B441.log
+Downloading 20261121-010113-D9F81C41.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 1.50MB/s]
+
+Output file downloaded to .\kglogs1/20261121-010113-D9F81C41.log
+Downloading 20261121-010428-1D08EF6E.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 243kB/s]
+
+Output file downloaded to .\kglogs1/20261121-010428-1D08EF6E.log
+Downloading 20261121-010744-473BC654.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.29MB/s]
+
+Output file downloaded to .\kglogs1/20261121-010744-473BC654.log
+Downloading 20261121-011102-3449735D.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.63MB/s]
+
+Output file downloaded to .\kglogs1/20261121-011102-3449735D.log
+Downloading 20261121-011131-372E4CCC.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 227kB/s]
+
+Output file downloaded to .\kglogs1/20261121-011131-372E4CCC.log
+Downloading 20261121-011446-D935D99A.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 244kB/s]
+
+Output file downloaded to .\kglogs1/20261121-011446-D935D99A.log
+Downloading 20261121-011803-30ADF4FF.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 4.58MB/s]
+
+Output file downloaded to .\kglogs1/20261121-011803-30ADF4FF.log
+Downloading 20261121-012119-C2E6593D.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.05MB/s]
+
+Output file downloaded to .\kglogs1/20261121-012119-C2E6593D.log
+Downloading 20261121-012438-5F759ED0.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.72MB/s]
+
+Output file downloaded to .\kglogs1/20261121-012438-5F759ED0.log
+Downloading 20261121-012754-07EFD5E8.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.62MB/s]
+
+Output file downloaded to .\kglogs1/20261121-012754-07EFD5E8.log
+Downloading 20261121-013109-462491EB.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.70MB/s]
+
+Output file downloaded to .\kglogs1/20261121-013109-462491EB.log
+Downloading 20261121-013409-ABC82A8E.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.73MB/s]
+
+Output file downloaded to .\kglogs1/20261121-013409-ABC82A8E.log
+Downloading 20261121-013726-AA961D72.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.59MB/s]
+
+Output file downloaded to .\kglogs1/20261121-013726-AA961D72.log
+Downloading 20261121-014041-8E533C62.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 3.21MB/s]
+
+Output file downloaded to .\kglogs1/20261121-014041-8E533C62.log
+Downloading 20261121-014357-18C4D88B.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 1.90MB/s]
+
+Output file downloaded to .\kglogs1/20261121-014357-18C4D88B.log
+Downloading 20261121-014714-D0D17B08.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 2.96MB/s]
+
+Output file downloaded to .\kglogs1/20261121-014714-D0D17B08.log
+Downloading 20261121-015031-8A757D20.log to .\kglogs1
+  0%|          | 0.00/2.62k [00:00<?, ?B/s]100%|██████████| 2.62k/2.62k [00:00<00:00, 1.86MB/s]
+
+Output file downloaded to .\kglogs1/20261121-015031-8A757D20.log
+Downloading model.bin.gz to .
+  0%|          | 0.00/94.5M [00:00<?, ?B/s]  1%|          | 1.00M/94.5M [00:01<01:53, 861kB/s]  2%|▏         | 2.00M/94.5M [00:01<01:04, 1.51MB/s]  3%|▎         | 3.00M/94.5M [00:01<00:44, 2.15MB/s]  4%|▍         | 4.00M/94.5M [00:02<00:35, 2.69MB/s]  5%|▌         | 5.00M/94.5M [00:02<00:30, 3.12MB/s]  6%|▋         | 6.00M/94.5M [00:02<00:26, 3.46MB/s]  7%|▋         | 7.00M/94.5M [00:02<00:28, 3.27MB/s]  8%|▊         | 8.00M/94.5M [00:03<00:25, 3.56MB/s] 10%|▉         | 9.00M/94.5M [00:03<00:23, 3.78MB/s] 11%|█         | 10.0M/94.5M [00:03<00:23, 3.82MB/s] 12%|█▏        | 11.0M/94.5M [00:03<00:22, 3.91MB/s] 13%|█▎        | 12.0M/94.5M [00:04<00:22, 3.77MB/s] 14%|█▍        | 13.0M/94.5M [00:04<00:22, 3.81MB/s] 15%|█▍        | 14.0M/94.5M [00:04<00:21, 3.93MB/s] 16%|█▌        | 15.0M/94.5M [00:04<00:20, 4.05MB/s] 17%|█▋        | 16.0M/94.5M [00:05<00:21, 3.85MB/s] 18%|█▊        | 17.0M/94.5M [00:05<00:20, 4.00MB/s] 19%|█▉        | 18.0M/94.5M [00:05<00:19, 4.11MB/s] 20%|██        | 19.0M/94.5M [00:05<00:18, 4.19MB/s] 21%|██        | 20.0M/94.5M [00:06<00:20, 3.80MB/s] 22%|██▏       | 21.0M/94.5M [00:06<00:20, 3.83MB/s] 23%|██▎       | 22.0M/94.5M [00:06<00:19, 3.98MB/s] 24%|██▍       | 23.0M/94.5M [00:07<00:18, 4.09MB/s] 25%|██▌       | 24.0M/94.5M [00:07<00:18, 4.07MB/s] 26%|██▋       | 25.0M/94.5M [00:07<00:17, 4.17MB/s] 28%|██▊       | 26.0M/94.5M [00:07<00:17, 4.21MB/s] 29%|██▊       | 27.0M/94.5M [00:08<00:16, 4.26MB/s] 30%|██▉       | 28.0M/94.5M [00:08<00:16, 4.25MB/s] 31%|███       | 29.0M/94.5M [00:08<00:16, 4.27MB/s] 32%|███▏      | 30.0M/94.5M [00:08<00:15, 4.29MB/s] 33%|███▎      | 31.0M/94.5M [00:08<00:15, 4.22MB/s] 34%|███▍      | 32.0M/94.5M [00:09<00:15, 4.26MB/s] 35%|███▍      | 33.0M/94.5M [00:09<00:15, 4.30MB/s] 36%|███▌      | 34.0M/94.5M [00:09<00:15, 4.16MB/s] 37%|███▋      | 35.0M/94.5M [00:09<00:14, 4.22MB/s] 38%|███▊      | 36.0M/94.5M [00:10<00:14, 4.27MB/s] 39%|███▉      | 37.0M/94.5M [00:10<00:14, 4.30MB/s] 40%|████      | 38.0M/94.5M [00:10<00:13, 4.32MB/s] 41%|████▏     | 39.0M/94.5M [00:10<00:13, 4.34MB/s] 42%|████▏     | 40.0M/94.5M [00:11<00:13, 4.19MB/s] 43%|████▎     | 41.0M/94.5M [00:11<00:17, 3.15MB/s] 44%|████▍     | 42.0M/94.5M [00:11<00:16, 3.44MB/s] 46%|████▌     | 43.0M/94.5M [00:12<00:14, 3.68MB/s] 47%|████▋     | 44.0M/94.5M [00:12<00:13, 3.86MB/s] 48%|████▊     | 45.0M/94.5M [00:12<00:12, 4.00MB/s] 49%|████▊     | 46.0M/94.5M [00:12<00:12, 4.11MB/s] 50%|████▉     | 47.0M/94.5M [00:13<00:11, 4.18MB/s] 51%|█████     | 48.0M/94.5M [00:13<00:11, 4.24MB/s] 52%|█████▏    | 49.0M/94.5M [00:13<00:11, 4.28MB/s] 53%|█████▎    | 50.0M/94.5M [00:13<00:10, 4.31MB/s] 54%|█████▍    | 51.0M/94.5M [00:14<00:10, 4.33MB/s] 55%|█████▌    | 52.0M/94.5M [00:14<00:10, 4.35MB/s] 56%|█████▌    | 53.0M/94.5M [00:14<00:09, 4.36MB/s] 57%|█████▋    | 54.0M/94.5M [00:14<00:09, 4.36MB/s] 58%|█████▊    | 55.0M/94.5M [00:15<00:09, 4.37MB/s] 59%|█████▉    | 56.0M/94.5M [00:15<00:09, 4.37MB/s] 60%|██████    | 57.0M/94.5M [00:15<00:08, 4.37MB/s] 61%|██████▏   | 58.0M/94.5M [00:15<00:08, 4.38MB/s] 62%|██████▏   | 59.0M/94.5M [00:16<00:08, 4.37MB/s] 64%|██████▎   | 60.0M/94.5M [00:16<00:08, 4.37MB/s] 65%|██████▍   | 61.0M/94.5M [00:16<00:08, 4.37MB/s] 66%|██████▌   | 62.0M/94.5M [00:16<00:08, 3.82MB/s] 67%|██████▋   | 63.0M/94.5M [00:17<00:09, 3.56MB/s] 68%|██████▊   | 64.0M/94.5M [00:17<00:08, 3.76MB/s] 69%|██████▉   | 65.0M/94.5M [00:17<00:07, 3.93MB/s] 70%|██████▉   | 66.0M/94.5M [00:17<00:07, 4.06MB/s] 71%|███████   | 67.0M/94.5M [00:18<00:06, 4.12MB/s] 72%|███████▏  | 68.0M/94.5M [00:18<00:06, 4.21MB/s] 73%|███████▎  | 69.0M/94.5M [00:18<00:06, 4.26MB/s] 74%|███████▍  | 70.0M/94.5M [00:18<00:05, 4.29MB/s] 75%|███████▌  | 71.0M/94.5M [00:19<00:05, 4.32MB/s] 76%|███████▌  | 72.0M/94.5M [00:19<00:05, 4.34MB/s] 77%|███████▋  | 73.0M/94.5M [00:19<00:05, 4.35MB/s] 78%|███████▊  | 74.0M/94.5M [00:19<00:04, 4.36MB/s] 79%|███████▉  | 75.0M/94.5M [00:20<00:04, 4.36MB/s] 80%|████████  | 76.0M/94.5M [00:20<00:04, 4.38MB/s] 82%|████████▏ | 77.0M/94.5M [00:20<00:04, 4.38MB/s] 83%|████████▎ | 78.0M/94.5M [00:20<00:03, 4.37MB/s] 84%|████████▎ | 79.0M/94.5M [00:21<00:03, 4.38MB/s] 85%|████████▍ | 80.0M/94.5M [00:21<00:03, 4.38MB/s] 86%|████████▌ | 81.0M/94.5M [00:21<00:03, 4.38MB/s] 87%|████████▋ | 82.0M/94.5M [00:21<00:02, 4.38MB/s] 88%|████████▊ | 83.0M/94.5M [00:22<00:02, 4.38MB/s] 89%|████████▉ | 84.0M/94.5M [00:22<00:02, 3.85MB/s] 90%|████████▉ | 85.0M/94.5M [00:22<00:02, 3.91MB/s] 91%|█████████ | 86.0M/94.5M [00:22<00:02, 4.03MB/s] 92%|█████████▏| 87.0M/94.5M [00:23<00:01, 4.14MB/s] 93%|█████████▎| 88.0M/94.5M [00:23<00:01, 4.20MB/s] 94%|█████████▍| 89.0M/94.5M [00:23<00:01, 4.26MB/s] 95%|█████████▌| 90.0M/94.5M [00:23<00:01, 4.29MB/s] 96%|█████████▋| 91.0M/94.5M [00:24<00:00, 4.32MB/s] 97%|█████████▋| 92.0M/94.5M [00:24<00:00, 4.33MB/s] 98%|█████████▊| 93.0M/94.5M [00:24<00:00, 4.35MB/s] 99%|█████████▉| 94.0M/94.5M [00:24<00:00, 4.30MB/s]100%|██████████| 94.5M/94.5M [00:24<00:00, 4.33MB/s]100%|██████████| 94.5M/94.5M [00:24<00:00, 3.98MB/s]
+
+Output file downloaded to .\model.bin.gz
+Downloading humansl_calib_opp_s0of2.npz to .\out
+  0%|          | 0.00/4.09M [00:00<?, ?B/s] 24%|██▍       | 1.00M/4.09M [00:01<00:03, 878kB/s] 49%|████▉     | 2.00M/4.09M [00:01<00:01, 1.56MB/s] 73%|███████▎  | 3.00M/4.09M [00:01<00:00, 2.20MB/s] 98%|█████████▊| 4.00M/4.09M [00:01<00:00, 2.74MB/s]100%|██████████| 4.09M/4.09M [00:02<00:00, 2.14MB/s]
+
+Output file downloaded to .\out/humansl_calib_opp_s0of2.npz
+Downloading humansl_calib_opp_s0of2_katago.log to .\out
+  0%|          | 0.00/399 [00:00<?, ?B/s]100%|██████████| 399/399 [00:00<00:00, 37.8kB/s]
+
+Output file downloaded to .\out/humansl_calib_opp_s0of2_katago.log
+Downloading humansl_calib_opp_s1of2.npz to .\out
+  0%|          | 0.00/4.09M [00:00<?, ?B/s] 24%|██▍       | 1.00M/4.09M [00:01<00:03, 952kB/s] 49%|████▉     | 2.00M/4.09M [00:01<00:01, 1.71MB/s] 73%|███████▎  | 3.00M/4.09M [00:01<00:00, 2.36MB/s] 98%|█████████▊| 4.00M/4.09M [00:01<00:00, 2.88MB/s]100%|██████████| 4.09M/4.09M [00:01<00:00, 2.29MB/s]
+
+Output file downloaded to .\out/humansl_calib_opp_s1of2.npz
+Downloading humansl_calib_opp_s1of2_katago.log to .\out
+  0%|          | 0.00/399 [00:00<?, ?B/s]100%|██████████| 399/399 [00:00<00:00, 556kB/s]
+
+Output file downloaded to .\out/humansl_calib_opp_s1of2_katago.log
+Downloading humansl_dev_opp_s0of2.npz to .\out
+  0%|          | 0.00/5.02M [00:00<?, ?B/s] 20%|█▉        | 1.00M/5.02M [00:01<00:04, 864kB/s] 40%|███▉      | 2.00M/5.02M [00:01<00:02, 1.35MB/s] 60%|█████▉    | 3.00M/5.02M [00:01<00:01, 1.96MB/s] 80%|███████▉  | 4.00M/5.02M [00:02<00:00, 2.19MB/s]100%|█████████▉| 5.00M/5.02M [00:02<00:00, 2.59MB/s]100%|██████████| 5.02M/5.02M [00:02<00:00, 2.03MB/s]
+
+Output file downloaded to .\out/humansl_dev_opp_s0of2.npz
+Downloading humansl_dev_opp_s0of2_katago.log to .\out
+  0%|          | 0.00/513 [00:00<?, ?B/s]100%|██████████| 513/513 [00:00<00:00, 451kB/s]
+
+Output file downloaded to .\out/humansl_dev_opp_s0of2_katago.log
+Downloading humansl_dev_opp_s1of2.npz to .\out
+  0%|          | 0.00/5.01M [00:00<?, ?B/s] 20%|█▉        | 1.00M/5.01M [00:01<00:04, 939kB/s] 40%|███▉      | 2.00M/5.01M [00:01<00:01, 1.69MB/s] 60%|█████▉    | 3.00M/5.01M [00:01<00:00, 2.35MB/s] 80%|███████▉  | 4.00M/5.01M [00:01<00:00, 2.82MB/s]100%|█████████▉| 5.00M/5.01M [00:02<00:00, 3.21MB/s]100%|██████████| 5.01M/5.01M [00:02<00:00, 2.46MB/s]
+
+Output file downloaded to .\out/humansl_dev_opp_s1of2.npz
+Downloading humansl_dev_opp_s1of2_katago.log to .\out
+  0%|          | 0.00/513 [00:00<?, ?B/s]100%|██████████| 513/513 [00:00<00:00, 921kB/s]
+
+Output file downloaded to .\out/humansl_dev_opp_s1of2_katago.log
+Downloading humansl_holdout_opp_s0of2.npz to .\out
+  0%|          | 0.00/4.80M [00:00<?, ?B/s] 21%|██        | 1.00M/4.80M [00:01<00:04, 944kB/s] 42%|████▏     | 2.00M/4.80M [00:01<00:01, 1.71MB/s] 63%|██████▎   | 3.00M/4.80M [00:01<00:00, 2.36MB/s] 83%|████████▎ | 4.00M/4.80M [00:01<00:00, 2.83MB/s]100%|██████████| 4.80M/4.80M [00:02<00:00, 3.11MB/s]100%|██████████| 4.80M/4.80M [00:02<00:00, 2.41MB/s]
+
+Output file downloaded to .\out/humansl_holdout_opp_s0of2.npz
+Downloading humansl_holdout_opp_s0of2_katago.log to .\out
+  0%|          | 0.00/513 [00:00<?, ?B/s]100%|██████████| 513/513 [00:00<00:00, 504kB/s]
+
+Output file downloaded to .\out/humansl_holdout_opp_s0of2_katago.log
+Downloading humansl_holdout_opp_s1of2.npz to .\out
+  0%|          | 0.00/4.79M [00:00<?, ?B/s] 21%|██        | 1.00M/4.79M [00:01<00:04, 822kB/s] 42%|████▏     | 2.00M/4.79M [00:01<00:02, 1.39MB/s] 63%|██████▎   | 3.00M/4.79M [00:01<00:00, 2.02MB/s] 83%|████████▎ | 4.00M/4.79M [00:02<00:00, 2.57MB/s]100%|██████████| 4.79M/4.79M [00:02<00:00, 2.95MB/s]100%|██████████| 4.79M/4.79M [00:02<00:00, 2.16MB/s]
+
+Output file downloaded to .\out/humansl_holdout_opp_s1of2.npz
+Downloading humansl_holdout_opp_s1of2_katago.log to .\out
+  0%|          | 0.00/513 [00:00<?, ?B/s]100%|██████████| 513/513 [00:00<00:00, 836kB/s]
+
+Output file downloaded to .\out/humansl_holdout_opp_s1of2_katago.log
+Downloading humansl_test_opp_s0of2.npz to .\out
+  0%|          | 0.00/3.56M [00:00<?, ?B/s] 28%|██▊       | 1.00M/3.56M [00:01<00:02, 903kB/s] 56%|█████▌    | 2.00M/3.56M [00:01<00:00, 1.64MB/s] 84%|████████▍ | 3.00M/3.56M [00:01<00:00, 2.29MB/s]100%|██████████| 3.56M/3.56M [00:01<00:00, 2.63MB/s]100%|██████████| 3.56M/3.56M [00:01<00:00, 2.06MB/s]
+
+Output file downloaded to .\out/humansl_test_opp_s0of2.npz
+Downloading humansl_test_opp_s0of2_katago.log to .\out
+  0%|          | 0.00/342 [00:00<?, ?B/s]100%|██████████| 342/342 [00:00<00:00, 618kB/s]
+
+Output file downloaded to .\out/humansl_test_opp_s0of2_katago.log
+Downloading humansl_test_opp_s1of2.npz to .\out
+  0%|          | 0.00/3.56M [00:00<?, ?B/s] 28%|██▊       | 1.00M/3.56M [00:01<00:02, 901kB/s] 56%|█████▌    | 2.00M/3.56M [00:01<00:01, 1.63MB/s] 84%|████████▍ | 3.00M/3.56M [00:01<00:00, 2.28MB/s]100%|██████████| 3.56M/3.56M [00:01<00:00, 2.62MB/s]100%|██████████| 3.56M/3.56M [00:01<00:00, 2.05MB/s]
+
+Output file downloaded to .\out/humansl_test_opp_s1of2.npz
+Downloading humansl_test_opp_s1of2_katago.log to .\out
+  0%|          | 0.00/342 [00:00<?, ?B/s]100%|██████████| 342/342 [00:00<00:00, 739kB/s]
+
+Output file downloaded to .\out/humansl_test_opp_s1of2_katago.log
+Downloading worker0.log to .\out
+  0%|          | 0.00/3.13k [00:00<?, ?B/s]100%|██████████| 3.13k/3.13k [00:00<00:00, 4.85MB/s]
+
+Output file downloaded to .\out/worker0.log
+Downloading worker1.log to .\out
+  0%|          | 0.00/3.13k [00:00<?, ?B/s]100%|██████████| 3.13k/3.13k [00:00<00:00, 1.11MB/s]
+
+Output file downloaded to .\out/worker1.log
+Kernel log downloaded to .\aicup2026-go-humansl-opp.log 
+/c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/humansl/_opp_k:
+total 96810
+drwxr-xr-x 1 ttsh1 197609        0 Nov 21 10:00 .
+drwxr-xr-x 1 ttsh1 197609        0 Nov 21 09:59 ..
+-rw-r--r-- 1 ttsh1 197609    20247 Nov 21 10:00 aicup2026-go-humansl-opp.log
+-rw-r--r-- 1 ttsh1 197609      388 Nov 21 01:58 cfg0.cfg
+-rw-r--r-- 1 ttsh1 197609      388 Nov 21 01:58 cfg1.cfg
+drwxr-xr-x 1 ttsh1 197609        0 Nov 21 09:59 kglogs0
+drwxr-xr-x 1 ttsh1 197609        0 Nov 21 10:00 kglogs1
+-rw-r--r-- 1 ttsh1 197609 99066230 Nov 21 01:58 model.bin.gz
+drwxr-xr-x 1 ttsh1 197609        0 Nov 21 10:00 out
+
+/c/Users/ttsh1/code/ai-cup/aicup2026-go/Task2_Project/data/humansl/_opp_k/out:
+total 35804
+drwxr-xr-x 1 ttsh1 197609       0 Nov 21 10:00 .
+drwxr-xr-x 1 ttsh1 197609       0 Nov 21 10:00 ..
+-rw-r--r-- 1 ttsh1 197609 4288658 Nov 21 01:58 humansl_calib_opp_s0of2.npz
+-rw-r--r-- 1 ttsh1 197609     399 Nov 21 01:58 humansl_calib_opp_s0of2_katago.log
+-rw-r--r-- 1 ttsh1 197609 4288658 Nov 21 01:58 humansl_calib_opp_s1of2.npz
+-rw-r--r-- 1 ttsh1 197609     399 Nov 21 01:58 humansl_calib_opp_s1of2_katago.log
+-rw-r--r-- 1 ttsh1 197609 5259204 Nov 21 01:58 humansl_dev_opp_s0of2.npz
+-rw-r--r-- 1 ttsh1 197609     513 Nov 21 01:58 humansl_dev_opp_s0of2_katago.log
+-rw-r--r-- 1 ttsh1 197609 5258458 Nov 21 01:58 humansl_dev_opp_s1of2.npz
+-rw-r--r-- 1 ttsh1 197609     513 Nov 21 01:58 humansl_dev_opp_s1of2_katago.log
+-rw-r--r-- 1 ttsh1 197609 5027944 Nov 21 01:58 humansl_holdout_opp_s0of2.npz
+-rw-r--r-- 1 ttsh1 197609     513 Nov 21 01:58 humansl_holdout_opp_s0of2_katago.log
+-rw-r--r-- 1 ttsh1 197609 5027198 Nov 21 01:58 humansl_holdout_opp_s1of2.npz
+-rw-r--r-- 1 ttsh1 197609     513 Nov 21 01:58 humansl_holdout_opp_s1of2_katago.log
+-rw-r--r-- 1 ttsh1 197609 3732888 Nov 21 01:58 humansl_test_opp_s0of2.npz
+-rw-r--r-- 1 ttsh1 197609     342 Nov 21 01:58 humansl_test_opp_s0of2_katago.log
+dev_opp: 14091 games (needed 14091), F=14, mean top1 per profile [0.5249999761581421, 0.5429999828338623, 0.5699999928474426, 0.5509999990463257, 0.5239999890327454, 0.503000020980835], mean logP [-1.6790000200271606, -1.5870000123977661, -1.4600000381469727, -1.5750000476837158, -1.75600004196167, -1.9049999713897705], n_scored mean 20.0, hd counts {np.int16(0): np.int64(11497), np.int16(1): np.int64(2594)}
+  feat_names ['mlp_rank_15k', 'mlp_rank_8k', 'mlp_rank_2k', 'mlp_rank_2d', 'mlp_rank_4d', 'mlp_rank_6d', 'top1_rank_15k', 'top1_rank_8k', 'top1_rank_2k', 'top1_rank_2d', 'top1_rank_4d', 'top1_rank_6d', 'n_scored', 'n_own_total']
+holdout_opp: 13471 games (needed 13471), F=14, mean top1 per profile [0.5260000228881836, 0.5429999828338623, 0.5709999799728394, 0.5529999732971191, 0.5260000228881836, 0.5070000290870667], mean logP [-1.6720000505447388, -1.5809999704360962, -1.4539999961853027, -1.565999984741211, -1.74399995803833, -1.8919999599456787], n_scored mean 20.0, hd counts {np.int16(0): np.int64(10864), np.int16(1): np.int64(2607)}
+  feat_names ['mlp_rank_15k', 'mlp_rank_8k', 'mlp_rank_2k', 'mlp_rank_2d', 'mlp_rank_4d', 'mlp_rank_6d', 'top1_rank_15k', 'top1_rank_8k', 'top1_rank_2k', 'top1_rank_2d', 'top1_rank_4d', 'top1_rank_6d', 'n_scored', 'n_own_total']
+calib_opp: 11490 games (needed 11490), F=14, mean top1 per profile [0.5239999890327454, 0.5410000085830688, 0.5699999928474426, 0.5509999990463257, 0.5230000019073486, 0.5049999952316284], mean logP [-1.684999942779541, -1.593999981880188, -1.4620000123977661, -1.5700000524520874, -1.746999979019165, -1.8940000534057617], n_scored mean 20.0, hd counts {np.int16(0): np.int64(8837), np.int16(1): np.int64(2653)}
+  feat_names ['mlp_rank_15k', 'mlp_rank_8k', 'mlp_rank_2k', 'mlp_rank_2d', 'mlp_rank_4d', 'mlp_rank_6d', 'top1_rank_15k', 'top1_rank_8k', 'top1_rank_2k', 'top1_rank_2d', 'top1_rank_4d', 'top1_rank_6d', 'n_scored', 'n_own_total']
+test_opp: 10000 games (needed 10000), F=14, mean top1 per profile [0.5270000100135803, 0.5440000295639038, 0.5690000057220459, 0.5490000247955322, 0.5230000019073486, 0.5040000081062317], mean logP [-1.6749999523162842, -1.5820000171661377, -1.4609999656677246, -1.5789999961853027, -1.7599999904632568, -1.9079999923706055], n_scored mean 20.0, hd counts {np.int16(0): np.int64(7720), np.int16(1): np.int64(2280)}
+  feat_names ['mlp_rank_15k', 'mlp_rank_8k', 'mlp_rank_2k', 'mlp_rank_2d', 'mlp_rank_4d', 'mlp_rank_6d', 'top1_rank_15k', 'top1_rank_8k', 'top1_rank_2k', 'top1_rank_2d', 'top1_rank_4d', 'top1_rank_6d', 'n_scored', 'n_own_total']
+-rw-r--r-- 1 ttsh1 197609  8574428 Nov 21 10:00 data/humansl/humansl_opp_calib.npz
+-rw-r--r-- 1 ttsh1 197609 10514774 Nov 21 10:00 data/humansl/humansl_opp_dev.npz
+-rw-r--r-- 1 ttsh1 197609 10052254 Nov 21 10:00 data/humansl/humansl_opp_holdout.npz
+-rw-r--r-- 1 ttsh1 197609  7462888 Nov 21 10:00 data/humansl/humansl_opp_test.npz
+2026-11-21 10:00:52 humansl_opp ready

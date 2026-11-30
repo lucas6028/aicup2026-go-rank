@@ -1,0 +1,2 @@
+# 上傳過的答案檔逐位元組保留（pandas 在 Windows 寫出的是 CRLF），不做換行轉換
+logs/submissions/** -text

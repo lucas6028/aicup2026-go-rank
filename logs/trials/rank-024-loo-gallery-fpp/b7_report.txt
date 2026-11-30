@@ -1,0 +1,14 @@
+gallery classes with >= 15 games of each colour: 3238 (10% held out to pick the ridge)
+cosine(black mean, white mean) of the same player: 0.606; of different players: 0.148
+ridge 0.01 | B->W: cosine to the true other-colour mean 0.780, true player is the nearest of 330 held-out for 0.579 | W->B: cosine to the true other-colour mean 0.728, true player is the nearest of 330 held-out for 0.545
+ridge 0.10 | B->W: cosine to the true other-colour mean 0.782, true player is the nearest of 330 held-out for 0.552 | W->B: cosine to the true other-colour mean 0.729, true player is the nearest of 330 held-out for 0.491
+ridge 1.00 | B->W: cosine to the true other-colour mean 0.779, true player is the nearest of 330 held-out for 0.594 | W->B: cosine to the true other-colour mean 0.719, true player is the nearest of 330 held-out for 0.479
+ridge 10.00 | B->W: cosine to the true other-colour mean 0.759, true player is the nearest of 330 held-out for 0.512 | W->B: cosine to the true other-colour mean 0.691, true player is the nearest of 330 held-out for 0.415
+   (no map: nearest for 0.582 / 0.548)
+prototype as it is                             other-colour recall at 1e-3 / 1e-4: 0.122 / 0.034
+prototype mapped to the other colour, ridge 0.1 other-colour recall at 1e-3 / 1e-4: 0.106 / 0.027
+   mapped + original, ridge 0.1                other-colour recall at 1e-3 / 1e-4: 0.117 / 0.032
+prototype mapped to the other colour, ridge 1.0 other-colour recall at 1e-3 / 1e-4: 0.109 / 0.027
+   mapped + original, ridge 1.0                other-colour recall at 1e-3 / 1e-4: 0.117 / 0.032
+prototype mapped to the other colour, ridge 10.0 other-colour recall at 1e-3 / 1e-4: 0.093 / 0.022
+   mapped + original, ridge 10.0               other-colour recall at 1e-3 / 1e-4: 0.111 / 0.028

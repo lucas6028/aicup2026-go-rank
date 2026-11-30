@@ -1,0 +1,6 @@
+no tag  ord_tau  drop=None         same as HEAD: True | oof exists: True | data\stack\oof_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz
+no tag  ord_tau  drop=['hand:hd1'] same as HEAD: True | oof exists: True | data\stack\oof_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8__-hand_hd1.npz
+no tag  lr_tau   drop=None         same as HEAD: True | oof exists: True | data\stack\oof_lr_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8.npz
+no tag  lr_tau   drop=['hand']     same as HEAD: True | oof exists: True | data\stack\oof_lr_tau__cnn_pilot-permove_pilot-hand__-hand.npz
+tag d20dry -> partial_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8__d20dry.npz | oof_ord_tau__cnn-humansl-engine8-permove-permove_opp-hand-spread8__d20dry.npz
+BACKWARD COMPATIBLE: True

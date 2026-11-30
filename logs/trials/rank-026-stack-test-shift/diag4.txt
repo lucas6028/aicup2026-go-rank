@@ -1,0 +1,10 @@
+training players by HD<=1 file size: whole-file last-move share mean, sd of true rates (after chance), players by split
+  [   1,     20) mean 0.517  sd of true rates 0.124  players 1811  {'train_v2': 1796, 'holdout': 9, 'dev': 6}
+  [  20,     40) mean 0.524  sd of true rates 0.097  players 1721  {'train_v2': 1605, 'holdout': 70, 'dev': 46}
+  [  40,     80) mean 0.514  sd of true rates 0.084  players 1393  {'train_v2': 1125, 'dev': 137, 'holdout': 131}
+  [  80,    160) mean 0.501  sd of true rates 0.086  players 1153  {'train_v2': 922, 'dev': 119, 'holdout': 112}
+  [ 160,1000000) mean 0.493  sd of true rates 0.073  players 1891  {'train_v2': 1511, 'dev': 203, 'holdout': 177}
+mean share by level (all sizes): {'1D': 0.529, '2D': 0.511, '3D': 0.515, '4D': 0.51, '5D': 0.511, '6D': 0.528, 'A': 0.511, 'B': 0.51, 'C': 0.507, 'D': 0.483}
+
+calib players (400): HD<=1 file size quantiles 0/10/25/50/75/90% [20.0, 40.0, 54.0, 104.0, 229.0, 494.0] | under 20 games: 0 | under 40: 40
+dev players in draws 0-7 (507): HD<=1 file size quantiles [15.0, 40.0, 55.0, 113.0, 264.0, 486.0] | under 20: 4 | under 40: 50

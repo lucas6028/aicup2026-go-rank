@@ -1,0 +1,6 @@
+dev draws 0-7, balanced decode (player-bootstrap SE):
+  L1 stack            : alone 0.6797 +/- 0.0094 | x identity 0.7454 +/- 0.0096 (exact 0.617)
+  A10 stack           : alone 0.6778 +/- 0.0087 | x identity 0.7463 +/- 0.0095 (exact 0.619)
+  average of the two  : alone 0.6805 +/- 0.0091 | x identity 0.7467 +/- 0.0097 (exact 0.619)
+wrote candidate_20261111_idc_stackavg_x_AB_joint80.csv | 80 per level: True | differs from S012 on 7 of 400 public, 10 of 400 private
+wrote candidate_20261111_idc_allgal_stackavg_x_AB_joint80.csv | 80 per level: True | differs from S012 on 61 of 400 public, 64 of 400 private

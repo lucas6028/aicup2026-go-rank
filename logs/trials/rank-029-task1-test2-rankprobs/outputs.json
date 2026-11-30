@@ -1,0 +1,12 @@
+{
+ "stack": {
+  "path": "C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task1_Project\\results\\task1_test2_rank_probs_stack.csv",
+  "fallback": [],
+  "sha256": "70cb6d46c07621efba8ba18fd36504236d7fcea4bae05fbcd901323ff132ce0c"
+ },
+ "full": {
+  "path": "C:\\Users\\ttsh1\\code\\ai-cup\\aicup2026-go\\Task1_Project\\results\\task1_test2_rank_probs_full.csv",
+  "fallback": [],
+  "sha256": "069a65c797ab416f30e182c80707cf89be0157b0585969c53c17a3c294ec8165"
+ }
+}

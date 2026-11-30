@@ -1,0 +1,13 @@
+training rows 1000000 | rows whose opponent is named exactly 0 (0.000) | hashes held by more than two rows 0
+calib question games: 39935 | opponent named exactly 0.000 (per question mean 0.000; questions with none 1.000)
+stack                              0.6744 +- 0.0112
+real A alone                       0.7434 +- 0.0108
+oracle A alone (rho only)          0.1736 +- 0.0149
+oracle A alone (rho + profiles)    0.1736 +- 0.0149
+stack + real A                     0.7742 +- 0.0101
+stack + oracle A                   0.6744 +- 0.0112
+stack + real A + oracle A          0.7742 +- 0.0101
+  n= 5: stack + real A 0.6902 | stack + oracle A 0.6139 | all three 0.6902
+  n=10: stack + real A 0.7756 | stack + oracle A 0.6680 | all three 0.7756
+  n=15: stack + real A 0.7935 | stack + oracle A 0.6990 | all three 0.7935
+  n=20: stack + real A 0.8368 | stack + oracle A 0.7159 | all three 0.8368

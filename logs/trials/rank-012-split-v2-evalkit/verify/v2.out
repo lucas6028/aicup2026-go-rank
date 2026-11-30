@@ -1,0 +1,6 @@
+hashed 29.59337615966797
+train∩dev 0 train∩hold 0 dev∩hold 0
+players in >1 level 0
+pools rows 1015 {'dev': 515, 'holdout': 500} ids==dev∪hold True
+train_drop: 'gid,reason\n'
+C4 bad 0 core max 30 players with other-colour games excluded from full: 1002 min n_full 20

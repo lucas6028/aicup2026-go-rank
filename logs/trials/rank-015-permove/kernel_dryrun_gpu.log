@@ -1,0 +1,97 @@
+staged C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\stage\aicup2026-go-permove-src and C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\kernel\aicup2026-go-permove-dryrun.py cfg {'mode': 'train', 'train_min': 1.0, 'guard_h': 1.0, 'infer_min_est': 5.0, 'infer_positions': 20000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'use_hd': 1, 'train_args': ['--batch', '32', '--ch', '32', '--blocks', '2', '--pch', '16', '--eval-every-min', '0.3', '--mon-positions', '256', '--max-train-games', '3000', '--ckpt-every-min', '0.5'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3']}
+cfg {'mode': 'train', 'train_min': 1.0, 'guard_h': 1.0, 'infer_min_est': 5.0, 'infer_positions': 20000.0, 'infer_batch': 1024, 'scaling_steps': 300, 'use_hd': 1, 'train_args': ['--batch', '32', '--ch', '32', '--blocks', '2', '--pch', '16', '--eval-every-min', '0.3', '--mon-positions', '256', '--max-train-games', '3000', '--ckpt-every-min', '0.5'], 'infer_args': ['--max-games', '40', '--moves-per-game', '3']}
+code dataset C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\input\aicup2026-go-permove-src ['bench.py', 'board.py', 'calib.py', 'calib_players.csv', 'check_board.py', 'data.py', 'dataset-metadata.json', 'evalkit.py', 'infer.py', 'model.py', 'players_v2.csv', 'pools_v2.csv', 'profile_step.py', 'train.py', 'train_drop.csv', 'train_hd.csv'] | packed C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\input\aicup2026-go-packed
+Mon Nov  9 10:54:50 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.88                 KMD Version: 610.88        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce GTX 1660 Ti   WDDM  |   00000000:01:00.0 Off |                  N/A |
+| N/A   49C    P5             25W /   94W |     200MiB /   6144MiB |     17%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A           29664      C   ...ect\ext\katago\bin\katago.exe      N/A      |
++-----------------------------------------------------------------------------------------+
+gpu NVIDIA GeForce GTX 1660 Ti | torch 2.6.0+cu124 | batch 32
+board rebuild only: 18.9 ms / batch of 32 = 1693 pos/s
+2x32    fp16 NCHW 0.18M params | train 98 ms/step = 328 pos/s (peak 0.11 GiB) | inference 1434 pos/s
+2x32    fp16 NHWC 0.18M params | train 88 ms/step = 365 pos/s (peak 0.12 GiB) | inference 1374 pos/s
+2x32    fp32 NCHW 0.18M params | train 73 ms/step = 436 pos/s (peak 0.13 GiB) | inference 1528 pos/s
+2x32    fp32 NHWC 0.18M params | train 74 ms/step = 432 pos/s (peak 0.14 GiB) | inference 2017 pos/s
+BEST_CONFIG 2x32 amp 0 channels_last 0 train 436 pos/s inference 1528 pos/s
+ 
+precision/layout ['--amp', '0', '--channels-last', '0'] | single-GPU inference rate 1528.0
+setup 1.2 min; inference estimate 8.3 min; training budget 1.0 min on 1 GPU(s)
+C:\Users\ttsh1\code\ai-cup\ai-cup-go\.venv\Scripts\python.exe -X utf8 C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\proj\src\permove\train.py --root C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\proj --out C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\run --budget-min 1.00 --batch 32 --ch 32 --blocks 2 --pch 16 --eval-every-min 0.3 --mon-positions 256 --max-train-games 3000 --ckpt-every-min 0.5 --use-hd 1 --hd-csv C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\proj\data\train_hd.csv --amp 0 --channels-last 0
+10:56:18 args {"root": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun\\proj", "data_dir": null, "trial_dir": null, "out": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun\\working\\run", "device": "cuda", "budget_min": 1.0, "batch": 32, "ch": 32, "blocks": 2, "pch": 16, "lr": 0.001, "wd": 0.01, "lam": 1.0, "rank_dropout": 0.0, "rank_ls": 0.0, "max_train_games": 3000, "eval_every_min": 0.3, "ckpt_every_min": 0.5, "mon_positions": 256, "seed": 0, "use_hd": 1, "hd_csv": "C:\\Users\\ttsh1\\AppData\\Local\\Temp\\aicup2026-go-permove-dryrun\\proj\\data\\train_hd.csv", "channels_last": 0, "amp": 0, "bench": 0} | world 1
+10:56:18 gpu NVIDIA GeForce GTX 1660 Ti x 1, torch 2.6.0+cu124
+10:56:31 calib_players.csv sha256 53c1852d1f41c67f279c55fc1ea418d78f02cba579b37533708e7ebd80cc411c
+10:56:32 leak guard: training games 698408 of 6559 players; calib games 76047 of 400 players; train&dev 0, train&holdout 0, train&calib 0, calib&(dev|holdout) 0
+10:56:41 evalkit.assert_no_leak(train gids, dev/holdout) and (calib gids, dev): OK; train gids subset of evalkit.train_gids()
+10:56:45 pilot subset: 3000 training games
+C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\proj\src\permove\train.py:73: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  self.colour = torch.as_tensor(np.asarray(colour), dtype=torch.long, device=d)
+10:56:45 training positions (own moves) 333735 in 3000 games
+10:56:48 model {"cin": 26, "ch": 32, "blocks": 2, "pch": 16, "khid": 8, "rhid": 256, "gpool_every": 4, "rdrop": 0.0}, 0.15M params
+10:57:01 eval step 0: {"ce_true": 5.4762, "ce_other": 5.4776, "top1": 0.0117, "rce": 2.3016, "racc": 0.1133, "gacc": 0.0938, "adv": 0.0014}
+10:57:03 step 5 seen 0.00M lr 2.00e-05 gen 5.5644 rank 2.2923 | 42 pos/s (train time 0.0 min of 1.0)
+10:57:16 step 200 seen 0.01M lr 9.05e-04 gen 4.3693 rank 2.3106 | 461 pos/s (train time 0.2 min of 1.0)
+10:57:17 eval: {"ce_true": 3.6934, "ce_other": 3.68, "top1": 0.1797, "rce": 2.3056, "racc": 0.0742, "gacc": 0.0703, "adv": -0.0133, "step": 211, "seen": 6752, "train_min": 0.2373}
+10:57:30 step 400 seen 0.01M lr 6.06e-04 gen 3.2650 rank 2.3014 | 461 pos/s (train time 0.5 min of 1.0)
+10:57:35 eval: {"ce_true": 3.0927, "ce_other": 3.0706, "top1": 0.2734, "rce": 2.3029, "racc": 0.1211, "gacc": 0.0586, "adv": -0.022, "step": 470, "seen": 15040, "train_min": 0.5368}
+10:57:45 step 600 seen 0.02M lr 2.33e-04 gen 2.9679 rank 2.3004 | 436 pos/s (train time 0.7 min of 1.0)
+10:57:53 eval: {"ce_true": 2.8255, "ce_other": 2.8228, "top1": 0.3203, "rce": 2.3091, "racc": 0.0938, "gacc": 0.1172, "adv": -0.0027, "step": 716, "seen": 22912, "train_min": 0.8363}
+10:57:59 step 800 seen 0.03M lr 2.30e-05 gen 2.8136 rank 2.2965 | 453 pos/s (train time 0.9 min of 1.0)
+10:58:03 final eval: {"ce_true": 2.7757, "ce_other": 2.7709, "top1": 0.3359, "rce": 2.3061, "racc": 0.082, "gacc": 0.082, "adv": -0.0048, "step": 860, "seen": 27520, "train_min": 1.0009}
+10:58:03 checkpoint choice: model.pt (final rce 2.3061, best 2.3029 at step 470)
+10:58:03 saved model.pt; 860 steps, 0.03M samples, 1.0 train-min
+training exit 0 elapsed 3.3 min
+checkpoint used for inference: C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\run\model.pt {'final_rce': 2.3061397075653076, 'best_rce': 2.302894115447998, 'best_step': 470, 'use': 'model.pt'}
+inference exit codes [0] 2.2 min
+infer_gpu0.log dev: 40 games, 120 positions, loaded in 9 s
+done: 120 positions in 3 s = 42 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\feats\feat_dev.npz
+test: 40 games, 120 positions, loaded in 0 s
+done: 120 positions in 2 s = 54 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\feats\feat_test.npz
+calib: 40 games, 120 positions, loaded in 13 s
+done: 120 positions in 3 s = 38 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\feats\feat_calib.npz
+holdout: 40 games, 120 positions, loaded in 8 s
+done: 120 positions in 2 s = 54 pos/s
+wrote C:\Users\ttsh1\AppData\Local\Temp\aicup2026-go-permove-dryrun\working\feats\feat_holdout.npz
+bench.log                                       0.0 MB
+feats\feat_calib.npz                            0.0 MB
+feats\feat_dev.npz                              0.0 MB
+feats\feat_holdout.npz                          0.0 MB
+feats\feat_test.npz                             0.0 MB
+infer_gpu0.log                                  0.0 MB
+run\best.pt                                     0.6 MB
+run\choice.json                                 0.0 MB
+run\ckpt.pt                                     0.6 MB
+run\history.json                                0.0 MB
+run\model.pt                                    0.6 MB
+run\train.log                                   0.0 MB
+total 0.09 h
+dry run exit 0
+  bench.log                                    0.00 MB
+  feats\feat_calib.npz                         0.01 MB
+  feats\feat_dev.npz                           0.01 MB
+  feats\feat_holdout.npz                       0.01 MB
+  feats\feat_test.npz                          0.01 MB
+  infer_gpu0.log                               0.00 MB
+  run\best.pt                                  0.61 MB
+  run\choice.json                              0.00 MB
+  run\ckpt.pt                                  0.61 MB
+  run\history.json                             0.00 MB
+  run\model.pt                                 0.61 MB
+  run\train.log                                0.00 MB

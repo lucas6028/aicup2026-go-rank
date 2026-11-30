@@ -1,0 +1,16 @@
+[     1s] config(s) ['val'] stage fit_beta | pool B [726607] | tag '_e2d' fit 'e2d' runs [['sid_val_d20', 'sid_val_w192']]
+GUARD ok: val: all 6452 classes are gallery players
+[     2s] held-out identity queries 28045; true player among the encoder top-50: 0.8244; score sd encoder 1.176 NB 20.538
+[     2s]   beta  0.0000 (= 0.00 x sd ratio): top-1 0.4224  mean log p(true player | candidates) -2.0115
+[     2s]   beta  0.0057 (= 0.10 x sd ratio): top-1 0.4297  mean log p(true player | candidates) -1.9716
+[     2s]   beta  0.0115 (= 0.20 x sd ratio): top-1 0.4358  mean log p(true player | candidates) -1.9335
+[     2s]   beta  0.0200 (= 0.35 x sd ratio): top-1 0.4440  mean log p(true player | candidates) -1.8848
+[     2s]   beta  0.0286 (= 0.50 x sd ratio): top-1 0.4481  mean log p(true player | candidates) -1.8542
+[     2s]   beta  0.0429 (= 0.75 x sd ratio): top-1 0.4502  mean log p(true player | candidates) -1.8364
+[     3s]   beta  0.0573 (= 1.00 x sd ratio): top-1 0.4493  mean log p(true player | candidates) -1.8527
+[     3s]   beta  0.0859 (= 1.50 x sd ratio): top-1 0.4400  mean log p(true player | candidates) -1.9164
+[     3s]   beta  0.1432 (= 2.50 x sd ratio): top-1 0.4126  mean log p(true player | candidates) -2.0771
+[     3s]   NB alone inside the candidate list: top-1 0.2723
+[     3s] beta chosen 0.04294997934638732
+[     3s] updated logs\trials\rank-024-loo-gallery-fpp\fit_e2d.json ['beta', 'beta_grid']
+[     3s] done

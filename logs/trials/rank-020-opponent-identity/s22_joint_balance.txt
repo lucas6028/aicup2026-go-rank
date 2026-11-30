@@ -1,0 +1,21 @@
+﻿
+dev draws 0-7, 25 random cuts each; score of the whole draw | of one half ("public")
+  rand per-half   : 0.7342 | 0.7366
+  rand joint      : 0.7454 | 0.7477
+  rand joint+pm   : 0.7445 | 0.7468
+  strat per-half  : 0.7473 | 0.7467
+  strat joint     : 0.7454 | 0.7448
+  strat joint+pm  : 0.7445 | 0.7437
+  cost of forcing per-half balance when the cut is random: -0.0111 (whole), cost of joint decoding when the cut is stra
+tified: -0.0019
+
+test, 800 questions:
+  prior-matching log-weights over all 800: [-2.91 -2.65 -2.37 -1.17  0.01  0.68  1.28  1.93  2.69  2.98]
+  joint 80 per level: public counts per level [47, 38, 43, 41, 41, 42, 35, 44, 28, 41] | private [33, 42, 37, 39, 39, 3
+8, 45, 36, 52, 39] | differs from the per-split answers on 0.065 (public 0.062, private 0.068)
+  wrote candidate_20261111_idc_stack_x_AB_joint80.csv
+  joint 80 per level + prior matching: public counts per level [47, 37, 43, 41, 39, 47, 35, 40, 32, 39] | private [33, 
+43, 37, 39, 41, 33, 45, 40, 48, 41] | differs from the per-split answers on 0.176 (public 0.170, private 0.182)
+  wrote candidate_20261111_idc_stack_x_AB_joint80pm.csv
+
+

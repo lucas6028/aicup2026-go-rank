@@ -1,0 +1,4 @@
+GUARD ok: all b2: ens_lab_poolB rows are pool B
+[     8s] wrote data\oppid\all\LLb2_test.npz {'LLb': (800, 10), 'pid': (1, 800)}
+[     8s] all b2 evid test (label-free): kept sides with weight: expected 1.30 per question, > 0.5: 0.47
+[     8s] done

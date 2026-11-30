@@ -1,0 +1,8 @@
+ckpt data/preds/cnn_v2/pilot/best.pth | epoch 4 step 1200 | ival {'acc': 0.175, 'nll': 2.2016, 'player_score': 0.3415, 'frac_epoch': 4.0, 'minutes': 20.2388, 'epoch_minutes': 4.5438, 'eval_minutes': 0.4992, 'lr': 0.0} | use_hd False | syms 8
+  predict 128 / 14732
+  predict 6528 / 14732
+  predict 12928 / 14732
+dev: 14732 games -> data/preds/cnn_v2/pilot\pilot_dev_core.npz (5.3 min)
+  dev per-game (TTA 8): acc 0.1877 nll 2.1719 | Spearman(expected level, n_moves) -0.234 vs label -0.086
+  dev per-game (identity only): acc 0.1736 nll 2.1884
+INFER EXIT 0

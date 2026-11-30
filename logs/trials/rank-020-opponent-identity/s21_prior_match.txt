@@ -1,0 +1,15 @@
+﻿
+dev, draws 0-7, balanced decode: plain vs with prior matching (difference with paired player-bootstrap SE)
+  pipeline, no shift                                            : 0.7454 -> 0.7445   (-0.0008 +/- 0.0006)
+  stack alone, no shift                                         : 0.6797 -> 0.6801   (+0.0004 +/- 0.0004)
+  pipeline, every question shifted 0.7 nat/level toward weaker  : 0.7359 -> 0.7450   (+0.0091 +/- 0.0046)
+  pipeline, shifted 0.7 nat/level toward stronger               : 0.7307 -> 0.7445   (+0.0139 +/- 0.0039)
+  pipeline, level B made 3x more likely, 5D 3x less             : 0.7466 -> 0.7445   (-0.0021 +/- 0.0014)
+test public : log-weights per level [-4.79 -3.77 -3.22 -1.54 -0.05  0.81  1.96  3.    4.15  4.58] | answers changed on 
+0.312 of questions
+test private: log-weights per level [-0.88 -1.24 -1.3  -0.75  0.12  0.49  0.56  0.82  1.06  1.26] | answers changed on 
+0.020 of questions
+wrote C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\logs\trials\rank-020-opponent-identity\candidates\candidate
+_20261111_idc_stack_x_AB_priormatch.csv | 40 per level per split: True
+
+

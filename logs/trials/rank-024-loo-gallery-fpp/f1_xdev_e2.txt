@@ -1,0 +1,46 @@
+[     7s] config(s) ['xdev'] stage enc | pool B [894359] | tag '_e2' fit 'e2' runs [['xdev_s2026', 'sid_xdev_s7crop']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+[    19s] xdev enc: ensemble of 2 encoders (mean of the scores): ['xdev_s2026', 'sid_xdev_s7crop']
+GUARD ok: xdev/dev: all 14085 query games belong to part dev, none to a gallery player
+GUARD ok: xdev enc_lab_dev: every candidate is a gallery player
+[    26s] wrote data\oppid\xdev\enc_lab_dev_e2.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+GUARD ok: xdev enc_lab_poolB: every candidate is a gallery player
+GUARD ok: xdev enc_lab_poolB: rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev enc_lab_poolB: no side has its own owner as a candidate
+[   203s] wrote data\oppid\xdev\enc_lab_poolB_e2.npz {'rows': (894359,), 'idx': (894359, 12), 'val': (894359, 12)}
+[   204s] done
+TIME xdev e2 enc: 210 s
+[     6s] config(s) ['xdev'] stage ens | pool B [894359] | tag '_e2' fit 'e2' runs [['xdev_s2026', 'sid_xdev_s7crop']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+GUARD ok: xdev ens_lab_dev: every candidate is a gallery player
+[    19s] wrote data\oppid\xdev\ens_lab_dev_e2.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+GUARD ok: xdev ens_lab_poolB: every candidate is a gallery player
+GUARD ok: xdev ens_lab_poolB: rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev ens_lab_poolB: no side has its own owner as a candidate
+[    81s] wrote data\oppid\xdev\ens_lab_poolB_e2.npz {'rows': (894359,), 'idx': (894359, 12), 'val': (894359, 12)}
+[    82s] done
+TIME xdev e2 ens: 88 s
+[     6s] config(s) ['xdev'] stage idc | pool B [894359] | tag '_e2' fit 'e2' runs [['xdev_s2026', 'sid_xdev_s7crop']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+GUARD ok: xdev: the encoder trained on gallery players only (826221 games)
+GUARD ok: xdev idc_lab_dev: every candidate is a gallery player
+[     8s] wrote data\oppid\xdev\idc_lab_dev_e2.npz {'rows': (14085,), 'idx': (14085, 50), 'val': (14085, 50)}
+[     8s] xdev idc dev: 14085 sides | mean P(nobody) 0.296 | share top p > 0.5: 0.295, > 0.9: 0.115 (label-free)
+[     8s] done
+TIME xdev e2 idc: 14 s
+[     6s] config(s) ['xdev'] stage evid | pool B [894359] | tag '_e2' fit 'e2' runs [['xdev_s2026', 'sid_xdev_s7crop']]
+GUARD ok: xdev: all 7349 classes are gallery players
+GUARD ok: xdev: part dev has zero classes
+GUARD ok: xdev ens_lab_poolB (as read by evid): every candidate is a gallery player
+GUARD ok: xdev ens_lab_poolB (as read by evid): rows are exactly pool B (894359 games of gallery players)
+GUARD ok: xdev ens_lab_poolB (as read by evid): no side has its own owner as a candidate
+GUARD ok: xdev idc_lab_dev (as read by evid): every candidate is a gallery player
+GUARD ok: xdev nbq_q_dev: rows are exactly pool B
+[    18s] wrote data\oppid\xdev\LL_dev_e2.npz {'LLa': (8, 380, 10), 'LLb': (8, 380, 10)}
+[    18s] xdev evid dev (label-free): mean P(nobody) 0.712 | share of opponent sides with top p > 0.5: 0.148 | B: expected matched sides per question 0.94, confident 0.04
+[    18s] done
+TIME xdev e2 evid: 23 s
+CHAIN_END

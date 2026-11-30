@@ -1,0 +1,10 @@
+PRE-REGISTERED 2026-11-14 21:16: second and last holdout read of this trial, for the setup of S017 exactly (fit e2p: two small encoders + personal profiles kappa 30, NO direction B, frozen L1 stack), leave-holdout-out gallery. S017 is already uploaded; nothing is chosen from this number. Dev read 6 was 0.7686; holdout stack x A without profiles was 0.7752 (read 1).
+SET holdout, draws 0-7, 460 questions per draw, 492 players
+  stack alone            expscore 0.6930 +- 0.0115 | balanced 0.6940 | CE 1.0712 | n=5/10/15/20: 0.628 / 0.691 / 0.717 / 0.736
+reference data/oppid/xho/LL_holdout_e2_A.npz: expscore 0.7752
+data/oppid/xho/LL_holdout_e2_A.npz
+  stack x A x B          expscore 0.7752 +- 0.0105 | balanced 0.7710 | CE 0.8462 | n=5/10/15/20: 0.708 / 0.770 / 0.806 / 0.813
+  paired difference to the reference: +0.0000 +- 0.0000 (player bootstrap); better on 0.000 of questions, worse on 0.000
+data/oppid/xho/LL_holdout_e2p_A.npz
+  stack x A x B          expscore 0.7772 +- 0.0108 | balanced 0.7766 | CE 0.8342 | n=5/10/15/20: 0.712 / 0.780 / 0.800 / 0.815
+  paired difference to the reference: +0.0020 +- 0.0034 (player bootstrap); better on 0.037 of questions, worse on 0.034

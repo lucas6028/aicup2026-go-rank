@@ -1,0 +1,4 @@
+identity: 2000 positions, 2000 games, mismatches 0; stones removed before t in sample: 9386; t range 0..437
+symmetry: 8 transforms, inconsistencies 0
+label always legal: True
+PASS

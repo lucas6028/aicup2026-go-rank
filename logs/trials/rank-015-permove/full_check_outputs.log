@@ -1,0 +1,6 @@
+dev      permove_dev.npz   52748 games  needed  52748  missing 0  n_moves=own moves: True  finite: True  -> OK
+holdout  permove_holdout.npz   44062 games  needed  44062  missing 0  n_moves=own moves: True  finite: True  -> OK
+test     permove_test.npz   10000 games  needed  10000  missing 0  n_moves=own moves: True  finite: True  -> OK
+calib    permove_calib.npz   43337 games  needed  43337  missing 0  n_moves=own moves: True  finite: True  -> OK
+canonical calib pool (C:\Users\ttsh1\code\ai-cup\aicup2026-go\Task2_Project\data\humansl\calib_pool.csv): 11490 gids
+ALL OK
